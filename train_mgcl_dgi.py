@@ -1,5 +1,3 @@
-"""Train and score SETA-CCC with ESA, DGI, MGCL and EMA."""
-
 import os
 import json
 import argparse
@@ -24,12 +22,10 @@ from utils.resource_usage import ResourceRecorder
 def build_argparser():
     p = argparse.ArgumentParser()
 
-    # data
     p.add_argument("--dataset-download-dir", type=str, required=True)
     p.add_argument("--config-json-path", type=str, required=True)
     p.add_argument("--out-path", type=str, required=True)
 
-    # training
     p.add_argument("--seed", type=int, default=1)
     p.add_argument("--batch-size", type=int, default=1)
     p.add_argument("--max-epochs", type=int, default=40)
@@ -43,7 +39,6 @@ def build_argparser():
     p.add_argument("--frozen-subgraphs", type=str, default="")
     p.add_argument("--save-final-checkpoint", default=True, action=argparse.BooleanOptionalAction)
 
-    # encoder
     p.add_argument("--embed-dim", type=int, default=128)
     p.add_argument("--lr-token-embed-dim", type=int, default=64)
     p.add_argument("--hidden-dims", type=int, nargs="+", default=[256, 256, 256, 256, 256, 256])
@@ -53,32 +48,26 @@ def build_argparser():
     p.add_argument("--mlp-hidden-dim", type=int, default=128)
     p.add_argument("--mlp-num-layers", type=int, default=2)
 
-    # MGCL is part of the final method.
     p.add_argument("--mgcl-temperature", type=float, default=0.2)
     p.add_argument("--mgcl-num-neg", type=int, default=3)
     p.add_argument("--mgcl-balance-lrid", default=True, action=argparse.BooleanOptionalAction)
     p.add_argument("--mgcl-balance-alpha", type=float, default=0.5)
     p.add_argument("--mask-rate", type=float, default=0.2)
 
-    # total loss
     p.add_argument("--mask-loss-weight", "--mask-loss-lambda", dest="mask_loss_weight", type=float, default=1.25)
     p.add_argument("--dgi-loss-weight", type=float, default=1.0,
                    help="Training-only multiplier for the DGI loss; CE score fusion is unchanged.")
 
-    # distance weighting
     p.add_argument("--distweight-gamma", type=float, default=1.0)
 
-    # chunking
     p.add_argument("--edge-chunk-size", type=int, default=2000)
 
-    # spatial subgraphs
     p.add_argument("--num-subgraphs", type=int, default=2)
 
     return p
 
 
 def _normalize_args(args: argparse.Namespace) -> argparse.Namespace:
-    # Components of the SETA-CCC model.
     args.dgi_corrupt = "node_feat_shuffle"
     args.xformers_or_torch_attn = "xformers"
     args.apply_attention_on = "edge"
@@ -135,7 +124,7 @@ def _normalize_args(args: argparse.Namespace) -> argparse.Namespace:
 
 
 def _build_full_edge_keys(full_graph: Data, num_nodes: int, num_lr_vocab_model: int) -> np.ndarray:
-    """Key = ((src * N + dst) * V + lrid_shifted), where V = num_lr_vocab_model (=V_real+1)."""
+    """Encode ((src * N + dst) * V + lrid), with V including the padding token."""
     if not (hasattr(full_graph, "edge_index") and torch.is_tensor(full_graph.edge_index)):
         raise ValueError("full_graph.edge_index missing.")
     if not (hasattr(full_graph, "lr_ids") and torch.is_tensor(full_graph.lr_ids)):
@@ -161,7 +150,6 @@ def _build_full_edge_keys(full_graph: Data, num_nodes: int, num_lr_vocab_model: 
 
 
 def _propagate_aux_to_subgraph(full_graph: Data, sg: Data) -> None:
-    """Attach MGCL aux + dist config to a subgraph."""
     aux_fields = [
         "mgcl_expr_qnorm_lrgenes",
         "mgcl_lrid2lig_localcol",
@@ -209,12 +197,7 @@ def _propagate_aux_to_subgraph(full_graph: Data, sg: Data) -> None:
 
 
 class EMACallback(pl.Callback):
-    """
-    Exponential Moving Average callback for PyTorch Lightning.
-
-    EMA is updated only after optimizer steps. This matters when
-    accumulate_grad_batches > 1.
-    """
+    """Update EMA after optimizer steps, respecting gradient accumulation."""
 
     def __init__(self, decay: float = 0.999):
         super().__init__()
@@ -360,7 +343,6 @@ def _run(args, resources):
     except Exception:
         pass
 
-    # Load full graph
     train, val, test = get_dataset_train_val_test(
         root=args.dataset_download_dir,
         batch_size=args.batch_size,
@@ -385,13 +367,11 @@ def _run(args, resources):
 
     print(f"[data] (loaded graph) nodes={full_graph.num_nodes}, edges={full_graph.edge_index.size(1)}")
 
-    # Load preprocess config
     with open(args.config_json_path, "r", encoding="utf-8") as f:
         meta = json.load(f)
     resources.data["dataset"]["data_name"] = meta.get("data_name")
     resources.link_preprocessing(meta, args.config_json_path)
 
-    # Attach MGCL auxiliary data
     attach_mgcl_aux_to_graph(
         full_graph,
         meta,
@@ -400,7 +380,6 @@ def _run(args, resources):
         require_coords=True,
         require_lrscore=True,
     )
-    # LR vocab and single-shift convention
     if not hasattr(full_graph, "num_lr_vocab"):
         raise AttributeError("full_graph has no num_lr_vocab. Check data_loading_lr.")
 
@@ -424,7 +403,6 @@ def _run(args, resources):
 
     num_lr_vocab_model = V_real + 1
 
-    # Build encoder
     node_feature_dim = int(full_graph.x.size(1))
 
     encoder = Estimator(
@@ -457,7 +435,6 @@ def _run(args, resources):
     encoder.event_gate = EventResidualGate(encoder.edge_proj.in_features)
     resources.attach_attention(encoder)
 
-    # Build Lightning module
     module = DGILightning(
         encoder=encoder,
         num_lr_vocab=num_lr_vocab_model,
@@ -497,7 +474,6 @@ def _run(args, resources):
             except Exception:
                 pass
 
-    # Build MGCL full-edge keys
     try:
         keys = _build_full_edge_keys(
             full_graph,
@@ -520,7 +496,6 @@ def _run(args, resources):
     full_graph.node_global_idx = torch.arange(full_graph.num_nodes, dtype=torch.long)
     full_graph.edge_global_idx = torch.arange(full_graph.edge_index.size(1), dtype=torch.long)
 
-    # Build training graphs / subgraphs
     from esa.subgraphs_spa import build_style_subgraphs
 
     if int(args.num_subgraphs) <= 0:
@@ -563,12 +538,10 @@ def _run(args, resources):
         prefetch_factor=2 if int(args.num_workers) > 0 else None,
     )
 
-    # Callbacks
     callbacks = [RunLoggerCallback(vars(args), resources=resources)]
     ema_callback = EMACallback(decay=float(args.ema_decay))
     callbacks.append(ema_callback)
 
-    # Do not use early stopping; train for exactly --max-epochs.
     trainer = pl.Trainer(
         max_epochs=int(args.max_epochs),
         accelerator="gpu" if torch.cuda.is_available() else "cpu",
@@ -584,7 +557,6 @@ def _run(args, resources):
         precision="bf16-mixed" if bool(args.use_bfloat16) and torch.cuda.is_available() else "32",
     )
 
-    # Train, then use the final in-memory weights for inference
     print("[train] start")
     with resources.stage("training"):
         trainer.fit(module, train_dataloaders=train_loader)
@@ -611,7 +583,6 @@ def _run(args, resources):
     if not loaded:
         print("[EMA][WARN] in-memory EMA weights unavailable; using final raw weights.")
 
-    # Inference
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     module = module.to(device)
     module.eval()

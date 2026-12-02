@@ -1,4 +1,3 @@
-# esa/edge_dgi.py
 from __future__ import annotations
 
 import copy
@@ -11,7 +10,6 @@ from torch_geometric.data import Data
 
 
 def _get_lr_score_input(obj):
-    """Read the scalar LR expression input."""
     v = getattr(obj, "lr_score_input", None)
     if v is None:
         v = getattr(obj, "lr_scores", None)
@@ -19,7 +17,6 @@ def _get_lr_score_input(obj):
 
 
 def _set_lr_score_input(obj, v):
-    """Set the scalar LR expression input and its graph alias."""
     try:
         setattr(obj, "lr_score_input", v)
     except Exception:
@@ -31,18 +28,7 @@ def _set_lr_score_input(obj, v):
 
 
 class EdgeDGI(nn.Module):
-    """
-    Edge-level DGI wrapper for ESA-style encoders.
-
-    Expects:
-      encoder.encode(batch) -> dict with keys:
-        - "edge": [E, D]
-        - "graph": [G, D]
-        - "edge_graph_id": [E]  (edge -> which graph in batch)
-      bilin(z_edge, s_graph_matched) -> [E] logits
-
-    Node features are randomly permuted within each graph.
-    """
+    """Contrast event embeddings against node-feature permutations within each graph."""
 
     @staticmethod
     def _clone_batch(batch: Data) -> Data:
@@ -53,7 +39,6 @@ class EdgeDGI(nn.Module):
 
     @staticmethod
     def _corrupt_node_features(batch: Data) -> Data:
-        """Shuffle node features within each graph while keeping its structure fixed."""
         if (not hasattr(batch, "x")) or (batch.x is None) or (not isinstance(batch.x, torch.Tensor)):
             return batch
         x = batch.x
@@ -94,12 +79,6 @@ class EdgeDGI(nn.Module):
         bilin: nn.Module,
         ensure_edge_attr: Callable[[Data], None],
     ) -> Tuple[torch.Tensor, Dict[str, torch.Tensor]]:
-        """
-        Returns:
-          loss, aux
-        aux contains positive/negative logit means for training diagnostics.
-        """
-        # ---- positive ----
         ensure_edge_attr(batch)
         out_pos = encoder.encode(batch)
         z_pos, s_match_pos = self._match_graph_summary(out_pos)

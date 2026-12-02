@@ -9,36 +9,22 @@ from esa.mlp_utils import SmallMLP
 
 
 def _edge_adjacency_from_edge_index(sub_ei: torch.Tensor) -> torch.Tensor:
-    """
-    Build ESA shared-endpoint adjacency for directed edge tokens.
+    """Allow attention between directed edge tokens sharing any endpoint."""
+    src, dst = sub_ei[0], sub_ei[1]
 
-    Directed edges e1=(u,v) and e2=(x,y) are adjacent when they share a
-    source, share a target, or the source of either edge is the target of the
-    other edge. ``sub_ei`` has shape [2, m], and the returned boolean matrix
-    has shape [m, m]. True means that the two edge tokens can attend to one
-    another.
-    """
-    src, dst = sub_ei[0], sub_ei[1]  # [m]
-
-    # Expand to [m, m] for pairwise comparisons.
-    src_i = src.view(-1, 1)   # rows
-    src_j = src.view(1, -1)   # columns
+    src_i = src.view(-1, 1)
+    src_j = src.view(1, -1)
     dst_i = dst.view(-1, 1)
     dst_j = dst.view(1, -1)
 
-    # 1) Same source.
     same_src = src_i.eq(src_j)
 
-    # 2) Same target.
     same_dst = dst_i.eq(dst_j)
 
-    # 3) Source of the row edge equals target of the column edge.
     src_eq_dst = src_i.eq(dst_j)
 
-    # 4) Target of the row edge equals source of the column edge.
     dst_eq_src = dst_i.eq(src_j)
 
-    # Any shared endpoint makes the pair adjacent.
     Eadj = same_src | same_dst | src_eq_dst | dst_eq_src
 
     # A token is not its own structural neighbor.
@@ -46,27 +32,16 @@ def _edge_adjacency_from_edge_index(sub_ei: torch.Tensor) -> torch.Tensor:
     return Eadj
 
 
-# ----------------------------
-# ----------------------------
-
-
-# ----------------------------
-# Edge-level adjacency (STRUCTURALLY SPARSE, size bounded by K_eff)
 def get_adj_mask_from_edge_index_edge(
-    edge_index: torch.Tensor,        # [2, E_total] for all edges in this batch.
-    batch_size: int,                 # B
-    max_items: int,                  # Actual K for this batch, bounded by ESA.forward.
-    batch_mapping: torch.Tensor,     # [N_nodes_total] -> graph_id
+    edge_index: torch.Tensor,
+    batch_size: int,
+    max_items: int,
+    batch_mapping: torch.Tensor,
     xformers_or_torch_attn: str,
     use_bfloat16: bool = True,
     device: str | torch.device | None = None,
 ):
-    """Return an additive [B, 1, K_eff, K_eff] structural attention mask.
-
-    For each graph, only the first ``m_b`` rows and columns contain real edge
-    tokens. Structurally adjacent pairs receive zero bias and all other pairs
-    are blocked. The explicit boolean SDPA branch is intentionally disabled.
-    """
+    """Return additive attention bias: zero for adjacent tokens, otherwise -inf."""
     if xformers_or_torch_attn != "xformers":
         raise ValueError("Explicit torch attention is disabled; select xformers.")
     device = device or edge_index.device
@@ -78,32 +53,27 @@ def get_adj_mask_from_edge_index_edge(
     neg_inf = torch.finfo(torch.float32).min if not use_bfloat16 else -1e4
     mask = torch.full((B, K_eff, K_eff), neg_inf, dtype=dtype, device=device)
 
-    # Assign each edge to the graph containing its source node.
-    edge_batch_mapping = batch_mapping.index_select(0, edge_index[0])  # [E_total]
+    edge_batch_mapping = batch_mapping.index_select(0, edge_index[0])
 
     for b in range(B):
-        eid = (edge_batch_mapping == b).nonzero(as_tuple=True)[0]      # Batch-global edge IDs.
+        eid = (edge_batch_mapping == b).nonzero(as_tuple=True)[0]
         m = int(eid.numel())
         if m == 0:
             continue
 
-        m_b = min(m, K_eff)                       # Build only the real-token sub-block.
-        sub_ei = edge_index[:, eid[:m_b]]         # [2, m_b]
-        Eadj = _edge_adjacency_from_edge_index(sub_ei)  # [m_b, m_b] bool
+        m_b = min(m, K_eff)
+        sub_ei = edge_index[:, eid[:m_b]]
+        Eadj = _edge_adjacency_from_edge_index(sub_ei)
 
         fill_value = mask.min().item()
         blk = mask.new_full((m_b, m_b), fill_value)
         blk[Eadj] = 0
         mask[b, :m_b, :m_b] = blk
 
-    return mask.unsqueeze(1)  # [B, 1, K_eff, K_eff]
+    return mask.unsqueeze(1)
 
 
-# ----------------------------
-# Blocks
-# ----------------------------
 def _with_padding_key_mask(attn_bias, token_mask, query_length, reference):
-    """Block padding keys with an additive bias of the actual query/key shape."""
     if attn_bias is None:
         # Materialize query rows too: xformers does not broadcast a singleton
         # query dimension, and PMA's seed count differs from the event count.
@@ -223,7 +193,7 @@ class PMAComplete(nn.Module):
         use_bfloat16=True,
         num_mlp_layers=3,
         pre_or_post="post",
-        num_layers_for_residual=0,   # Retained for interface compatibility; unused here.
+        num_layers_for_residual=0,
         residual_dropout=0,
         use_mlp_ln=False,
         mlp_dropout=0,
@@ -242,14 +212,11 @@ class PMAComplete(nn.Module):
         self.pre_or_post = pre_or_post
         self.mlp_type = mlp_type
 
-        # PMA pools with ``num_outputs`` learned seeds.
         self.pma = PMA(dim_hidden, num_heads, num_outputs, dropout, xformers_or_torch_attn)
 
-        # Normalization.
         self.norm = LN(dim_hidden)
         self.norm_mlp = LN(dim_hidden)
 
-        # Optional MLP.
         if self.use_mlp:
             if self.mlp_type != "standard":
                 raise ValueError("The release model supports only standard MLP blocks")
@@ -259,15 +226,9 @@ class PMAComplete(nn.Module):
             )
 
     def forward(self, inp):
-        """Pool event tokens while preserving the SABComplete tuple interface.
-
-        Input ``X`` has shape [B, K, D]. The pooled seed representation ``Z``
-        has shape [B, num_outputs, D].
-        """
         X, edge_index, batch_mapping, max_items, adj_mask = inp[:5]
         token_mask = inp[5] if len(inp) > 5 else None
 
-        # Match SABComplete's pre-norm or post-norm convention.
         X_in = X
 
         # PMA uses seed->event attention: exclude padding, without applying the
@@ -277,9 +238,8 @@ class PMAComplete(nn.Module):
             pool_bias = _with_padding_key_mask(
                 None, token_mask, self.pma.S.size(1), X_in
             )
-        Z = self.pma(X_in, pool_bias)  # [B, num_outputs, D]
+        Z = self.pma(X_in, pool_bias)
 
-        # Optional MLP and residual connection.
         if self.use_mlp:
             Z_mlp = self.mlp(Z)
             if Z_mlp.shape == Z.shape:
@@ -468,13 +428,10 @@ class ESA(nn.Module):
 
     def forward(self, X, edge_index, batch_mapping, num_max_items, return_tokens: bool = False,
                 token_mask: torch.Tensor | None = None):
-        # X: [B,K,D] (densified)
         B, K_eff = X.shape[0], X.shape[1]
 
         valid_tokens = None
         if B > 1:
-            # Handle padding only for an actual multi-graph batch.
-            # Single-graph inputs retain the original attention computation.
             if token_mask is None:
                 item_graph_id = batch_mapping.index_select(0, edge_index[0])
                 counts = torch.bincount(item_graph_id, minlength=B)

@@ -1,27 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Token-balanced spatial subgraphs (esa.subgraphs_spa).
-
-This module builds CellNEST-style subgraphs for ESA training, but with a
-*token-balanced* constraint to avoid outlier receiver cells (dst) creating
-very large subgraphs.
-
-Assumptions
------------
-- The *training graph* is already exploded: each edge corresponds to one
-  (src_cell, dst_cell, LR) token. I.e., "edge_count == token_count".
-- Per-edge distance features exist (preferred):
-    - dist_raw_ij    : Euclidean distance (float)
-    - dist_weight_ij : distance weight (float), larger = closer
-
-Outputs
--------
-Each subgraph `Data` includes:
-- x, pos, edge_index
-- per-edge attributes (lr_ids, lr_scores, dist_weight_ij, ... if present)
-- `node_global_idx`: local->global node mapping
-- `edge_global_idx`: local->global edge mapping (w.r.t. the exploded graph)
-
-"""
 
 from __future__ import annotations
 
@@ -34,10 +11,6 @@ import numpy as np
 import torch
 from torch_geometric.data import Data
 
-
-# -----------------------------
-# Metadata / coords utilities
-# -----------------------------
 
 def _guess_metadata_dirs(dataset_dir: str) -> Sequence[str]:
     base = os.path.abspath(dataset_dir)
@@ -125,10 +98,6 @@ def load_spatial_coords_for_dataset(dataset_dir: str, expected_n: int) -> np.nda
     return _load_spatial_coords_from_h5ad(path, expected_n=expected_n)
 
 
-# -----------------------------
-# Core subgraph builder
-# -----------------------------
-
 def _as_numpy_1d(x) -> Optional[np.ndarray]:
     if x is None:
         return None
@@ -147,38 +116,23 @@ def _subset_edge_attr(arr, idx: np.ndarray) -> Optional[torch.Tensor]:
 
 
 def _inherit_mgcl_aux_local(g_full: Data, g_sub: Data, nodes_global: np.ndarray) -> None:
-    """Attach MGCL auxiliary tensors to subgraphs with local node slicing.
-
-    IMPORTANT:
-    - Per-node matrices MUST be sliced to subgraph node-set, so that after
-      PyG batching, their first dimension matches batch.num_nodes (same as x/pos).
-    - Small per-LR tables can be shared by reference.
-
-    Required fields for MGCL negative sampling / recompute:
-      - mgcl_expr_qnorm_lrgenes: [N_sub, G] float16/float32
-      - mgcl_lrid2lig_localcol, mgcl_lrid2rec_localcol: [V] int64
-      - mgcl_active_lrgenes (optional): [N_sub, G] bool
-    """
+    """Slice per-node auxiliary tensors to the subgraph; share per-LR tables."""
     # Mark the auxiliary tensors as local; mgcl_lightning validates this flag.
     g_sub.mgcl_aux_is_global = False
 
-    # nodes_global: numpy[int64] of length N_sub
     nodes_t = torch.as_tensor(nodes_global, dtype=torch.long)
 
-    # slice per-node tensors
     for name in ("mgcl_expr_qnorm_lrgenes", "mgcl_active_lrgenes"):
         t = getattr(g_full, name, None)
         if isinstance(t, torch.Tensor):
             idx = nodes_t.to(device=t.device)
             setattr(g_sub, name, t.index_select(0, idx).contiguous())
 
-    # share small per-LR tables by reference (no slicing needed)
     for name in ("mgcl_lrid2lig_localcol", "mgcl_lrid2rec_localcol"):
         t = getattr(g_full, name, None)
         if isinstance(t, torch.Tensor):
             setattr(g_sub, name, t)
 
-    # dist-weight config (scalar-ish). Keep names aligned with mgcl_lightning.
     for name in (
         "mgcl_dist_weight_mode",
         "mgcl_dist_sigma",
@@ -188,7 +142,6 @@ def _inherit_mgcl_aux_local(g_full: Data, g_sub: Data, nodes_global: np.ndarray)
     ):
         if hasattr(g_full, name):
             v = getattr(g_full, name)
-            # avoid 0-dim tensor being collated into weird shapes later
             if torch.is_tensor(v) and v.numel() == 1:
                 v = v.reshape(-1)[0].item()
             if isinstance(v, np.generic):
@@ -203,7 +156,6 @@ def _build_one_subgraph_from_edge_ids(
     orig_graph_idx: int,
     subgraph_idx: int,
 ) -> Data:
-    """Construct a Data subgraph from a list of global edge indices."""
 
     ei = g.edge_index
     if not isinstance(ei, torch.Tensor):
@@ -238,7 +190,6 @@ def _build_one_subgraph_from_edge_ids(
         "edge_global_idx": torch.as_tensor(edge_ids, dtype=torch.long),
     }
 
-    # common edge attributes
     for name in [
         "edge_attr",
         "lr_ids",
@@ -255,27 +206,22 @@ def _build_one_subgraph_from_edge_ids(
         if sub is not None:
             data_kwargs[name] = sub
 
-    # Graph alias for spatial weights.
     if "dist_weight_ij" in data_kwargs and "spatial_w" not in data_kwargs:
         data_kwargs["spatial_w"] = data_kwargs["dist_weight_ij"]
 
     g_sub = Data(**data_kwargs)
 
-    # Attach MGCL auxiliary tensors sliced to local nodes.
     _inherit_mgcl_aux_local(g_full=g, g_sub=g_sub, nodes_global=nodes)
 
-    # extra coordinate aliases for downstream code
     g_sub.coords = g_sub.pos
     g_sub.spatial_pos = g_sub.pos
 
-    # metadata
     if hasattr(g, "num_lr_vocab"):
         g_sub.num_lr_vocab = int(getattr(g, "num_lr_vocab"))
     g_sub.orig_graph_idx = int(orig_graph_idx)
     g_sub.subgraph_idx = int(subgraph_idx)
     g_sub.orig_num_nodes = int(num_nodes_global)
 
-    # helpful for swap_dst_lr: list local dsts
     try:
         g_sub.dst_nodes_local = torch.unique(g_sub.edge_index[1])
     except Exception:
@@ -297,7 +243,6 @@ def _collect_dst_to_edges(
     dist_raw_ij: Optional[np.ndarray] = None,
     dist_threshold: Optional[float] = None,
 ) -> Dict[int, List[int]]:
-    """Return dst -> list(edge_idx). Optionally filter by dist_raw_ij <= dist_threshold."""
 
     dst = edge_index[1].detach().cpu().numpy()
     M = int(edge_index.size(1))
@@ -325,7 +270,6 @@ def _split_and_sort_dst_edges(
     dist_weight_ij: Optional[np.ndarray],
     per_dst_cap: int,
 ) -> Dict[int, Deque[np.ndarray]]:
-    """For each dst: sort edges by dist_weight_ij desc, then split into chunks <= per_dst_cap."""
 
     out: Dict[int, Deque[np.ndarray]] = {}
     for dst, edges in dst_to_edges.items():
@@ -335,7 +279,6 @@ def _split_and_sort_dst_edges(
         e_arr = np.asarray(edges, dtype=np.int64)
         if dist_weight_ij is not None:
             w = dist_weight_ij[e_arr]
-            # descending: larger weight first
             order = np.argsort(-w, kind="mergesort")
             e_arr = e_arr[order]
 
@@ -358,17 +301,7 @@ def _pack_chunks_round_robin(
     window_size: int = 64,
     min_fill_ratio: float = 0.6,
 ) -> List[np.ndarray]:
-    """Pack dst chunks into bins of size ~ target_tokens.
-
-    Strategy
-    --------
-    - Iterate dst in XY order to keep locality.
-    - Each bin starts from a sliding window of dsts (size window_size) for locality.
-    - Pass-1: take at most one chunk per dst (prevents dst monopoly).
-    - Pass-2: allow additional chunks per dst within the same window.
-    - Pass-3: if the bin is still underfilled, expand to *global* dst_order
-      (wrap-around) to avoid very small subgraphs in low-density regions.
-    """
+    """Fill token-balanced bins in spatial order, expanding beyond the local window as needed."""
 
     def any_left() -> bool:
         for dq in dst_chunks.values():
@@ -401,7 +334,6 @@ def _pack_chunks_round_robin(
     while any_left():
         ptr = next_ptr(ptr)
         if ptr >= len(dst_order):
-            # wrap once
             ptr = next_ptr(0)
             if ptr >= len(dst_order):
                 break
@@ -467,7 +399,6 @@ def _pack_chunks_round_robin(
                 if tok >= target_tokens:
                     break
 
-        # fallback: if still empty, force-take the next available chunk
         if not edges_in_bin:
             forced = False
             for dst in dst_order:
@@ -483,7 +414,6 @@ def _pack_chunks_round_robin(
 
         bins.append(np.concatenate(edges_in_bin, axis=0))
 
-        # move ptr forward to progress spatially
         ptr = min(ptr + max(1, window_size // 2), len(dst_order))
 
     return bins
@@ -495,7 +425,6 @@ def build_style_subgraphs(
     total_subgraphs: int,
     **kwargs,
 ) -> List[Data]:
-    """Build token-balanced spatial subgraphs."""
 
     if not full_graphs:
         return []
@@ -507,7 +436,6 @@ def build_style_subgraphs(
     for g_idx, g0 in enumerate(full_graphs):
         g = g0
 
-        # coords: prefer g.pos (already loaded by train script)
         if getattr(g, "pos", None) is not None:
             if isinstance(g.pos, torch.Tensor):
                 coords = g.pos.detach().cpu().numpy()
@@ -520,14 +448,12 @@ def build_style_subgraphs(
         if coords.shape[0] != int(g.num_nodes):
             raise RuntimeError("coords.shape[0] != g.num_nodes")
 
-        # Optional explode. We intentionally do NOT support explode inside subgraphing.
         if bool(kwargs.get("explode_first", False)):
             raise RuntimeError(
                 "explode_first=True is not supported. Please explode LR bundles into per-LR edges before subgraphing."
             )
 
         if total_subgraphs <= 0 and kwargs.get("target_tokens", None) is None:
-            # no split
             if getattr(g, "pos", None) is None:
                 g.pos = torch.as_tensor(coords, dtype=torch.float32)
             all_subgraphs.append(g)
@@ -548,7 +474,6 @@ def build_style_subgraphs(
         if dist_threshold is not None:
             dist_threshold = float(dist_threshold)
 
-        # Derive target_tokens
         target_tokens = kwargs.get("target_tokens", None)
         if target_tokens is None or int(target_tokens) <= 0:
             if total_subgraphs <= 0:
@@ -558,7 +483,6 @@ def build_style_subgraphs(
         else:
             target_tokens = int(target_tokens)
 
-        # per-dst cap (must be <= target_tokens)
         per_dst_cap = kwargs.get("per_dst_cap", None)
         if per_dst_cap is None or int(per_dst_cap) <= 0:
             per_dst_cap = max(256, target_tokens // 2)
@@ -567,7 +491,6 @@ def build_style_subgraphs(
         window_size = int(kwargs.get("window_size", 64) or 64)
         min_fill_ratio = float(kwargs.get("min_fill_ratio", 0.6))
 
-        # 1) dst -> edges
         dst_to_edges = _collect_dst_to_edges(edge_index, dist_raw_ij=dist_raw, dist_threshold=dist_threshold)
         if not dst_to_edges:
             continue
@@ -575,10 +498,8 @@ def build_style_subgraphs(
         active_dst = np.asarray(list(dst_to_edges.keys()), dtype=np.int64)
         dst_order = _dst_order_by_xy(coords, active_dst)
 
-        # 2) sort + split heavy dst into chunks
         dst_chunks = _split_and_sort_dst_edges(dst_to_edges, dist_weight_ij=dist_weight, per_dst_cap=per_dst_cap)
 
-        # 3) pack chunks into token-balanced bins
         bins = _pack_chunks_round_robin(
             dst_order=dst_order,
             dst_chunks=dst_chunks,
@@ -587,7 +508,6 @@ def build_style_subgraphs(
             min_fill_ratio=min_fill_ratio,
         )
 
-        # 4) build Data subgraphs
         subgraphs_g: List[Data] = []
         for sid, edge_ids in enumerate(bins):
             g_sub = _build_one_subgraph_from_edge_ids(

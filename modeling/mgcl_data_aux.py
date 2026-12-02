@@ -1,4 +1,3 @@
-# modeling/mgcl_data_aux.py
 import os
 import json
 from typing import Optional
@@ -52,7 +51,6 @@ def attach_mgcl_aux_to_graph(
             return path
         return None
 
-    # Robust node count inference
     n_nodes = 0
     try:
         nn = getattr(g, "num_nodes", None)
@@ -82,7 +80,6 @@ def attach_mgcl_aux_to_graph(
         raise ValueError("[MGCL][aux] cannot infer n_nodes (missing num_nodes/x/edge_index).")
     e_edges = int(g.edge_index.size(1)) if hasattr(g, "edge_index") and isinstance(g.edge_index, torch.Tensor) else 0
 
-    # coords
     if (not hasattr(g, "pos")) or (getattr(g, "pos") is None):
         coords_path = _required_meta_file("coords_file") if require_coords else _optional_meta_file("coords_file")
         if coords_path:
@@ -112,7 +109,6 @@ def attach_mgcl_aux_to_graph(
         recmap_f = _required_meta_file("mgcl_lrid2rec_localcol_file")
         active_lrgenes_f = _required_meta_file("mgcl_active_lrgenes_file")
 
-    # active edge mask optional
     if not hasattr(g, "mgcl_active_edge_mask") or getattr(g, "mgcl_active_edge_mask") is None:
         if active_mask_f and os.path.isfile(active_mask_f):
             m = np.load(active_mask_f, allow_pickle=False)
@@ -163,7 +159,6 @@ def attach_mgcl_aux_to_graph(
         elif not ok_maps:
             print("[MGCL][aux] lrid2lig/rec localcol map missing -> lr_score_input recompute disabled.")
 
-    # ---- distance weight config ----
     dist_mode = meta.get("dist_weight_mode", None) or "gaussian"
     dist_sigma = meta.get("dist_sigma", None)
     dist_threshold = meta.get("dist_threshold", None)
@@ -191,7 +186,6 @@ def attach_mgcl_aux_to_graph(
     # radius; always preserve its actual distance when recomputing the kernel.
     g.mgcl_dist_clamp_to_threshold = False
 
-    # active threshold
     g.mgcl_active_expr_thr = float(
         meta.get("mgcl_active_expr_thr", None)
         or 0.0

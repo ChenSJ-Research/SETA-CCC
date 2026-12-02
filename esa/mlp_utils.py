@@ -2,7 +2,6 @@ from torch import nn
 
 
 class SmallMLP(nn.Module):
-    """Feed-forward block used by the manuscript Full ESA encoder."""
 
     def __init__(
         self,

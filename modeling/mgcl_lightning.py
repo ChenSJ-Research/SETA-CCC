@@ -47,9 +47,6 @@ class DGILightning(pl.LightningModule):
 
     @staticmethod
     def _scalar_float(x, default: float = 0.0) -> float:
-        """
-        Safely convert a possibly-collated value (float/int/tensor/list) to a python float.
-        """
         if x is None:
             return float(default)
         if isinstance(x, (list, tuple)):
@@ -107,7 +104,6 @@ class DGILightning(pl.LightningModule):
     ):
         super().__init__()
 
-        # ---- MGCL global aux ----
         self.register_buffer("mgcl_expr_global", None, persistent=False)
         self.register_buffer("mgcl_active_lrgenes_global", None, persistent=False)
         self.register_buffer("mgcl_lrid2lig_localcol_global", None, persistent=False)
@@ -175,9 +171,6 @@ class DGILightning(pl.LightningModule):
             temperature=float(mgcl_temperature),
         )
 
-    # ---------------------------------------------------------------------
-    # MGCL global auxiliary tables
-    # ---------------------------------------------------------------------
     def set_mgcl_global_aux(
             self,
             expr: Optional[torch.Tensor],
@@ -697,7 +690,6 @@ class DGILightning(pl.LightningModule):
 
         for k in range(num_neg):
             with torch.no_grad():
-                # Use a shallow clone so the clean batch remains unchanged.
                 b_neg = self._shallow_clone_for_neg(batch_clean)
                 b_neg = self._make_mgcl_negative_batch(b_neg, mi, neg_k=k)
                 valid = b_neg.mgcl_negative_valid.index_select(0, mi)
@@ -833,11 +825,7 @@ def infer_edge_scores_and_confidence_subgraphs(
         full_graph: Data,
         subgraphs_dataset,
 ) -> Tuple[np.ndarray, np.ndarray, Optional[np.ndarray], np.ndarray, np.ndarray]:
-    """Aggregate raw logits over the full candidate set, then compute CE scores once.
-
-    The second returned array is the CE score. Missing enabled-branch coverage
-    is an error, and never falls back to the other discriminator.
-    """
+    """Aggregate candidate-set logits before scoring; missing branch coverage is an error."""
     module.eval()
     device = next(module.parameters()).device
 

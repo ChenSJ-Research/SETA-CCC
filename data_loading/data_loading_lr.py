@@ -66,10 +66,7 @@ def _load_token_graph(
         meta_dir: str,
         pre_meta: dict,
 ):
-    """
-    Load the preprocess token graph where each edge = cell-LR-cell token.
-    Raw LR IDs are kept unchanged; the training script performs the model-side shift.
-    """
+    """Load one edge per CE; LR IDs are shifted only in the training script."""
     npz_path = _resolve_required_path(
         project_root,
         meta_dir,
@@ -125,9 +122,6 @@ def load_singlecell_esa(
     target_name: Optional[str] = None,
     **kwargs,
 ):
-    """
-    Load the standard preprocess token graph for SETA-CCC training.
-    """
     ig_dir = os.path.abspath(dataset_dir)
     data_name = os.path.basename(os.path.normpath(ig_dir))
 

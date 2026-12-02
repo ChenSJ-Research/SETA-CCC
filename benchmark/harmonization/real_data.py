@@ -1,18 +1,9 @@
 #!/usr/bin/env python3
-"""Harmonize native real-data baseline outputs for AUPRC or SI/RSI.
+"""Harmonize real-data baseline outputs.
 
-The final seqFISH+ benchmark used two deliberately different output views:
-
-* ``auprc`` uses every native score row, keeps monomeric L--R pairs only,
-  maps cell endpoints to cell types when needed, and averages duplicate events
-  at directed type-pair--LR resolution.
-* ``si-rsi`` applies each method's native positive-selection rule first and
-  retains the strongest score for duplicate directed programs. Giotto is
-  ranked by ``-log10(p.adj)`` and scCChain error is negated so that every
-  harmonized score has the same higher-is-stronger direction.
-
-CytoSignal and scCChain use native exported tables. This script does not run any baseline.
-"""
+AUPRC uses native scores, monomeric L–R pairs and mean duplicate scores.
+SI/RSI uses native positive selections and maximum duplicate scores;
+Giotto uses -log10(p.adj), and scCChain uses negated error."""
 
 from __future__ import annotations
 
@@ -379,7 +370,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True, help="Harmonized CSV/TSV")
     parser.add_argument("--metadata", type=Path, help="cell_id-to-cell_type mapping; required for CellNEST")
     parser.add_argument("--genes", type=Path, help="Gene list used to reproduce AUPRC symbol mapping")
-    parser.add_argument("--proxy-labels", type=Path, help="Frozen proxy-label table used for AUPRC symbol mapping")
+    parser.add_argument("--proxy-labels", type=Path, help="Proxy-label table for AUPRC symbol mapping")
     parser.add_argument("--chain-decisions", type=Path, help="all_chain_author_case_decisions.tsv for scCChain")
     parser.add_argument("--score-column", help="Score column in the supplied native output")
     parser.add_argument("--report", type=Path, help="Optional JSON mapping report")

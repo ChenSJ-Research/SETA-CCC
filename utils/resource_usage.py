@@ -1,9 +1,6 @@
-"""Persist run/stage resource measurements without changing model computations.
+"""Measure process-tree RSS and PyTorch CUDA allocator peaks.
 
-RSS is sampled for this process and its children. The process-tree RSS sum can
-double-count shared pages; it is not system-wide RAM usage. CUDA peaks describe
-PyTorch's allocator on the selected device, not all GPU processes or the driver.
-"""
+RSS may double-count shared pages; CUDA peaks cover only this process."""
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
@@ -34,7 +31,6 @@ class ResourceRecorder:
         self.output_dir = Path(output_dir)
         self.output_dir.mkdir(parents=True, exist_ok=True)
         self.path = self.output_dir / filename
-        # Reserve a new report; repeated runs must not overwrite an earlier run.
         while True:
             try:
                 with self.path.open("x", encoding="utf-8") as stream:
@@ -144,7 +140,7 @@ class ResourceRecorder:
                 self._warn(f"CUDA synchronization failed: {exc}")
 
     def capture_cuda(self):
-        """Call before any other callback resets CUDA's allocator peak counters."""
+        """Read allocator peaks before another callback resets them."""
         if not self._track_cuda:
             return
         try:
@@ -205,7 +201,6 @@ class ResourceRecorder:
         }
 
     def attach_attention(self, encoder):
-        """Observe shapes/backend selections only; hooks never read GPU tensor values."""
         for name, layer in encoder.named_modules():
             if layer.__class__.__name__ == "SABComplete":
                 kind = {0: "global_event_SAB", 1: "structure_masked_event_attention",

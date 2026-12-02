@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
-"""Compute the final pairwise rank similarity index (RSI).
+"""Compute pairwise RSI from selected directed cell-type-pair–LR programs.
 
-Ranks are descending by score with ``event_key`` as the deterministic tie
-breaker. Rank normalization uses the full selected-program set size, including
-programs whose score is missing. Common programs lacking a rank in either
-method are omitted from the mean, matching the original evaluation code.
-"""
+Rank by descending score, then event key. Normalize by the full selected-set
+size, including missing scores; omit shared programs unranked in either method."""
 
 from __future__ import annotations
 

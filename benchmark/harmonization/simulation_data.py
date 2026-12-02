@@ -1,13 +1,8 @@
 #!/usr/bin/env python3
-"""Harmonize final simulation baseline exports without running the methods.
+"""Harmonize simulation baseline outputs.
 
-``ap`` mode is available only for the four methods compared by simulation AP:
-CellNEST, COMMOT, and scCChain here, plus SETA-CCC scores handled directly by
-the metric script. ``ba`` mode preserves the native binary rules for all seven
-baselines. Cluster-level methods remain group-pair--LR programs; the simulation
-BA script expands them to the single-cell event domain. Event-level methods are
-written as ``event_id, src, dst, lr_id, score, predicted_positive``.
-"""
+AP accepts CellNEST, COMMOT and scCChain event scores; BA accepts all seven
+baselines. Group-pair–LR calls are expanded by simulation_BA.py."""
 
 from __future__ import annotations
 
@@ -366,7 +361,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["ap", "ba"], required=True)
     parser.add_argument("--input", type=Path, required=True, help="Native/exported output")
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--candidates", type=Path, help="Frozen candidate event table")
+    parser.add_argument("--candidates", type=Path, help="Candidate event table")
     parser.add_argument("--cells", type=Path, help="cell_index/cell_id/group mapping")
     parser.add_argument("--lr-map", type=Path, help="LR ID and native-LR mapping")
     parser.add_argument("--program-calls", type=Path, help="COMMOT cluster permutation calls")

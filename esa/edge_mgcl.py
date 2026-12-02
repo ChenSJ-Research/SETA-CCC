@@ -1,4 +1,3 @@
-# esa/edge_mgcl.py (MGCL-only: edge masking + contrastive edge scoring)
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -10,22 +9,17 @@ import torch.nn as nn
 
 @dataclass
 class MaskCache:
-    """Cache returned by apply_mask*() for MGCL masked-edge scoring."""
+    """Cache masked edge indices and features for symmetric views."""
 
-    mask_edge_idx: torch.Tensor   # (M,)
+    mask_edge_idx: torch.Tensor
     mask_lrscore_edge_idx: torch.Tensor  # (Ms,) subset of masked edges where LRscore is also masked
-    target_v: torch.Tensor        # (M, d_lr)
-    valid_edge: torch.Tensor      # (E,) bool
-    saved_v: torch.Tensor         # (M, d_lr)
+    target_v: torch.Tensor
+    valid_edge: torch.Tensor
+    saved_v: torch.Tensor
 
 
 class EdgeMasker(nn.Module):
-    """Lightweight edge masker: masks v_lr (LR id embedding) and optionally LRscore in edge_attr.
-
-    This is the encoder-side part of MGCL edge masking:
-      - Positive edges: the masked true edges (their indices are returned in cache.mask_edge_idx)
-      - The model is trained to give these masked edges high scores, while giving corrupted/non-edge samples low scores.
-    """
+    """Mask LR embeddings and a subset of their scalar LR scores."""
 
     def __init__(
         self,
@@ -44,7 +38,6 @@ class EdgeMasker(nn.Module):
         self.mask_lr_enc_token = nn.Parameter(torch.zeros(1, self.d_lr))
         nn.init.xavier_normal_(self.mask_lr_enc_token)
 
-        # Optionally mask the scalar LRscore (lrscoreinput) that follows the LR embedding block.
         # By default we assume edge_attr = [v_lr(d_lr), lr_scalar(1), dist_feat(1), ...].
         rate = float(mask_lrscore_rate)
         rate = max(0.0, min(1.0, rate))
@@ -126,7 +119,6 @@ class EdgeMasker(nn.Module):
         saved_v = batch.edge_attr.index_select(0, mask_idx)[:, : self.d_lr].clone()
         batch.edge_attr[mask_idx, : self.d_lr] = self.mask_lr_enc_token.expand(mask_idx.numel(), -1)
 
-        # Optionally mask LRscore (scalar lrscoreinput) on a subset of the masked edges.
         mask_lrscore_edge_idx = mask_idx.new_zeros((0,), dtype=torch.long)
         if self.mask_lrscore:
             j = int(self.lrscore_index) if self.lrscore_index is not None else int(self.d_lr)
@@ -145,7 +137,6 @@ class EdgeMasker(nn.Module):
                             mask_lrscore_edge_idx = torch.tensor(keep, device=batch.edge_attr.device, dtype=torch.long) if len(keep) > 0 else mask_idx.new_zeros((0,), dtype=torch.long)
 
                 else:
-                    # Sample a subset from mask_idx according to mask_lrscore_rate.
                     if float(self.mask_lrscore_rate) >= 1.0:
                         mask_lrscore_edge_idx = mask_idx
                     elif float(self.mask_lrscore_rate) > 0.0:
@@ -160,11 +151,7 @@ class EdgeMasker(nn.Module):
 
 
 class EdgeMGCL(nn.Module):
-    """Discriminator for masked-event contrastive logits.
-
-    The streaming InfoNCE loss and inverse-frequency weights are computed by
-    DGILightning. Logits and CE scores are not calibrated probabilities.
-    """
+    """Score masked events; DGILightning computes the weighted InfoNCE loss."""
 
     def __init__(
         self,

@@ -1,5 +1,3 @@
-"""Locally anchored ESA residual gates with deterministic initialization."""
-
 import math
 
 import torch
@@ -8,7 +6,6 @@ from torch.nn import functional as F
 
 
 class EventResidualGate(nn.Module):
-    """Apply the adaptive event-wise residual gate used by the Full model."""
 
     def __init__(self, hidden_dim: int):
         super().__init__()
@@ -21,7 +18,6 @@ class EventResidualGate(nn.Module):
         if local.shape != contextual.shape:
             raise ValueError(f"Event representations must be aligned: {local.shape}, {contextual.shape}")
         # Compute the interpolation and scalar logit in float32 under mixed precision.
-        # The projection retains its original input dtype and autocast behavior.
         with torch.autocast(device_type=contextual.device.type, enabled=False):
             anchor = local.float()
             delta = contextual.float() - anchor

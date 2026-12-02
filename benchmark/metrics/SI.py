@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
-"""Compute the final pairwise similarity index (SI).
+"""Compute pairwise SI from selected directed cell-type-pair–LR programs.
 
-The input is a long CSV/TSV containing ``method``, the four directed program
-keys, and ``score``. Program duplicates retain their strongest score, although
-SI itself depends only on program membership. The output is a symmetric TSV
-matrix.
-"""
+Input columns: method, src_cell_type, dst_cell_type, ligand, receptor, score.
+Duplicates retain the maximum score; SI uses membership only."""
 
 from __future__ import annotations
 
@@ -55,7 +52,7 @@ def normalize_programs(frame: pd.DataFrame) -> pd.DataFrame:
 
 
 def build_rank_map(frame: pd.DataFrame) -> tuple[set[str], dict[str, int] | None, int]:
-    """Reproduce the rank convention used by the original SI/RSI scripts."""
+    """Rank descending scores, breaking ties by event key."""
     event_set = set(frame["event_key"].astype(str))
     scored = frame.dropna(subset=["score"]).copy()
     if len(scored) == 0:

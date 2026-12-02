@@ -1,15 +1,7 @@
 #!/usr/bin/env python3
-"""Compute real-data proxy-label AUPRC on the frozen type-pair--LR space.
+"""Compute proxy-label AUPRC on directed cell-type-pair–LR units.
 
-Input score tables must already be harmonized to one row per directed
-``(src_cell_type, dst_cell_type, ligand, receptor)`` unit. Units absent from
-the score table are tied immediately below the lowest observed score, exactly
-as in the final real-data benchmark.
-
-Example
--------
-python AUPRC.py --labels proxy_labels.csv --scores cellchat.tsv --out result.json
-"""
+Input scores must be unique per unit. Unscored units tie below all observed scores."""
 
 from __future__ import annotations
 
@@ -48,7 +40,7 @@ def normalize_key(frame: pd.DataFrame) -> pd.DataFrame:
 
 
 def lowest_rank(scores: pd.Series) -> pd.Series:
-    """Place all unscored units in one tie below every observed score."""
+    """Tie all unscored units below every observed score."""
     floor = np.nextafter(float(scores.min()), -np.inf) if scores.notna().any() else 0.0
     return scores.fillna(floor)
 
@@ -91,7 +83,7 @@ def evaluate_proxy_auprc(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--labels", type=Path, required=True, help="Frozen proxy-label CSV/TSV")
+    parser.add_argument("--labels", type=Path, required=True, help="Proxy-label CSV/TSV")
     parser.add_argument("--scores", type=Path, required=True, help="Harmonized score CSV/TSV")
     parser.add_argument("--label-column", default="support_label")
     parser.add_argument("--score-column", default="score")

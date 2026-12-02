@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-"""Compute simulation average precision (AP) on the full event domain.
+"""Compute simulation AP over directed non-self cell-pair–LR events.
 
-This is a simulation-only metric. The truth domain consists of all directed
-non-self ``(sender cell, receiver cell, LR)`` events. Unscored events retain
-their truth labels and share one score below every observed score. A supplied
-``matched_ids.parquet`` additionally reports AP on the frozen 1:1 matched
-positive/negative subset.
-"""
+Unscored events share a score below all observed scores. An optional matched
+positive/negative table also evaluates the specified 1:1 subset."""
 
 from __future__ import annotations
 
@@ -53,7 +49,7 @@ def full_domain_ap(
     total_positives: int,
     floor: float,
 ) -> float:
-    """Pool unscored positive and negative events at one common lowest score."""
+    """Pool unscored positive and negative events at one lowest score."""
     y = np.asarray(scored_labels, dtype=bool)
     scores = np.asarray(scored_values, dtype=float)
     missing_positive = total_positives - int(y.sum())
@@ -128,8 +124,8 @@ def evaluate_simulation_ap(
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scores", type=Path, required=True, help="Harmonized event scores")
-    parser.add_argument("--truth", type=Path, required=True, help="Frozen truth_factors.npz")
-    parser.add_argument("--matched", type=Path, help="Optional frozen matched_ids.parquet")
+    parser.add_argument("--truth", type=Path, required=True, help="Event truth_factors.npz")
+    parser.add_argument("--matched", type=Path, help="Optional matched_ids.parquet")
     parser.add_argument("--event-column", default="event_id")
     parser.add_argument("--score-column", default="score")
     parser.add_argument("--floor", type=float, help="Explicit score below every observed score")

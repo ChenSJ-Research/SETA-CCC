@@ -22,4 +22,10 @@ pip install -r requirements.txt
 
 We provide a step-by-step [tutorial](Tutorial.ipynb) using the seqFISH+ mouse cortex dataset.
 
-The tutorial covers data preprocessing, model training, communication event inference, and GMM-based confidence stratification.
+The tutorial covers data preprocessing, model training, communication event inference, and GMM-based score stratification.
+
+## Data resources
+
+The seqFISH+ H5AD contains converted counts, spatial coordinates and cell-type annotations from [drieslab/spatial-datasets](https://github.com/drieslab/spatial-datasets/tree/master/data/2019_seqfish_plus_SScortex), distributed under the [MIT License](data/LICENSE-spatial-datasets-MIT.txt). It contains no raw microscopy images. Study: [Eng et al., Nature (2019)](https://doi.org/10.1038/s41586-019-1049-y); source data: [CaiGroup/seqFISH-PLUS](https://github.com/CaiGroup/seqFISH-PLUS).
+
+`LRdatabase/cellchat_mouse_v2.csv` is a modified export of the interaction table in [CellChatDB.mouse](https://github.com/jinworks/CellChat/blob/main/data/CellChatDB.mouse.rda), distributed under [GPL-3.0](LRdatabase/LICENSE-CellChat-GPL-3.0.txt). The export retains Secreted Signaling, ECM-Receptor and Cell-Cell Contact records, prefers gene-symbol fields, keeps combined receptor rows, adds receptor-subunit rows and removes exact duplicates. Source: [CellChat](https://github.com/jinworks/CellChat); citation: [Jin et al., Nature Protocols (2024)](https://doi.org/10.1038/s41596-024-01045-4).

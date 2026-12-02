@@ -1,19 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-"""
-SETA-CCC seqFISH preprocessing.
-
-This release supports h5ad and Visium inputs. The ESA branch applies quantile
-normalization to all genes, while node features use log1p -> HVG -> PCA.
-
-Only preprocessing products required by the final SETA-CCC model are emitted.
-
-Contact ligand-receptor pairs are identified from the LR database Annotation
-column and controlled by ``juxtacrine_distance`` and ``block_juxtacrine``.
-Self-loops are controlled exclusively by ``allow_self_loop``; blocking
-juxtacrine pairs also removes their self-loops.
-"""
 
 import os
 import json
@@ -32,7 +19,6 @@ import torch
 from utils.spatial import gaussian_distance_weight, sigma_from_threshold_epsilon
 from utils.resource_usage import ResourceRecorder
 
-# Quantile normalization used by the ESA branch.
 try:
     import qnorm
 except ImportError as e:
@@ -41,14 +27,11 @@ except ImportError as e:
     ) from e
 
 
-# Basic utilities.
-
 def ensure_dir(path: str):
     os.makedirs(path, exist_ok=True)
 
 
 def relative_artifact_path(path: Optional[str], metadata_dir: str) -> Optional[str]:
-    """Store generated artifact paths relative to the preprocess config."""
     if path is None or str(path).strip() == "":
         return path
     return os.path.relpath(os.path.abspath(path), start=os.path.abspath(metadata_dir))
@@ -103,9 +86,6 @@ def normalize_data_type(dt: str) -> str:
     if dt1 in mapping:
         return mapping[dt1]
     return dt0
-
-
-# Quality control and count/coordinate loading.
 
 
 def _is_mostly_integer_nonneg(X, sample_n: int = 200000, tol: float = 1e-6) -> bool:
@@ -238,8 +218,6 @@ def drop_nonfinite_spatial_cells(
     return adata
 
 
-# Visium spot adapter.
-
 def read_visium_as_spot_adata(
     h5ad_path: str,
     *,
@@ -248,12 +226,6 @@ def read_visium_as_spot_adata(
     to_um: bool = True,
     spot_diameter_um: float = 55.0,
 ) -> sc.AnnData:
-    """Load a Visium h5ad and convert it to one graph node per spot.
-
-    The h5ad must contain an expression matrix in ``X``, ``layers['counts']``,
-    or ``raw.X``, plus coordinates in ``obsm['spatial']`` or common coordinate
-    columns. ``scalefactors_json`` points to an external scalefactors file.
-    """
 
     if not os.path.isfile(h5ad_path):
         raise ValueError(f"[VISIUM] data_from must be an h5ad file, got: {h5ad_path}")
@@ -318,8 +290,6 @@ def read_visium_as_spot_adata(
     return adata
 
 
-# Ligand-receptor database loading.
-
 def _read_lr_db_standard(database_path: str) -> pd.DataFrame:
     df = pd.read_csv(database_path)
     cols = {str(c).strip().lower(): c for c in df.columns}
@@ -380,12 +350,7 @@ def extract_contact_lr_pairs(df_db: pd.DataFrame) -> set[tuple[str, str]]:
 
 
 def infer_juxtacrine_distance(args, coordinates: np.ndarray) -> float:
-    """Resolve the distance cutoff for contact ligand-receptor pairs.
-
-    A positive user-supplied value takes precedence. Otherwise, use the Visium
-    spot diameter for coordinates converted to micrometres, or the median
-    first-nearest-neighbor distance for other inputs.
-    """
+    """Use an explicit cutoff, the Visium spot diameter, or median nearest-neighbor distance."""
     if float(args.juxtacrine_distance) > 0:
         return float(args.juxtacrine_distance)
 
@@ -408,8 +373,6 @@ def infer_juxtacrine_distance(args, coordinates: np.ndarray) -> float:
         raise ValueError("[JUxta] Failed to infer juxtacrine distance from coordinates.")
     return float(np.median(nn))
 
-
-# Data loading with counts, quantile-normalized, and log-transformed outputs.
 
 def read_data(args):
     print("[IO] Reading input data...")
@@ -527,8 +490,6 @@ def read_data(args):
     return cell_vs_gene, gene_ids, coordinates, cell_barcodes, adata_log
 
 
-# Label export.
-
 def export_celltype_labels(adata_log: sc.AnnData, args, obs_col: str = "Cell_class"):
     if obs_col is None or str(obs_col).strip() == "":
         print("[CELLTYPE] obs_col is empty, skip.")
@@ -586,8 +547,6 @@ def resolve_obs_column(adata_log: sc.AnnData, requested: str, *, aliases: Option
 
     return None
 
-
-# Spatial graph construction with KD-tree radius neighbors.
 
 def _sigma_from_threshold_epsilon(th: float, eps: float) -> float:
     return sigma_from_threshold_epsilon(th, eps)
@@ -724,8 +683,6 @@ def compute_adaptive_radius_from_knn(
     return R, stats
 
 
-# MGCL auxiliary inputs.
-
 def export_mgcl_aux(
     *,
     args,
@@ -791,8 +748,6 @@ def export_mgcl_aux(
         "mgcl_dist_cfg_file": dist_cfg_file,
     }
 
-
-# ESA candidate-event construction with contact LR rules.
 
 def run_preprocess_esa(
     args,
@@ -903,7 +858,6 @@ def run_preprocess_esa(
 
             edge_ids = np.where(mask_edges)[0]
 
-            # CellNEST-style contact LR rule.
             if (lig, rec) in contact_lr_pairs:
                 if block_juxtacrine == 1:
                     continue
@@ -1100,12 +1054,10 @@ def filter_empty_nodes(adata: sc.AnnData, *, stage: str = "") -> sc.AnnData:
 
     return adata
 
-# Command-line entry point.
 
 def build_argparser():
     parser = argparse.ArgumentParser()
 
-    # Self-loop switch.
     self_loop_group = parser.add_mutually_exclusive_group()
     self_loop_group.add_argument(
         "--allow_self_loop",
@@ -1133,7 +1085,6 @@ def build_argparser():
 
     parser.add_argument("--h5ad_counts_layer", type=str, default="counts")
 
-    # Visium options.
     parser.add_argument(
         "--visium_scalefactors_json",
         type=str,
@@ -1147,30 +1098,23 @@ def build_argparser():
     parser.set_defaults(visium_to_um=True)
     parser.add_argument("--visium_spot_diameter_um", type=float, default=55.0)
 
-    # Output paths.
     parser.add_argument("--metadata_to", type=str, default="metadata/")
     parser.add_argument("--data_to", type=str, default="input_graph/")
 
-    # Cell-type and subtype column names.
     parser.add_argument("--celltype_obs_col", type=str, default="Cell_class")
     parser.add_argument("--subtype_obs_col", type=str, default="Neuron_cluster_ID")
 
-    # QC
     parser.add_argument("--filter_min_cell", type=int, default=3)
-    # Adaptive spatial neighborhood used by the final SETA-CCC model.
     parser.add_argument("--neighbor_base_radius", type=float, default=200.0)
     parser.add_argument("--neighbor_k", type=int, default=6)
     parser.add_argument("--neighbor_p", type=float, default=0.9)
 
-    # Gaussian distance weights.
     parser.add_argument("--dist_sigma", type=float, default=None)
     parser.add_argument("--dist_epsilon", type=float, default=0.1)
 
-    # ESA parameters.
     parser.add_argument("--database_path", type=str, default="database/CellNEST_database.csv")
     parser.add_argument("--threshold_gene_exp", type=float, default=98.0)
 
-    # CellNEST-style contact LR handling.
     parser.add_argument(
         "--juxtacrine_distance",
         type=float,
@@ -1213,12 +1157,10 @@ def _run_preprocessing(args, resources):
     print(f"[*] data_to = {args.data_to}")
     print(f"[*] metadata_to = {args.metadata_to}")
 
-    # Load data.
     cell_vs_gene, gene_ids, coordinates, cell_barcodes, adata_log = read_data(args)
     resources.data["dataset"].update(data_name=args.data_name, num_qc_genes=len(gene_ids))
     print("[IO] Data ready for spatial graph & ESA.")
 
-    # Infer juxtacrine_distance unless supplied explicitly.
     args._juxtacrine_distance = infer_juxtacrine_distance(args, coordinates)
     print(f"[JUxta] juxtacrine_distance = {args._juxtacrine_distance:.6g}")
     print(f"[JUxta] block_juxtacrine = {int(args.block_juxtacrine)}")
@@ -1226,7 +1168,6 @@ def _run_preprocessing(args, resources):
     if not np.array_equal(adata_log.obs.index.values.astype(str), cell_barcodes.astype(str)):
         raise ValueError("[NODE] adata_log.obs.index and cell_barcodes have inconsistent ordering.")
 
-    # Resolve cell-type and subtype columns.
     celltype_aliases = [
         "Cell_class", "cell_class", "cell_types",
         "celltype", "cell_type", "CellType", "cellType",
@@ -1346,7 +1287,6 @@ def _run_preprocessing(args, resources):
     np.save(node_feat_path, node_feat)
     print(f"[NODE] Node features saved: {node_feat_path}  shape={node_feat.shape}")
 
-    # Spatial neighbors.
     neighbor_threshold, knn_stats = compute_adaptive_radius_from_knn(
         coordinates,
         k=int(args.neighbor_k),
@@ -1381,7 +1321,6 @@ def _run_preprocessing(args, resources):
         epsilon=dist_epsilon,
     )
 
-    # ESA preprocessing.
     run_preprocess_esa(
         args=args,
         cell_vs_gene=cell_vs_gene,

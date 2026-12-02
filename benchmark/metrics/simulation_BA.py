@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-"""Compute simulation balanced accuracy (BA) at single-cell event resolution.
+"""Compute simulation BA over directed non-self cell-pair–LR events.
 
-This is a simulation-only metric. Event-level calls are evaluated directly.
-For cluster/group-level methods, every positive directed group-pair--LR program
-is expanded algebraically to all matching non-self cell pairs, reproducing the
-final benchmark without materializing the full event table. The optional
-matched-negative table evaluates the same calls on the frozen 1:1 subset.
-"""
+Group-level calls expand algebraically to matching cell pairs. An optional
+matched positive/negative table evaluates the specified 1:1 subset."""
 
 from __future__ import annotations
 

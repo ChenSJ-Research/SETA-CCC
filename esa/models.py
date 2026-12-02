@@ -122,66 +122,52 @@ class Estimator(pl.LightningModule):
 
         self.st_fast = ESA(**st_args)
 
-        # Project contextualized event tokens into graph_dim for contrastive scoring.
         self.event_gate = None
-        self.edge_proj = nn.Linear(self.hidden_dims[0], self.graph_dim)  # [D_hidden] -> [graph_dim]
+        self.edge_proj = nn.Linear(self.hidden_dims[0], self.graph_dim)
 
         # Retain this checkpoint tensor and its initialization RNG consumption.
         # CE encoding bypasses it; removing it changes later discriminator initialization.
         self.output_mlp = nn.Linear(self.graph_dim, 1)
 
-    # DGI/MGCL encoding interface for full graphs and spatial subgraphs.
     def encode(self, batch):
-        """Return event, graph, and event-to-graph embeddings."""
-        # Use a registered parameter to select the model device.
         dev = self.edge_proj.weight.device
 
-        # Required graph tensors.
         x: torch.Tensor = batch.x.to(dev, non_blocking=True)
         edge_index: torch.Tensor = batch.edge_index.to(dev, non_blocking=True)
-        # Build a safe node-to-graph mapping.
         if hasattr(batch, "batch") and (batch.batch is not None):
-            # GeoDataLoader supplies this mapping during training.
             batch_mapping: torch.Tensor = batch.batch.to(dev, non_blocking=True)
         else:
-            # A bare Data object is treated as one graph.
             if hasattr(batch, "x") and isinstance(batch.x, torch.Tensor):
                 N = batch.x.size(0)
             else:
-                # Fall back to the largest node ID.
                 N = int(batch.edge_index.max().item()) + 1
             batch_mapping = torch.zeros(N, dtype=torch.long, device=dev)
         edge_attr: torch.Tensor | None = getattr(batch, "edge_attr", None)
         if edge_attr is not None:
             edge_attr = edge_attr.to(dev, dtype=x.dtype, non_blocking=True)
 
-        # 1) Construct event-token states h with shape [E, hidden_dims[0]].
         src, dst = edge_index[0], edge_index[1]
         source = x.index_select(0, src)
         target = x.index_select(0, dst)
-        h = torch.cat((source, target), dim=1)  # [E, 2*node_dim]
+        h = torch.cat((source, target), dim=1)
         if (self.edge_dim is not None) and (edge_attr is not None):
-            # edge_attr already matches the model device and dtype.
-            h = torch.cat((h, edge_attr), dim=1)  # [E, 2*node_dim + edge_dim]
+            h = torch.cat((h, edge_attr), dim=1)
 
-        # Match the input to the event MLP parameter device and dtype.
         h = h.to(device=dev, dtype=self.node_edge_mlp.mlp[0].weight.dtype, non_blocking=True)
-        h = self.node_edge_mlp(h)  # [E, hidden_dims[0]]
+        h = self.node_edge_mlp(h)
 
-        # 2) Graph ID for each event token.
-        edge_gid = batch_mapping.index_select(0, src)  # [E]
+        edge_gid = batch_mapping.index_select(0, src)
         num_graphs = int(edge_gid.max().item()) + 1 if edge_gid.numel() > 0 else 1
-        per_graph_E = torch.bincount(edge_gid, minlength=num_graphs)  # [B]
+        per_graph_E = torch.bincount(edge_gid, minlength=num_graphs)
         kmax = int(per_graph_E.max().item()) if per_graph_E.numel() > 0 else 1
 
-        # 3) densify & ESA -> graph emb
         K = max(1, kmax)
         tokens, token_mask = to_dense_batch(
             h,
             edge_gid,
             fill_value=0,
             max_num_nodes=K,
-        )  # tokens = Z0_dense, [B,K,H]
+        )
 
         graph_emb, zL_dense = self.st_fast(
             tokens,
@@ -190,17 +176,16 @@ class Estimator(pl.LightningModule):
             num_max_items=K,
             return_tokens=True,
             token_mask=token_mask,
-        )  # graph_emb: [B, graph_dim], zL_dense: [B,K,H]
+        )
 
-        # restore dense token output back to original sparse edge order
         edge_pos = torch.empty_like(edge_gid)
         for g in range(num_graphs):
             idx = (edge_gid == g).nonzero(as_tuple=False).view(-1)
             edge_pos[idx] = torch.arange(idx.numel(), device=dev, dtype=torch.long)
 
-        zL = zL_dense[edge_gid, edge_pos]  # [E,H], contextualized edge tokens
+        zL = zL_dense[edge_gid, edge_pos]
         mixed = self.event_gate(h, zL) if self.event_gate is not None else zL
-        z_edge = self.edge_proj(mixed)  # [E,graph_dim]
+        z_edge = self.edge_proj(mixed)
 
         # DGI requires event and graph embeddings in the same space.
         assert z_edge.size(1) == graph_emb.size(1) == self.graph_dim

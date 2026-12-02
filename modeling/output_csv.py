@@ -1,4 +1,3 @@
-# modeling/output_csv.py
 import os
 import json
 import numpy as np
@@ -19,11 +18,7 @@ def save_result_csv(
     out_dir: str,
     config_json_path: str,
 ):
-    """Write complete-candidate CE scores to result.csv.
-
-    All existing result columns are retained for downstream table compatibility.
-    The confidence column is the centered DGI/MGCL CE score.
-    """
+    """Write result.csv; confidence contains the centered DGI/MGCL CE score."""
     E = int(graph.edge_index.size(1))
     if torch.is_tensor(score_raw):
         score_raw = score_raw.detach().cpu().numpy()

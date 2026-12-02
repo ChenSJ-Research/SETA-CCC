@@ -1,4 +1,3 @@
-"""CE scores normalized over the complete candidate set, independent of batching."""
 from __future__ import annotations
 
 import numpy as np
@@ -44,11 +43,9 @@ def centered_score(values, n_events, branch):
 
 
 def compute_scores(dgi_logit, mgcl_logit, *, n_events):
-    """Call once, after assembling every event in one complete candidate set.
+    """Score the complete candidate set using population standard deviations (ddof=0).
 
-    std uses ddof=0. Both self-supervised branches are required.
-    No finite-value filtering, missing-value imputation, or chunk normalization.
-    """
+    Both branches are required; scores are not filtered or imputed."""
     if not isinstance(n_events, (int, np.integer)) or n_events <= 0:
         raise ValueError("n_events must be a positive complete-candidate event count")
     dgi = validate_logits(dgi_logit, n_events, "DGI")
