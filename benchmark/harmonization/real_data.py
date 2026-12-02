@@ -3,7 +3,7 @@
 
 The final seqFISH+ benchmark used two deliberately different output views:
 
-* ``auprc`` uses every archived score row, keeps monomeric L--R pairs only,
+* ``auprc`` uses every native score row, keeps monomeric L--R pairs only,
   maps cell endpoints to cell types when needed, and averages duplicate events
   at directed type-pair--LR resolution.
 * ``si-rsi`` applies each method's native positive-selection rule first and
@@ -11,8 +11,7 @@ The final seqFISH+ benchmark used two deliberately different output views:
   ranked by ``-log10(p.adj)`` and scCChain error is negated so that every
   harmonized score has the same higher-is-stronger direction.
 
-CytoSignal and scCChain inputs are the audited native export tables described
-in the benchmark source manifest. This script does not run any baseline.
+CytoSignal and scCChain use native exported tables. This script does not run any baseline.
 """
 
 from __future__ import annotations
@@ -127,7 +126,7 @@ def choose_cpdb_columns(frame: pd.DataFrame, score_override: str | None) -> tupl
     return src_dst[0], src_dst[1], ligand, receptor, score
 
 
-def historical_columns(
+def native_columns(
     method: str, frame: pd.DataFrame, score_override: str | None, cell_types: dict[str, str],
 ) -> tuple[pd.DataFrame, str]:
     score_column = score_override or DEFAULT_SCORES[method]
@@ -154,7 +153,7 @@ def historical_columns(
         src, dst = frame[src_col], frame[dst_col]
         ligand, receptor = frame[ligand_col], frame[receptor_col]
     else:
-        raise ValueError(f"Unsupported historical method: {method}")
+        raise ValueError(f"Unsupported method: {method}")
     mapped = pd.DataFrame({
         "src_cell_type": src.map(normalize_text),
         "dst_cell_type": dst.map(normalize_text),
@@ -165,14 +164,14 @@ def historical_columns(
     return mapped, score_column
 
 
-def harmonize_historical_auprc(
+def harmonize_native_auprc(
     method: str,
     frame: pd.DataFrame,
     symbol_map: dict[str, str],
     cell_types: dict[str, str],
     score_override: str | None,
 ) -> tuple[pd.DataFrame, dict[str, object]]:
-    mapped, score_column = historical_columns(method, frame, score_override, cell_types)
+    mapped, score_column = native_columns(method, frame, score_override, cell_types)
     missing_score = int(mapped.score.isna().sum())
     if np.isinf(mapped.score.dropna()).any():
         raise ValueError("Native scores contain infinity")
@@ -192,17 +191,17 @@ def harmonize_historical_auprc(
         "unmapped_endpoint_rows": missing_endpoints, "complex_rows_excluded": complex_rows,
         "mapped_rows": len(mapped), "output_programs": len(output),
         "score_source": score_column, "score_direction": "higher",
-        "selection": "all archived rows; monomeric LR mapping; mean over duplicate/cell events",
+        "selection": "all native rows; monomeric LR mapping; mean over duplicate/cell events",
     }
 
 
-def harmonize_historical_similarity(
+def harmonize_native_similarity(
     method: str,
     frame: pd.DataFrame,
     cell_types: dict[str, str],
     score_override: str | None,
 ) -> tuple[pd.DataFrame, dict[str, object]]:
-    selection = "archived score export"
+    selection = "native score export"
     chosen = frame.copy()
     if method == "cellchat_v2":
         require_columns(chosen, ["pval"])
@@ -217,7 +216,7 @@ def harmonize_historical_similarity(
         chosen = chosen.loc[pd.to_numeric(chosen["p.adj"], errors="coerce").le(0.05)].copy()
         selection = "p.adj <= 0.05"
 
-    mapped, score_column = historical_columns(method, chosen, score_override, cell_types)
+    mapped, score_column = native_columns(method, chosen, score_override, cell_types)
     if method == "cellchat_v2" and "interaction_name_2" in chosen:
         split = chosen.interaction_name_2.astype("string").str.split(r"\s+-\s+", n=1, expand=True)
         mapped["ligand_raw"] = split[0].where(split[1].notna(), mapped.ligand_raw)
@@ -285,7 +284,7 @@ def bool_series(values: pd.Series) -> pd.Series:
 
 
 def harmonize_scchain(
-    archived_types: pd.DataFrame, decisions: pd.DataFrame,
+    native_types: pd.DataFrame, decisions: pd.DataFrame,
 ) -> tuple[pd.DataFrame, dict[str, object]]:
     chain_columns = {
         "penultimate_sender_cell_ids": "src_index",
@@ -303,14 +302,14 @@ def harmonize_scchain(
     n_keep = (len(work) + 4) // 5
     ranked = work.sort_values(["chain_wise_errors", "chain_index"])
     if int(work.retained_by_author_case.sum()) != n_keep or not ranked.retained_by_author_case.iloc[:n_keep].all():
-        raise ValueError("Archived scCChain selection differs from the lowest ceil(20%) chains")
+        raise ValueError("scCChain selection differs from the lowest ceil(20%) chains")
 
-    types = archived_types.rename(columns={"ligand_gene": "ligand", "receptor_gene": "receptor"}).copy()
+    types = native_types.rename(columns={"ligand_gene": "ligand", "receptor_gene": "receptor"}).copy()
     require_columns(types, ["native_lr_name", "ligand", "receptor"])
     lr_map = types[["native_lr_name", "ligand", "receptor"]].drop_duplicates()
     selected = work.loc[work.retained_by_author_case].merge(lr_map, on="native_lr_name", how="inner", validate="many_to_one")
     if len(selected) != n_keep:
-        raise ValueError("The archived LR map does not cover every retained chain")
+        raise ValueError("The supplied LR map does not cover every retained chain")
     selected["ligand"] = selected.ligand.map(canonical_gene)
     selected["receptor"] = selected.receptor.map(canonical_gene)
     for column in KEY[:2]:
@@ -362,11 +361,11 @@ def harmonize(
     else:
         cell_types = load_cell_types(metadata_path)
         if purpose == "auprc":
-            output, report = harmonize_historical_auprc(
+            output, report = harmonize_native_auprc(
                 method, frame, load_symbol_map(genes_path, proxy_path), cell_types, score_column,
             )
         else:
-            output, report = harmonize_historical_similarity(method, frame, cell_types, score_column)
+            output, report = harmonize_native_similarity(method, frame, cell_types, score_column)
     output.insert(0, "method", METHOD_NAMES[method])
     report.update(method=METHOD_NAMES[method], purpose=purpose, output_columns=["method", *KEY, "score"])
     return output[["method", *KEY, "score"]], report
@@ -376,13 +375,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--method", choices=METHOD_NAMES, required=True)
     parser.add_argument("--purpose", choices=["auprc", "si-rsi"], required=True)
-    parser.add_argument("--input", type=Path, required=True, help="Archived native/exported output")
+    parser.add_argument("--input", type=Path, required=True, help="Native/exported output")
     parser.add_argument("--output", type=Path, required=True, help="Harmonized CSV/TSV")
     parser.add_argument("--metadata", type=Path, help="cell_id-to-cell_type mapping; required for CellNEST")
     parser.add_argument("--genes", type=Path, help="Gene list used to reproduce AUPRC symbol mapping")
     parser.add_argument("--proxy-labels", type=Path, help="Frozen proxy-label table used for AUPRC symbol mapping")
     parser.add_argument("--chain-decisions", type=Path, help="all_chain_author_case_decisions.tsv for scCChain")
-    parser.add_argument("--score-column", help="Override the formal score column only when replaying an archived schema")
+    parser.add_argument("--score-column", help="Score column in the supplied native output")
     parser.add_argument("--report", type=Path, help="Optional JSON mapping report")
     args = parser.parse_args()
     output, report = harmonize(

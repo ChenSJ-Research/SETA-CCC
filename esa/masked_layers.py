@@ -3,7 +3,7 @@ import admin_torch
 
 from torch import nn
 from torch.nn import functional as F
-from utils.norm_layers import BN, LN
+from utils.norm_layers import LN
 from esa.mha import SAB, PMA
 from esa.mlp_utils import SmallMLP
 
@@ -46,38 +46,12 @@ def _edge_adjacency_from_edge_index(sub_ei: torch.Tensor) -> torch.Tensor:
     return Eadj
 
 
-
 # ----------------------------
-# Node-level adjacency (placeholder; project uses edge-tokens path)
 # ----------------------------
-@torch.no_grad()
-def get_adj_mask_from_edge_index_node(
-    edge_index: torch.Tensor,
-    batch_size: int,
-    max_items: int,                  # Current-batch K_eff = X.shape[1].
-    batch_mapping: torch.Tensor,     # Node graph IDs; node mode normally has N entries.
-    xformers_or_torch_attn: str,
-    use_bfloat16: bool = True,
-    device: str | torch.device = "cuda:0",
-):
-    """Return a fully visible block mask for the optional node-token path."""
-    if xformers_or_torch_attn != "xformers":
-        raise ValueError("Explicit torch attention is disabled (C02); select xformers.")
-    B = batch_size
-    K = int(max_items)
-
-    dtype = torch.bfloat16 if use_bfloat16 else torch.float32
-    mask = torch.zeros((B, K, K), dtype=dtype, device=device)       # 0 = visible
-    mask[:] = -1e9
-    for b in range(B):
-        mask[b, :K, :K] = 0
-
-    return mask.unsqueeze(1)  # [B,1,K,K]
 
 
 # ----------------------------
 # Edge-level adjacency (STRUCTURALLY SPARSE, size bounded by K_eff)
-#@torch.no_grad()
 def get_adj_mask_from_edge_index_edge(
     edge_index: torch.Tensor,        # [2, E_total] for all edges in this batch.
     batch_size: int,                 # B
@@ -94,7 +68,7 @@ def get_adj_mask_from_edge_index_edge(
     are blocked. The explicit boolean SDPA branch is intentionally disabled.
     """
     if xformers_or_torch_attn != "xformers":
-        raise ValueError("Explicit torch attention is disabled (C02); select xformers.")
+        raise ValueError("Explicit torch attention is disabled; select xformers.")
     device = device or edge_index.device
     B = int(batch_size)
     K_eff = int(max_items)
@@ -157,12 +131,14 @@ class SABComplete(nn.Module):
         set_max_items=0,
         use_bfloat16=True,
         num_mlp_layers=3,
-        pre_or_post="pre",
+        pre_or_post="post",
         num_layers_for_residual=0,
         use_mlp_ln=False,
         mlp_dropout=0,
     ):
         super().__init__()
+        if norm_type != "LN" or pre_or_post != "post":
+            raise ValueError("SETA-CCC uses post-layer normalization (LN).")
 
         self.dim_in = dim_in
         self.dim_out = dim_out
@@ -178,27 +154,15 @@ class SABComplete(nn.Module):
         self.num_mlp_layers = num_mlp_layers
         self.pre_or_post = pre_or_post
 
-        if self.pre_or_post == "post":
-            self.residual_attn = admin_torch.as_module(num_layers_for_residual)
-            self.residual_mlp  = admin_torch.as_module(num_layers_for_residual)
+        self.residual_attn = admin_torch.as_module(num_layers_for_residual)
+        self.residual_mlp  = admin_torch.as_module(num_layers_for_residual)
 
         if dim_in != dim_out:
             self.proj_1 = nn.Linear(dim_in, dim_out)
 
         self.sab = SAB(dim_in, dim_out, num_heads, dropout, xformers_or_torch_attn)
 
-        if self.idx != 2:
-            bn_dim = self.set_max_items
-        else:
-            bn_dim = 32
-
-        if norm_type == "LN":
-            if self.pre_or_post == "post":
-                self.norm = LN(dim_out, num_elements=self.set_max_items) if self.idx != 2 else LN(dim_out)
-            else:
-                self.norm = LN(dim_in,  num_elements=self.set_max_items) if self.idx != 2 else LN(dim_in)
-        else:
-            self.norm = BN(bn_dim)
+        self.norm = LN(dim_out, num_elements=self.set_max_items) if self.idx != 2 else LN(dim_out)
 
         self.mlp_type = mlp_type
         if self.use_mlp:
@@ -209,17 +173,12 @@ class SABComplete(nn.Module):
                 dropout_p=mlp_dropout, num_layers=num_mlp_layers, use_ln=use_mlp_ln
             )
 
-        if norm_type == "LN":
-            self.norm_mlp = LN(dim_out, num_elements=self.set_max_items) if self.idx != 2 else LN(dim_out)
-        else:
-            self.norm_mlp = BN(bn_dim)
+        self.norm_mlp = LN(dim_out, num_elements=self.set_max_items) if self.idx != 2 else LN(dim_out)
 
     def forward(self, inp):
         X, edge_index, batch_mapping, max_items, adj_mask = inp[:5]
         token_mask = inp[5] if len(inp) > 5 else None
 
-        if self.pre_or_post == "pre":
-            X = self.norm(X)
 
         # Only MAB (idx == 1) uses the structural mask. Decoder SAB does not.
         attn_bias = adj_mask if self.idx == 1 else None
@@ -230,23 +189,14 @@ class SABComplete(nn.Module):
         if out_attn.shape[-1] != X.shape[-1]:
             X = self.proj_1(X)
 
-        if self.pre_or_post == "pre":
-            out = X + out_attn
-        else:
-            out = self.residual_attn(X, out_attn)
-            out = self.norm(out)
+        out = self.residual_attn(X, out_attn)
+        out = self.norm(out)
 
         if self.use_mlp:
-            if self.pre_or_post == "pre":
-                out_mlp = self.norm_mlp(out)
-                out_mlp = self.mlp(out_mlp)
-                if out.shape[-1] == out_mlp.shape[-1]:
-                    out = out + out_mlp
-            else:
-                out_mlp = self.mlp(out)
-                if out.shape[-1] == out_mlp.shape[-1]:
-                    out = self.residual_mlp(out, out_mlp)
-                out = self.norm_mlp(out)
+            out_mlp = self.mlp(out)
+            if out.shape[-1] == out_mlp.shape[-1]:
+                out = self.residual_mlp(out, out_mlp)
+            out = self.norm_mlp(out)
 
         if self.residual_dropout > 0:
             out = F.dropout(out, p=self.residual_dropout)
@@ -272,13 +222,15 @@ class PMAComplete(nn.Module):
         set_max_items=0,
         use_bfloat16=True,
         num_mlp_layers=3,
-        pre_or_post="pre",
+        pre_or_post="post",
         num_layers_for_residual=0,   # Retained for interface compatibility; unused here.
         residual_dropout=0,
         use_mlp_ln=False,
         mlp_dropout=0,
     ):
         super().__init__()
+        if norm_type != "LN" or pre_or_post != "post":
+            raise ValueError("SETA-CCC uses post-layer normalization (LN).")
         self.use_mlp = use_mlp
         self.mlp_hidden_size = mlp_hidden_size
         self.num_heads = num_heads
@@ -294,13 +246,8 @@ class PMAComplete(nn.Module):
         self.pma = PMA(dim_hidden, num_heads, num_outputs, dropout, xformers_or_torch_attn)
 
         # Normalization.
-        if norm_type == "LN":
-            self.norm = LN(dim_hidden)
-            self.norm_mlp = LN(dim_hidden)
-        else:
-            # For [B, K, D] tensors, set_max_items supplies BN's sequence length.
-            self.norm = BN(self.set_max_items if self.set_max_items > 0 else 32)
-            self.norm_mlp = BN(self.set_max_items if self.set_max_items > 0 else 32)
+        self.norm = LN(dim_hidden)
+        self.norm_mlp = LN(dim_hidden)
 
         # Optional MLP.
         if self.use_mlp:
@@ -321,10 +268,7 @@ class PMAComplete(nn.Module):
         token_mask = inp[5] if len(inp) > 5 else None
 
         # Match SABComplete's pre-norm or post-norm convention.
-        if self.pre_or_post == "pre":
-            X_in = self.norm(X)
-        else:
-            X_in = X
+        X_in = X
 
         # PMA uses seed->event attention: exclude padding, without applying the
         # event->event structural mask to the seeds.
@@ -337,16 +281,10 @@ class PMAComplete(nn.Module):
 
         # Optional MLP and residual connection.
         if self.use_mlp:
-            if self.pre_or_post == "pre":
-                Z_mlp = self.norm_mlp(Z)
-                Z_mlp = self.mlp(Z_mlp)
-                if Z_mlp.shape == Z.shape:
-                    Z = Z + Z_mlp
-            else:
-                Z_mlp = self.mlp(Z)
-                if Z_mlp.shape == Z.shape:
-                    Z = Z + Z_mlp
-                Z = self.norm_mlp(Z)
+            Z_mlp = self.mlp(Z)
+            if Z_mlp.shape == Z.shape:
+                Z = Z + Z_mlp
+            Z = self.norm_mlp(Z)
 
         if self.residual_dropout > 0:
             Z = F.dropout(Z, p=self.residual_dropout)
@@ -356,7 +294,6 @@ class PMAComplete(nn.Module):
             # decoder self-attention after this pooling step.
             return Z, edge_index, batch_mapping, max_items, None, None
         return Z, edge_index, batch_mapping, max_items, adj_mask
-
 
 
 class ESA(nn.Module):
@@ -369,7 +306,7 @@ class ESA(nn.Module):
         layer_types,
         node_or_edge="edge",
         xformers_or_torch_attn="xformers",
-        pre_or_post="pre",
+        pre_or_post="post",
         norm_type="LN",
         sab_dropout=0.0,
         mab_dropout=0.0,
@@ -379,13 +316,15 @@ class ESA(nn.Module):
         use_mlps=False,
         mlp_hidden_size=64,
         num_mlp_layers=2,
-        mlp_type="gated_mlp",
+        mlp_type="standard",
         mlp_dropout=0.0,
         use_mlp_ln=False,
         set_max_items=0,
         use_bfloat16=True,
     ):
         super().__init__()
+        if norm_type != "LN" or pre_or_post != "post":
+            raise ValueError("SETA-CCC uses post-layer normalization (LN).")
 
         assert len(layer_types) == len(dim_hidden) and len(layer_types) == len(num_heads)
 
@@ -446,7 +385,6 @@ class ESA(nn.Module):
                         num_layers_for_residual=len(dim_hidden) * 2,
                     )
                 )
-                print(f"Added encoder SAB ({layer_in_dim}, {layer_out_dim}, {layer_num_heads})")
 
             if lt == "M" and not pma_encountered:
                 self.encoder.append(
@@ -469,7 +407,6 @@ class ESA(nn.Module):
                         num_layers_for_residual=len(dim_hidden) * 2,
                     )
                 )
-                print(f"Added encoder MAB ({layer_in_dim}, {layer_out_dim}, {layer_num_heads})")
 
             if lt == "P":
                 pma_encountered = True
@@ -493,7 +430,6 @@ class ESA(nn.Module):
                         num_layers_for_residual=len(dim_hidden) * 2,
                     )
                 ]
-                print(f"Added decoder PMA ({layer_in_dim}, {layer_num_heads})")
 
             if lt == "S" and pma_encountered:
                 self.decoder.append(
@@ -516,7 +452,6 @@ class ESA(nn.Module):
                         num_layers_for_residual=len(dim_hidden) * 2,
                     )
                 )
-                print(f"Added decoder SAB ({layer_in_dim}, {layer_out_dim}, {layer_num_heads})")
 
             if lt != "P":
                 layer_tracker += 1
@@ -538,11 +473,10 @@ class ESA(nn.Module):
 
         valid_tokens = None
         if B > 1:
-            # C05: enable padding handling only for an actual multi-graph batch.
+            # Handle padding only for an actual multi-graph batch.
             # Single-graph inputs retain the original attention computation.
             if token_mask is None:
-                item_graph_id = (batch_mapping.index_select(0, edge_index[0])
-                                 if self.node_or_edge == "edge" else batch_mapping)
+                item_graph_id = batch_mapping.index_select(0, edge_index[0])
                 counts = torch.bincount(item_graph_id, minlength=B)
                 token_mask = torch.arange(K_eff, device=X.device)[None, :] < counts[:, None]
             if token_mask.dtype != torch.bool or tuple(token_mask.shape) != (B, K_eff):
@@ -554,26 +488,15 @@ class ESA(nn.Module):
                 valid_tokens = token_mask
                 X = X.masked_fill(~valid_tokens[:, :, None], 0)
 
-        if self.node_or_edge == "edge":
-            adj_mask = get_adj_mask_from_edge_index_edge(
-                edge_index=edge_index,
-                batch_size=B,
-                max_items=K_eff,
-                batch_mapping=batch_mapping,
-                xformers_or_torch_attn=self.xformers_or_torch_attn,
-                use_bfloat16=self.use_bfloat16,
-                device=X.device,
-            )
-        else:
-            adj_mask = get_adj_mask_from_edge_index_node(
-                edge_index=edge_index,
-                batch_size=B,
-                max_items=K_eff,
-                batch_mapping=batch_mapping,
-                xformers_or_torch_attn=self.xformers_or_torch_attn,
-                use_bfloat16=self.use_bfloat16,
-                device=X.device,
-            )
+        adj_mask = get_adj_mask_from_edge_index_edge(
+            edge_index=edge_index,
+            batch_size=B,
+            max_items=K_eff,
+            batch_mapping=batch_mapping,
+            xformers_or_torch_attn=self.xformers_or_torch_attn,
+            use_bfloat16=self.use_bfloat16,
+            device=X.device,
+        )
 
         encoder_input = (X, edge_index, batch_mapping, num_max_items, adj_mask)
         if valid_tokens is not None:

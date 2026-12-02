@@ -14,7 +14,7 @@ def logit_transform(x: np.ndarray, eps: float = 1e-6) -> np.ndarray:
     return np.log(x / (1.0 - x))
 
 
-def main():
+def build_argparser():
     parser = argparse.ArgumentParser()
     parser.add_argument("--input-csv", required=True, type=str)
     parser.add_argument("--score-col", default="confidence", type=str)
@@ -24,7 +24,11 @@ def main():
     parser.add_argument("--random-state", default=1, type=int)
     parser.add_argument("--reg-covar", default=1e-6, type=float)
     parser.add_argument("--covariance-type", default="full", type=str)
-    args = parser.parse_args()
+    return parser
+
+
+def main():
+    args = build_argparser().parse_args()
 
     input_csv = Path(args.input_csv)
     outdir = Path(args.outdir)
@@ -94,7 +98,7 @@ def main():
         "gmm4_best_layer_rank",
     ]
     df_top2 = df_top2.drop(columns=[c for c in drop_cols if c in df_top2.columns])
-    out_top2 = outdir / "confidence.csv"
+    out_top2 = outdir / "high_confidence_CEs.csv"
     df_top2.to_csv(out_top2, index=False)
 
     print("=" * 60)

@@ -110,7 +110,7 @@ def candidate_table(path: Path | None, lr: pd.DataFrame) -> pd.DataFrame:
 
 def harmonize_group_method(method: str, frame: pd.DataFrame, mode: str) -> tuple[pd.DataFrame, dict[str, object]]:
     if mode != "ba":
-        raise ValueError(f"{METHOD_NAMES[method]} was not included in the formal simulation AP comparison")
+        raise ValueError(f"{METHOD_NAMES[method]} was not included in the simulation AP comparison")
     rename = {"sender_celltype": "sender_group", "receiver_celltype": "receiver_group"}
     work = frame.rename(columns=rename).copy()
     require_columns(work, [*GROUP_KEY, "score"])
@@ -130,7 +130,7 @@ def harmonize_group_method(method: str, frame: pd.DataFrame, mode: str) -> tuple
         elif "pred_binary" in work:
             calls = as_bool(work.pred_binary)
         else:
-            raise ValueError("CellPhoneDB requires significant_mean(s) or the archived pred_binary export")
+            raise ValueError("CellPhoneDB requires significant_mean(s) or the native pred_binary export")
         rule = "non-missing positive significant mean"
     elif method == "giotto":
         require_columns(work, ["pvalue", "log2fc", "lig_nr", "rec_nr"])
@@ -145,7 +145,7 @@ def harmonize_group_method(method: str, frame: pd.DataFrame, mode: str) -> tuple
     else:
         raise ValueError(method)
     if "pred_binary" in work and not np.array_equal(as_bool(work.pred_binary).to_numpy(), calls.to_numpy()):
-        raise ValueError("Recomputed binary calls differ from the archived native export")
+        raise ValueError("Recomputed binary calls differ from the supplied native export")
     output = work[[*GROUP_KEY, "score"]].copy()
     output["predicted_positive"] = calls.to_numpy(dtype=bool)
     output.insert(0, "method", METHOD_NAMES[method])
@@ -352,7 +352,7 @@ def harmonize(
         output, report = harmonize_scchain(frame, mode, cells_path, lr_path)
     elif method == "cytosignal":
         if mode != "ba":
-            raise ValueError("CytoSignal was not included in the formal simulation AP comparison")
+            raise ValueError("CytoSignal was not included in the simulation AP comparison")
         output, report = harmonize_cytosignal(frame, neighborhood_path, cells_path, lr_path)
     else:
         raise ValueError(method)
@@ -364,7 +364,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--method", choices=METHOD_NAMES, required=True)
     parser.add_argument("--mode", choices=["ap", "ba"], required=True)
-    parser.add_argument("--input", type=Path, required=True, help="Archived native/exported output")
+    parser.add_argument("--input", type=Path, required=True, help="Native/exported output")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--candidates", type=Path, help="Frozen candidate event table")
     parser.add_argument("--cells", type=Path, help="cell_index/cell_id/group mapping")

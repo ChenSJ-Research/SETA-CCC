@@ -21,11 +21,6 @@ Each subgraph `Data` includes:
 - `node_global_idx`: local->global node mapping
 - `edge_global_idx`: local->global edge mapping (w.r.t. the exploded graph)
 
-Compatibility
--------------
-The public entry point `build_style_subgraphs(...)` accepts extra kwargs
-and ignores unknown ones, so existing train scripts that pass legacy
-arguments (dist_R, verbose, ...) will not crash.
 """
 
 from __future__ import annotations
@@ -152,7 +147,7 @@ def _subset_edge_attr(arr, idx: np.ndarray) -> Optional[torch.Tensor]:
 
 
 def _inherit_mgcl_aux_local(g_full: Data, g_sub: Data, nodes_global: np.ndarray) -> None:
-    """Attach MGCL auxiliary tensors to subgraphs (Scheme A: local slicing).
+    """Attach MGCL auxiliary tensors to subgraphs with local node slicing.
 
     IMPORTANT:
     - Per-node matrices MUST be sliced to subgraph node-set, so that after
@@ -260,13 +255,13 @@ def _build_one_subgraph_from_edge_ids(
         if sub is not None:
             data_kwargs[name] = sub
 
-    # backward compatible alias (some older code used spatial_w)
+    # Graph alias for spatial weights.
     if "dist_weight_ij" in data_kwargs and "spatial_w" not in data_kwargs:
         data_kwargs["spatial_w"] = data_kwargs["dist_weight_ij"]
 
     g_sub = Data(**data_kwargs)
 
-    # attach MGCL aux tensors (Scheme A: slice to local nodes)
+    # Attach MGCL auxiliary tensors sliced to local nodes.
     _inherit_mgcl_aux_local(g_full=g, g_sub=g_sub, nodes_global=nodes)
 
     # extra coordinate aliases for downstream code
@@ -498,7 +493,6 @@ def build_style_subgraphs(
     full_graphs: Sequence[Data],
     dataset_dir: str,
     total_subgraphs: int,
-    two_hops: bool = False,
     **kwargs,
 ) -> List[Data]:
     """Build token-balanced spatial subgraphs."""

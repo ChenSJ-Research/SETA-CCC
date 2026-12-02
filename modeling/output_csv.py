@@ -1,7 +1,6 @@
 # modeling/output_csv.py
 import os
 import json
-import csv
 import numpy as np
 import pandas as pd
 import torch
@@ -10,7 +9,7 @@ from torch_geometric.data import Data
 from modeling.mgcl_data_aux import resolve_meta_file
 from modeling.score_protocol import compute_scores
 
-def save_cell_cell_lr_scores_csv(
+def save_result_csv(
     score_raw,
     confidence,
     mgcl_logit,
@@ -19,20 +18,11 @@ def save_cell_cell_lr_scores_csv(
     dst_sub,
     out_dir: str,
     config_json_path: str,
-    *,
-    dgi_enabled: bool = True,
-    mgcl_enabled: bool = True,
-    inference_coverage=None,
 ):
-    """Save event-level cell-cell-LR scores.
+    """Write complete-candidate CE scores to result.csv.
 
-    Keep output.csv as Legacy and add cell_cell_lr_scores_v2.csv with raw logits.
-    Statistics are computed once across this complete graph, never per chunk.
-
-        p_mgcl = sigmoid(mgcl_logit)
-        p_dgi  = sigmoid((scoreraw - median(scoreraw)) / (3 * std(scoreraw)))
-        confidence = 0.5 * p_mgcl + 0.5 * p_dgi
-
+    All existing result columns are retained for downstream table compatibility.
+    The confidence column is the centered DGI/MGCL CE score.
     """
     E = int(graph.edge_index.size(1))
     if torch.is_tensor(score_raw):
@@ -41,10 +31,7 @@ def save_cell_cell_lr_scores_csv(
     _ = confidence
     if torch.is_tensor(mgcl_logit):
         mgcl_logit = mgcl_logit.detach().cpu().numpy()
-    scores = compute_scores(score_raw, mgcl_logit, n_events=E,
-                            dgi_enabled=dgi_enabled, mgcl_enabled=mgcl_enabled)
-    p_mgcl, p_dgi = scores["p_mgcl_legacy"], scores["p_dgi"]
-    confidence = scores["confidence_legacy"]
+    scores = compute_scores(score_raw, mgcl_logit, n_events=E)
 
     edgelrid = getattr(graph, "edgelrid", None)
     if isinstance(edgelrid, torch.Tensor):
@@ -119,46 +106,9 @@ def save_cell_cell_lr_scores_csv(
         receptors.append(rec)
 
     os.makedirs(out_dir, exist_ok=True)
-    out_csv = os.path.join(out_dir, "output.csv")
-    v2_csv = os.path.join(out_dir, "cell_cell_lr_scores_v2.csv")
-    protocol_json = os.path.join(out_dir, "score_protocol_v2.json")
-    for target in (out_csv, v2_csv, protocol_json):
-        if os.path.exists(target):
-            raise FileExistsError(f"Refusing to overwrite existing result: {target}")
-
-    # Official retained columns only.
-    header = [
-        "p_mgcl",
-        "p_dgi",
-        "confidence",
-        "edgelrid",
-        "src",
-        "dst",
-        "src_cell_type",
-        "dst_cell_type",
-        "lrid",
-        "ligand",
-        "receptor",
-    ]
-
-    with open(out_csv, "x", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(header)
-        for i in range(E):
-            row = [
-                float(p_mgcl[i]) if np.isfinite(p_mgcl[i]) else float("nan"),
-                float(p_dgi[i]) if np.isfinite(p_dgi[i]) else float("nan"),
-                float(confidence[i]) if np.isfinite(confidence[i]) else float("nan"),
-                int(edgelrid[i]),
-                int(src_sub[i]),
-                int(dst_sub[i]),
-                str(src_cell_type[i]),
-                str(dst_cell_type[i]),
-                int(lrid0[i]),
-                str(ligands[i]),
-                str(receptors[i]),
-            ]
-            w.writerow(row)
+    out_csv = os.path.join(out_dir, "result.csv")
+    if os.path.exists(out_csv):
+        raise FileExistsError(f"Refusing to overwrite existing result: {out_csv}")
 
     frame = pd.DataFrame({
         "edgelrid": edgelrid, "src": src_sub, "dst": dst_sub,
@@ -167,15 +117,8 @@ def save_cell_cell_lr_scores_csv(
         **{key: scores[key] for key in ("dgi_logit", "mgcl_logit", "p_dgi",
              "p_mgcl_legacy", "p_mgcl_v2", "confidence_legacy", "confidence_v2")},
         "confidence": scores["confidence_v2"],
-        "dgi_enabled": bool(dgi_enabled), "mgcl_enabled": bool(mgcl_enabled),
+        "dgi_enabled": True, "mgcl_enabled": True,
     })
-    frame.to_csv(v2_csv, index=False, mode="x", float_format="%.17g")
-    metadata = {**scores["metadata"], "source": "complete graph inference; saved raw logits",
-                "v2_confidence_alias": "confidence equals confidence_v2",
-                "inference_coverage": inference_coverage}
-    with open(protocol_json, "x", encoding="utf-8") as stream:
-        json.dump(metadata, stream, ensure_ascii=False, indent=2, allow_nan=False)
-    print(f"[confidence] Legacy mean={confidence.mean():.6g}; V2 mean={scores['confidence_v2'].mean():.6g}")
+    frame.to_csv(out_csv, index=False, mode="x", float_format="%.17g")
     print(f"[saved] {out_csv}")
-    print(f"[saved:V2] {v2_csv}")
     return out_csv

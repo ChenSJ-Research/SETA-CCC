@@ -238,7 +238,7 @@ class ResourceRecorder:
     def link_preprocessing(self, config, config_path):
         value = config.get("resource_usage_file")
         if not value:
-            self.data["preprocessing"] = {"status": "NOT RECORDED", "reason": "Preprocessing config has no resource report; historical runtime/memory cannot be recovered"}
+            self.data["preprocessing"] = {"status": "NOT RECORDED", "reason": "Preprocessing config has no resource report; runtime/memory were not recorded"}
             return
         p = Path(value)
         if not p.is_absolute():

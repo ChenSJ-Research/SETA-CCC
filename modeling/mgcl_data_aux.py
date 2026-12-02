@@ -187,7 +187,7 @@ def attach_mgcl_aux_to_graph(
         g.mgcl_dist_threshold = float(dist_threshold)
     if dist_eps is not None:
         g.mgcl_dist_epsilon = float(dist_eps)
-    # Legacy configs may request clipping. Random fallback can be outside the
+    # Preprocessing metadata may request clipping. Random fallback can be outside the
     # radius; always preserve its actual distance when recomputing the kernel.
     g.mgcl_dist_clamp_to_threshold = False
 

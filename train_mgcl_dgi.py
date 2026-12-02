@@ -1,20 +1,4 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-# train_mgcl_dgi_schemeA.py
-#
-# Scheme A (recommended):
-#   - Keep lr_ids in RAW 0-based id space in the train script and graph objects.
-#   - Do NOT shift/standardize lr_ids in this script.
-#   - Let DGILightning._ensure_lr_ids_standardized() perform the ONE shift (+1) inside the model.
-#
-# Rationale:
-#   Your logs showed double-shift: script shifts once, module shifts again.
-#   Scheme A eliminates script-side shifting to prevent double-shift.
-#
-# Important:
-#   mgcl_full_edge_keys must be built in the SAME id-space used by the model for training
-#   (shifted space with padding=0, real ids=1..V_real). We therefore build keys using a
-#   shifted COPY of lr_ids without modifying full_graph.lr_ids.
+"""Train and score SETA-CCC with ESA, DGI, MGCL and EMA."""
 
 import os
 import json
@@ -26,7 +10,6 @@ import torch
 import pytorch_lightning as pl
 from torch_geometric.loader import DataLoader as GeoDataLoader
 from torch_geometric.data import Data
-from torch.utils.data import Dataset
 
 from esa.models import Estimator
 from data_loading.data_loading_lr import get_dataset_train_val_test
@@ -34,7 +17,7 @@ from data_loading.data_loading_lr import get_dataset_train_val_test
 from modeling.run_logging import set_global_seed, RunLoggerCallback
 from modeling.mgcl_data_aux import attach_mgcl_aux_to_graph
 from modeling.mgcl_lightning import DGILightning, infer_edge_scores_and_confidence_subgraphs
-from modeling.output_csv import save_cell_cell_lr_scores_csv
+from modeling.output_csv import save_result_csv
 from utils.resource_usage import ResourceRecorder
 
 
@@ -52,7 +35,6 @@ def build_argparser():
     p.add_argument("--max-epochs", type=int, default=40)
     p.add_argument("--lr", type=float, default=1e-3)
     p.add_argument("--optimiser-weight-decay", type=float, default=1e-4)
-    p.add_argument("--patience", type=int, default=10)
     p.add_argument("--gradient-clip-val", type=float, default=0.5)
     p.add_argument("--accumulate-grad-batches", type=int, default=1)
     p.add_argument("--use-bfloat16", default=True, action=argparse.BooleanOptionalAction)
@@ -64,26 +46,12 @@ def build_argparser():
     # encoder
     p.add_argument("--embed-dim", type=int, default=128)
     p.add_argument("--lr-token-embed-dim", type=int, default=64)
-    p.add_argument("--xformers-or-torch-attn", type=str, default="xformers", choices=["xformers"])
     p.add_argument("--hidden-dims", type=int, nargs="+", default=[256, 256, 256, 256, 256, 256])
     p.add_argument("--num-heads", type=int, nargs="+", default=[4, 4, 4, 4, 4, 4])
     p.add_argument("--num-seeds", type=int, default=32)
-    p.add_argument("--apply-attention-on", type=str, default="edge", choices=["node", "edge", "edges"])
     p.add_argument("--layer-types", type=str, nargs="+", default=["S", "M", "S", "M", "S", "P"])
-    p.add_argument("--use-mlps", default=True, action=argparse.BooleanOptionalAction)
     p.add_argument("--mlp-hidden-dim", type=int, default=128)
-    p.add_argument("--mlp-type", type=str, default="standard", choices=["standard"])
-    p.add_argument("--norm-type", type=str, default="LN", choices=["LN", "BN", "ln", "bn"])
     p.add_argument("--mlp-num-layers", type=int, default=2)
-    p.add_argument("--pre-or-post", type=str, default="post")
-
-    # DGI is part of the final method.
-    p.add_argument(
-        "--dgi-corrupt",
-        type=str,
-        default="node_feat_shuffle",
-        choices=["lr_dist_shuffle", "node_feat_shuffle", "lr_shuffle"],
-    )
 
     # MGCL is part of the final method.
     p.add_argument("--mgcl-temperature", type=float, default=0.2)
@@ -95,8 +63,7 @@ def build_argparser():
     # total loss
     p.add_argument("--mask-loss-weight", "--mask-loss-lambda", dest="mask_loss_weight", type=float, default=1.25)
     p.add_argument("--dgi-loss-weight", type=float, default=1.0,
-                   help="Training-only multiplier for the DGI loss. V2 scoring uses the original fusion.")
-    p.add_argument("--mask-warmup-epochs", type=int, default=0.0)
+                   help="Training-only multiplier for the DGI loss; CE score fusion is unchanged.")
 
     # distance weighting
     p.add_argument("--distweight-gamma", type=float, default=1.0)
@@ -106,37 +73,19 @@ def build_argparser():
 
     # spatial subgraphs
     p.add_argument("--num-subgraphs", type=int, default=2)
-    p.add_argument("--subgraph-two-hops", default=False, action=argparse.BooleanOptionalAction)
 
     return p
 
 
 def _normalize_args(args: argparse.Namespace) -> argparse.Namespace:
-    # Locked components of the manuscript Full model.
-    args.encoder_kind = "esa"
-    args.event_gate = "A"
-    args.cell_state_mode = "pca"
-    args.use_dgi = True
-    args.use_mask_module = True
-    args.use_ema = True
-    args.contrastive = True
-    args.mask_objective = "mgcl"
-    args.mask_lrscore = False
-    args.use_subgraphs = True
-    if hasattr(args, "norm_type") and isinstance(args.norm_type, str):
-        nt = args.norm_type.upper()
-        if nt not in ("LN", "BN"):
-            nt = "LN"
-        args.norm_type = nt
-
-    if hasattr(args, "apply_attention_on") and isinstance(args.apply_attention_on, str):
-        ao = args.apply_attention_on.lower()
-        if ao == "edges":
-            ao = "edge"
-        if ao not in ("edge", "node"):
-            ao = "edge"
-        args.apply_attention_on = ao
-
+    # Components of the SETA-CCC model.
+    args.dgi_corrupt = "node_feat_shuffle"
+    args.xformers_or_torch_attn = "xformers"
+    args.apply_attention_on = "edge"
+    args.use_mlps = True
+    args.mlp_type = "standard"
+    args.norm_type = "LN"
+    args.pre_or_post = "post"
     lt = list(getattr(args, "layer_types", []) or [])
     if len(lt) == 0:
         lt = ["S", "P"]
@@ -185,26 +134,6 @@ def _normalize_args(args: argparse.Namespace) -> argparse.Namespace:
     return args
 
 
-def _lrids_to_shifted_for_keys(lrid_raw: torch.Tensor, V_real: int) -> torch.Tensor:
-    """Convert raw lr_ids to shifted space ONLY for key-building."""
-    lrid_raw = lrid_raw.long().view(-1)
-    if lrid_raw.numel() == 0:
-        return lrid_raw
-
-    V_real = int(V_real)
-    mn = int(lrid_raw.min().item())
-    mx = int(lrid_raw.max().item())
-
-    if mx <= V_real - 1:
-        return lrid_raw + 1
-    if mx <= V_real:
-        return lrid_raw
-    if mx == V_real + 1:
-        return torch.where(lrid_raw > 0, lrid_raw - 1, lrid_raw)
-
-    raise RuntimeError(f"[KEYS] unexpected lr_id range: min={mn}, max={mx}, V_real={V_real}")
-
-
 def _build_full_edge_keys(full_graph: Data, num_nodes: int, num_lr_vocab_model: int) -> np.ndarray:
     """Key = ((src * N + dst) * V + lrid_shifted), where V = num_lr_vocab_model (=V_real+1)."""
     if not (hasattr(full_graph, "edge_index") and torch.is_tensor(full_graph.edge_index)):
@@ -221,9 +150,9 @@ def _build_full_edge_keys(full_graph: Data, num_nodes: int, num_lr_vocab_model: 
 
     N = int(num_nodes)
     V = int(num_lr_vocab_model)
-    V_real = V - 1
 
-    lrid = _lrids_to_shifted_for_keys(lrid_raw, V_real=V_real)
+    # The full graph has already been shifted once for the LR embedding table.
+    lrid = lrid_raw
 
     keys_t = (src.to(torch.int64) * N + dst.to(torch.int64)) * V + lrid.to(torch.int64)
     keys = keys_t.detach().cpu().numpy().astype(np.int64, copy=False)
@@ -360,121 +289,6 @@ def _load_ema_callback_for_inference(
     return True
 
 
-class EdgeChunkDatasetRaw(Dataset):
-    """Inference dataset that DOES NOT pre-mark lr_ids as standardized."""
-
-    def __init__(self, full_graph: Data, edge_chunk_size: int):
-        super().__init__()
-        if not isinstance(full_graph, Data):
-            raise TypeError("full_graph must be torch_geometric.data.Data")
-        if not hasattr(full_graph, "edge_index") or not isinstance(full_graph.edge_index, torch.Tensor):
-            raise AttributeError("full_graph.edge_index is required")
-
-        self.g = full_graph
-        self.edge_chunk_size = max(int(edge_chunk_size), 1)
-        self.E = int(full_graph.edge_index.size(1))
-        self.n = (self.E + self.edge_chunk_size - 1) // self.edge_chunk_size
-
-        self._x = getattr(full_graph, "x", None)
-        if not isinstance(self._x, torch.Tensor):
-            raise AttributeError("full_graph.x is required")
-
-        self._pos = getattr(full_graph, "pos", None)
-        if not isinstance(self._pos, torch.Tensor):
-            self._pos = getattr(full_graph, "spatial_pos", None)
-        if not isinstance(self._pos, torch.Tensor):
-            self._pos = getattr(full_graph, "coords", None)
-
-        self._lr_ids = getattr(full_graph, "lr_ids", None)
-        if not isinstance(self._lr_ids, torch.Tensor):
-            raise AttributeError("full_graph.lr_ids is required")
-
-        from esa.edge_dgi import _get_lr_score_input
-        self._lr_score_input = _get_lr_score_input(full_graph)
-        if not isinstance(self._lr_score_input, torch.Tensor):
-            raise AttributeError("full_graph must have lr_score_input")
-
-        self._distw = getattr(full_graph, "dist_weight_ij", None)
-        if not isinstance(self._distw, torch.Tensor):
-            raise AttributeError("full_graph.dist_weight_ij is required")
-
-        self._expr_lr = getattr(full_graph, "mgcl_expr_qnorm_lrgenes", None)
-        self._ligmap = getattr(full_graph, "mgcl_lrid2lig_localcol", None)
-        self._recmap = getattr(full_graph, "mgcl_lrid2rec_localcol", None)
-        self._active_lrgenes = getattr(full_graph, "mgcl_active_lrgenes", None)
-
-        self._dw_mode = getattr(full_graph, "mgcl_dist_weight_mode", None)
-        self._dw_sigma = getattr(full_graph, "mgcl_dist_sigma", None)
-        self._dw_eps = getattr(full_graph, "mgcl_dist_epsilon", None)
-        self._dw_th = getattr(full_graph, "mgcl_dist_threshold", None)
-        self._dw_clamp = getattr(full_graph, "mgcl_dist_clamp_to_threshold", None)
-
-    def __len__(self):
-        return self.n
-
-    def __getitem__(self, i: int) -> Data:
-        from esa.edge_dgi import _set_lr_score_input
-
-        if i < 0 or i >= self.n:
-            raise IndexError(i)
-        s = i * self.edge_chunk_size
-        t = min((i + 1) * self.edge_chunk_size, self.E)
-        eids = torch.arange(s, t, dtype=torch.long)
-
-        ei = self.g.edge_index[:, eids]
-        nodes, inv = torch.unique(ei.reshape(-1), sorted=True, return_inverse=True)
-        ei_sub = inv.view(2, -1)
-
-        sg = Data()
-        sg.x = self._x[nodes].contiguous()
-        sg.edge_index = ei_sub.contiguous()
-
-        sg.node_global_idx = nodes.contiguous()
-        sg.edge_global_idx = eids.contiguous()
-
-        sg.mgcl_aux_is_global = False
-        if isinstance(self._expr_lr, torch.Tensor):
-            sg.mgcl_expr_qnorm_lrgenes = self._expr_lr[nodes].contiguous()
-        if isinstance(self._active_lrgenes, torch.Tensor):
-            sg.mgcl_active_lrgenes = self._active_lrgenes[nodes].contiguous()
-        if isinstance(self._ligmap, torch.Tensor):
-            sg.mgcl_lrid2lig_localcol = self._ligmap
-        if isinstance(self._recmap, torch.Tensor):
-            sg.mgcl_lrid2rec_localcol = self._recmap
-
-        if self._dw_mode is not None:
-            sg.mgcl_dist_weight_mode = self._dw_mode
-        if self._dw_sigma is not None:
-            sg.mgcl_dist_sigma = float(self._dw_sigma)
-        if self._dw_eps is not None:
-            sg.mgcl_dist_epsilon = float(self._dw_eps)
-        if self._dw_th is not None:
-            sg.mgcl_dist_threshold = float(self._dw_th)
-        if self._dw_clamp is not None:
-            sg.mgcl_dist_clamp_to_threshold = bool(self._dw_clamp)
-
-        if isinstance(self._pos, torch.Tensor):
-            sg.pos = self._pos[nodes].to(dtype=torch.float32).contiguous()
-            sg.coords = sg.pos
-            sg.spatial_pos = sg.pos
-
-        sg.lr_ids = self._lr_ids[eids].contiguous()
-        sg.lr_ids_raw = (sg.lr_ids - 1).to(dtype=torch.long)
-
-        sg._lr_ids_standardized = True
-        sg._lr_ids_shifted = True
-
-        _set_lr_score_input(sg, self._lr_score_input[eids].contiguous())
-
-        if isinstance(self._distw, torch.Tensor):
-            if self._distw.dim() == 2 and self._distw.size(0) == self.E:
-                sg.dist_weight_ij = self._distw[eids, :].contiguous()
-            elif self._distw.dim() == 1 and self._distw.numel() == self.E:
-                sg.dist_weight_ij = self._distw[eids].contiguous()
-
-        return sg
-
-
 def _assert_infer_edge_coverage(subgraphs_dataset, E: int, name: str = "infer") -> None:
     E = int(E)
     if E <= 0:
@@ -546,9 +360,7 @@ def _run(args, resources):
     except Exception:
         pass
 
-    # ------------------------------------------------------------------
-    # 1. Load full graph
-    # ------------------------------------------------------------------
+    # Load full graph
     train, val, test = get_dataset_train_val_test(
         root=args.dataset_download_dir,
         batch_size=args.batch_size,
@@ -573,31 +385,22 @@ def _run(args, resources):
 
     print(f"[data] (loaded graph) nodes={full_graph.num_nodes}, edges={full_graph.edge_index.size(1)}")
 
-    # ------------------------------------------------------------------
-    # 2. Load preprocess config
-    # ------------------------------------------------------------------
+    # Load preprocess config
     with open(args.config_json_path, "r", encoding="utf-8") as f:
         meta = json.load(f)
     resources.data["dataset"]["data_name"] = meta.get("data_name")
     resources.link_preprocessing(meta, args.config_json_path)
 
-    # ------------------------------------------------------------------
-    # 3. Attach MGCL auxiliary data
-    # ------------------------------------------------------------------
+    # Attach MGCL auxiliary data
     attach_mgcl_aux_to_graph(
         full_graph,
         meta,
         args.config_json_path,
         dataset_root=args.dataset_download_dir,
-        require_coords=bool(args.use_mask_module),
-        require_lrscore=bool(
-            args.use_mask_module
-            and (getattr(args, "mask_objective", "") == "mgcl")
-        ),
+        require_coords=True,
+        require_lrscore=True,
     )
-    # ------------------------------------------------------------------
-    # 6. LR vocab and single-shift convention
-    # ------------------------------------------------------------------
+    # LR vocab and single-shift convention
     if not hasattr(full_graph, "num_lr_vocab"):
         raise AttributeError("full_graph has no num_lr_vocab. Check data_loading_lr.")
 
@@ -613,43 +416,24 @@ def _run(args, resources):
         full_graph.lr_ids_raw = full_graph.lr_ids_raw.long().view(-1)
 
     lr_raw = full_graph.lr_ids_raw
-    print(
-        f"[LRID] raw lr_ids (0-based) min/max="
-        f"{int(lr_raw.min())}/{int(lr_raw.max())} | V_real={V_real}"
-    )
 
     full_graph.lr_ids = (lr_raw + 1).to(dtype=torch.long)
     setattr(full_graph, "_lr_ids_shifted", True)
     setattr(full_graph, "_lr_ids_standardized", True)
 
-    lr_shift = full_graph.lr_ids.view(-1)
-    print(
-        f"[LRID] shifted-for-embed lr_ids min/max="
-        f"{int(lr_shift.min())}/{int(lr_shift.max())} | table_size={V_real + 1}"
-    )
 
     num_lr_vocab_model = V_real + 1
-    print(f"[CHK] num_lr_vocab_model set to V_real+1 = {num_lr_vocab_model}")
 
-    # ------------------------------------------------------------------
-    # 7. Build encoder
-    # ------------------------------------------------------------------
+    # Build encoder
     node_feature_dim = int(full_graph.x.size(1))
 
     encoder = Estimator(
-        task_type="regression",
         num_features=node_feature_dim,
         graph_dim=int(args.embed_dim),
         edge_dim=int(args.lr_token_embed_dim) + 2,
-        batch_size=int(args.batch_size),
-        lr=float(args.lr),
-        linear_output_size=1,
-        scaler=None,
-        monitor_loss_name="train_total_loss",
         xformers_or_torch_attn=args.xformers_or_torch_attn,
         hidden_dims=args.hidden_dims,
         num_heads=args.num_heads,
-        num_sabs=None,
         sab_dropout=0.0,
         mab_dropout=0.0,
         pma_dropout=0.0,
@@ -658,21 +442,11 @@ def _run(args, resources):
         layer_types=args.layer_types,
         use_mlps=bool(args.use_mlps),
         set_max_items=int(args.edge_chunk_size) if int(args.edge_chunk_size) > 0 else 0,
-        regression_loss_fn="mae",
-        early_stopping_patience=int(args.patience),
-        optimiser_weight_decay=float(args.optimiser_weight_decay),
         mlp_hidden_size=int(args.mlp_hidden_dim),
         mlp_type=args.mlp_type,
         attn_residual_dropout=0.0,
         norm_type=args.norm_type,
-        triu_attn_mask=False,
-        output_save_dir=args.out_path,
         use_bfloat16=bool(args.use_bfloat16),
-        is_node_task=False,
-        train_mask=None,
-        val_mask=None,
-        test_mask=None,
-        posenc="none",
         num_mlp_layers=int(args.mlp_num_layers),
         pre_or_post=args.pre_or_post,
         pma_residual_dropout=0.0,
@@ -680,28 +454,21 @@ def _run(args, resources):
         mlp_dropout=0.0,
     )
     from esa.adaptive_event_gate import EventResidualGate
-    encoder.event_gate = EventResidualGate(args.event_gate, encoder.edge_proj.in_features)
+    encoder.event_gate = EventResidualGate(encoder.edge_proj.in_features)
     resources.attach_attention(encoder)
 
-    # ------------------------------------------------------------------
-    # 8. Build Lightning module
-    # ------------------------------------------------------------------
+    # Build Lightning module
     module = DGILightning(
         encoder=encoder,
         num_lr_vocab=num_lr_vocab_model,
         edge_attr_dim=int(args.lr_token_embed_dim) + 2,
-        use_dgi=bool(args.use_dgi),
-        mask_warmup_epochs=int(args.mask_warmup_epochs),
-        use_mask_module=bool(args.use_mask_module),
         mask_rate=float(args.mask_rate),
         infer_mask_chunk_size=0,
         infer_mask_chunk_cap=50000,
         mask_loss_weight=float(args.mask_loss_weight),
         dgi_loss_weight=float(args.dgi_loss_weight),
-        mask_objective=str(args.mask_objective),
         mgcl_temperature=float(args.mgcl_temperature),
         mgcl_num_neg=int(args.mgcl_num_neg),
-        mask_lrscore=bool(args.mask_lrscore),
         mask_lrscore_rate=0.05,
         mgcl_balance_lrid=bool(args.mgcl_balance_lrid),
         mgcl_balance_alpha=float(args.mgcl_balance_alpha),
@@ -709,9 +476,7 @@ def _run(args, resources):
         weight_decay=float(args.optimiser_weight_decay),
         embed_dim=int(args.embed_dim),
         use_bf16=bool(args.use_bfloat16),
-        contrastive=bool(args.contrastive),
         lr_token_embed_dim=int(args.lr_token_embed_dim),
-        dgi_corrupt=str(args.dgi_corrupt),
         distweight_gamma=float(args.distweight_gamma),
         edge_chunk_size=int(args.edge_chunk_size),
     )
@@ -732,66 +497,53 @@ def _run(args, resources):
             except Exception:
                 pass
 
-    # ------------------------------------------------------------------
-    # 9. Build MGCL full-edge keys
-    # ------------------------------------------------------------------
-    if bool(args.use_mask_module):
-        try:
-            keys = _build_full_edge_keys(
-                full_graph,
-                num_nodes=int(full_graph.num_nodes),
-                num_lr_vocab_model=int(num_lr_vocab_model),
-            )
-            module.mgcl_full_edge_keys = keys
-            module.mgcl_key_num_nodes = int(full_graph.num_nodes)
-            module.mgcl_key_num_lr = int(num_lr_vocab_model)
-            print(
-                f"[MGCL] full_edge_keys built: unique={int(keys.size)} "
-                f"(E={int(full_graph.edge_index.size(1))})"
-            )
-        except Exception as e:
-            print(
-                f"[MGCL][WARN] failed to build full_edge_keys -> "
-                f"intersection filter disabled. err={e}"
-            )
+    # Build MGCL full-edge keys
+    try:
+        keys = _build_full_edge_keys(
+            full_graph,
+            num_nodes=int(full_graph.num_nodes),
+            num_lr_vocab_model=int(num_lr_vocab_model),
+        )
+        module.mgcl_full_edge_keys = keys
+        module.mgcl_key_num_nodes = int(full_graph.num_nodes)
+        module.mgcl_key_num_lr = int(num_lr_vocab_model)
+        print(
+            f"[MGCL] full_edge_keys built: unique={int(keys.size)} "
+            f"(E={int(full_graph.edge_index.size(1))})"
+        )
+    except Exception as e:
+        print(
+            f"[MGCL][WARN] failed to build full_edge_keys -> "
+            f"intersection filter disabled. err={e}"
+        )
 
     full_graph.node_global_idx = torch.arange(full_graph.num_nodes, dtype=torch.long)
     full_graph.edge_global_idx = torch.arange(full_graph.edge_index.size(1), dtype=torch.long)
 
-    # ------------------------------------------------------------------
-    # 10. Build training graphs / subgraphs
-    # ------------------------------------------------------------------
-    use_subgraphs = bool(getattr(args, "use_subgraphs", False))
+    # Build training graphs / subgraphs
+    from esa.subgraphs_spa import build_style_subgraphs
 
-    if use_subgraphs:
-        from esa.subgraphs_spa import build_style_subgraphs
+    if int(args.num_subgraphs) <= 0:
+        raise ValueError("--num-subgraphs must be > 0")
 
-        if int(args.num_subgraphs) <= 0:
-            raise ValueError("--use-subgraphs requires --num-subgraphs > 0")
-
-        if args.frozen_subgraphs:
-            from esa.subgraphs_spa import _build_one_subgraph_from_edge_ids
-            parts = np.load(args.frozen_subgraphs, allow_pickle=False)
-            train_graphs = [
-                _build_one_subgraph_from_edge_ids(
-                    g=full_graph, coords=full_graph.pos.cpu().numpy(),
-                    edge_ids=parts[key], orig_graph_idx=0, subgraph_idx=i)
-                for i, key in enumerate(sorted(parts.files))
-            ]
-        else:
-            train_graphs = build_style_subgraphs(
-                full_graphs=[full_graph],
-                dataset_dir=args.dataset_download_dir,
-                total_subgraphs=int(args.num_subgraphs),
-                two_hops=bool(args.subgraph_two_hops),
-                explode_first=False,
-            )
-
-        for sg in train_graphs:
-            _propagate_aux_to_subgraph(full_graph, sg)
-
+    if args.frozen_subgraphs:
+        from esa.subgraphs_spa import _build_one_subgraph_from_edge_ids
+        parts = np.load(args.frozen_subgraphs, allow_pickle=False)
+        train_graphs = [
+            _build_one_subgraph_from_edge_ids(
+                g=full_graph, coords=full_graph.pos.cpu().numpy(),
+                edge_ids=parts[key], orig_graph_idx=0, subgraph_idx=i)
+            for i, key in enumerate(sorted(parts.files))
+        ]
     else:
-        train_graphs = [full_graph]
+        train_graphs = build_style_subgraphs(
+            full_graphs=[full_graph],
+            dataset_dir=args.dataset_download_dir,
+            total_subgraphs=int(args.num_subgraphs),
+        )
+
+    for sg in train_graphs:
+        _propagate_aux_to_subgraph(full_graph, sg)
 
     resources.record_graphs("training", train_graphs)
 
@@ -811,23 +563,10 @@ def _run(args, resources):
         prefetch_factor=2 if int(args.num_workers) > 0 else None,
     )
 
-    # ------------------------------------------------------------------
-    # 11. Callbacks
-    # ------------------------------------------------------------------
+    # Callbacks
     callbacks = [RunLoggerCallback(vars(args), resources=resources)]
-    gate_trace = None
-    if args.event_gate:
-        from modeling.gate_trace import GateTrace, record_initialization
-        record_initialization(module, args.out_path)
-        gate_trace = GateTrace(args.out_path, encoder.event_gate)
-        callbacks.append(gate_trace)
-
-    ema_callback = None
-    if bool(args.use_ema):
-        ema_callback = EMACallback(decay=float(args.ema_decay))
-        callbacks.append(ema_callback)
-    else:
-        print("[EMA] disabled")
+    ema_callback = EMACallback(decay=float(args.ema_decay))
+    callbacks.append(ema_callback)
 
     # Do not use early stopping; train for exactly --max-epochs.
     trainer = pl.Trainer(
@@ -845,9 +584,7 @@ def _run(args, resources):
         precision="bf16-mixed" if bool(args.use_bfloat16) and torch.cuda.is_available() else "32",
     )
 
-    # ------------------------------------------------------------------
-    # 12. Train, then use the final in-memory weights for inference
-    # ------------------------------------------------------------------
+    # Train, then use the final in-memory weights for inference
     print("[train] start")
     with resources.stage("training"):
         trainer.fit(module, train_dataloaders=train_loader)
@@ -870,33 +607,23 @@ def _run(args, resources):
                         "state_dict": ema_callback.ema_state_dict},
                        os.path.join(args.out_path, "ema_state.pt"))
 
-    if bool(args.use_ema):
-        loaded = _load_ema_callback_for_inference(module, ema_callback)
-        if not loaded:
-            print("[EMA][WARN] in-memory EMA weights unavailable; using final raw weights.")
-    else:
-        print("[infer] using final raw weights from memory.")
+    loaded = _load_ema_callback_for_inference(module, ema_callback)
+    if not loaded:
+        print("[EMA][WARN] in-memory EMA weights unavailable; using final raw weights.")
 
-    # ------------------------------------------------------------------
-    # 13. Inference
-    # ------------------------------------------------------------------
+    # Inference
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     module = module.to(device)
     module.eval()
     module.float()
 
-    if bool(args.use_subgraphs):
-        infer_dataset = train_graphs
-        infer_mode = "spatial_subgraph"
-    else:
-        infer_dataset = [full_graph]
-        infer_mode = "full_graph"
+    infer_dataset = train_graphs
+    infer_mode = "spatial_subgraph"
     resources.record_graphs("inference", infer_dataset)
 
     print(
         f"[infer] mode={infer_mode} | "
-        f"num_infer_graphs={len(infer_dataset)} | "
-        f"use_subgraphs={bool(args.use_subgraphs)}"
+        f"num_infer_graphs={len(infer_dataset)}"
     )
 
     _assert_infer_edge_coverage(
@@ -905,21 +632,15 @@ def _run(args, resources):
         name=f"infer:{infer_mode}",
     )
 
-    if gate_trace is not None:
-        gate_trace.final_epoch = int(args.max_epochs)
-        gate_trace.final_step = int(trainer.global_step)
     score_raw, confidence, mgcl_logit, src_sub, dst_sub = infer_edge_scores_and_confidence_subgraphs(
         module=module,
         full_graph=full_graph,
         subgraphs_dataset=infer_dataset,
-        gate_trace=gate_trace,
     )
-    if gate_trace is not None:
-        gate_trace.finish()
 
     resources.start_stage("export")
 
-    _ = save_cell_cell_lr_scores_csv(
+    _ = save_result_csv(
         score_raw=score_raw,
         mgcl_logit=mgcl_logit,
         confidence=confidence,
@@ -928,9 +649,6 @@ def _run(args, resources):
         dst_sub=dst_sub,
         out_dir=args.out_path,
         config_json_path=args.config_json_path,
-        dgi_enabled=module.use_dgi,
-        mgcl_enabled=module.use_mask_module,
-        inference_coverage=module.last_inference_coverage,
     )
 
 

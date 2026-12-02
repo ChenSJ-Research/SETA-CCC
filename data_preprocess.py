@@ -18,7 +18,6 @@ juxtacrine pairs also removes their self-loops.
 import os
 import json
 import argparse
-import math
 from typing import Optional, List, Tuple, Dict
 from collections import defaultdict
 
@@ -27,7 +26,6 @@ import pandas as pd
 import scanpy as sc
 from scipy import sparse
 from scipy.spatial import cKDTree
-import anndata as ad
 
 import random
 import torch
@@ -90,13 +88,6 @@ def scanpy_fix_random(seed: int = 42):
 def canonical_name(s: str) -> str:
     s = str(s).lower()
     return "".join([c for c in s if c.isalnum()])
-
-
-def _nonzero_per_gene(X) -> np.ndarray:
-    if sparse.issparse(X):
-        return np.asarray((X != 0).sum(axis=0)).ravel().astype(np.int64)
-    arr = np.asarray(X)
-    return np.sum(arr != 0, axis=0).astype(np.int64)
 
 
 def normalize_data_type(dt: str) -> str:
@@ -324,61 +315,6 @@ def read_visium_as_spot_adata(
         )
 
     adata.obsm["spatial"] = coords.astype(np.float32)
-    return adata
-
-
-def merge_visium_spot_celltype_csv(
-    adata: sc.AnnData,
-    visium_dir: str,
-    *,
-    csv_name: str = "spot_celltype.csv",
-    obs_col: str = "Cell_class",
-    fillna: str = "Unknown",
-) -> sc.AnnData:
-    """Merge ``spot_celltype.csv`` labels into ``adata.obs[obs_col]``.
-
-    The CSV must contain ``cell`` (or barcode) and ``celltype`` columns.
-    """
-    csv_path = os.path.join(visium_dir, csv_name)
-    if not os.path.exists(csv_path):
-        print(f"[CELLTYPE] spot_celltype.csv not found: {csv_path} | skip merge.")
-        return adata
-
-    ct = pd.read_csv(csv_path, sep=None, engine="python")
-
-    if ("cell" not in ct.columns) or ("celltype" not in ct.columns):
-        if ct.shape[1] >= 3:
-            ct = ct.iloc[:, :3].copy()
-            ct.columns = ["_idx", "cell", "celltype"]
-        elif ct.shape[1] >= 2:
-            ct = ct.iloc[:, :2].copy()
-            ct.columns = ["cell", "celltype"]
-        else:
-            raise ValueError(f"[CELLTYPE] Invalid celltype csv: {csv_path}, cols={list(ct.columns)}")
-
-    ct = ct[["cell", "celltype"]].drop_duplicates("cell")
-    ct["cell"] = ct["cell"].astype(str)
-    ct["celltype"] = ct["celltype"].astype("object")
-    ct = ct.set_index("cell")
-
-    obs0 = str(adata.obs_names[0])
-    idx0 = str(ct.index[0])
-    if obs0.endswith("-1") and (not idx0.endswith("-1")):
-        ct.index = ct.index + "-1"
-    elif (not obs0.endswith("-1")) and idx0.endswith("-1"):
-        ct.index = ct.index.str.replace(r"-1$", "", regex=True)
-
-    adata.obs[obs_col] = ct.reindex(adata.obs_names)["celltype"]
-
-    miss = int(adata.obs[obs_col].isna().sum())
-    if miss > 0:
-        print(f"[CELLTYPE] merged into obs['{obs_col}']: missing={miss}/{adata.n_obs} (fill '{fillna}')")
-        adata.obs[obs_col] = adata.obs[obs_col].astype("object").fillna(fillna).astype(str)
-    else:
-        print(f"[CELLTYPE] merged into obs['{obs_col}']: missing=0/{adata.n_obs}")
-        adata.obs[obs_col] = adata.obs[obs_col].astype(str)
-
-    adata.obs[obs_col] = adata.obs[obs_col].astype("category")
     return adata
 
 
@@ -1053,12 +989,6 @@ def run_preprocess_esa(
 
     print(f"[ESA] ESA edges (allow_self_loop={getattr(args, 'allow_self_loop', False)}): {active_pairs.shape[0]}")
 
-    if active_pairs.shape[0] > 0:
-        n_self_pair = int(np.sum(active_pairs[:, 0] == active_pairs[:, 1]))
-    else:
-        n_self_pair = 0
-    print(f"[CHECK] #self-loop pairs in active_pairs = {n_self_pair}")
-
     data_base = args.data_to
     meta_base = args.metadata_to
     ensure_dir(data_base)
@@ -1112,12 +1042,6 @@ def run_preprocess_esa(
             "dist_raw_ij", "distweightij",
         ],
     )
-
-    if len(df_full) > 0:
-        n_self_token = int((df_full["src"] == df_full["dst"]).sum())
-    else:
-        n_self_token = 0
-    print(f"[CHECK] #self-loop edge-LR rows in df_full = {n_self_token}")
 
     token_npz = os.path.join(data_base, f"{args.data_name}_esa_token_graph.npz")
 
@@ -1178,7 +1102,7 @@ def filter_empty_nodes(adata: sc.AnnData, *, stage: str = "") -> sc.AnnData:
 
 # Command-line entry point.
 
-def main():
+def build_argparser():
     parser = argparse.ArgumentParser()
 
     # Self-loop switch.
@@ -1263,7 +1187,11 @@ def main():
 
     parser.add_argument("--global_seed", type=int, default=42)
 
-    args = parser.parse_args()
+    return parser
+
+
+def main():
+    args = build_argparser().parse_args()
 
     if args.data_to == "input_graph/":
         args.data_to = os.path.join(args.data_to, args.data_name)
