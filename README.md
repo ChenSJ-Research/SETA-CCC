@@ -24,6 +24,8 @@ We provide a step-by-step [tutorial](Tutorial.ipynb) using the seqFISH+ mouse co
 
 The tutorial covers data preprocessing, model training, communication event inference, and GMM-based score stratification.
 
+It also generates separate cell-type maps, communication heatmaps, L–R bubble plots, communication flows and spatial communication maps. Each figure is displayed individually and saved as a PDF under the run's `figures/` directory.
+
 ## Data resources
 
 The seqFISH+ H5AD contains converted counts, spatial coordinates and cell-type annotations from [drieslab/spatial-datasets](https://github.com/drieslab/spatial-datasets/tree/master/data/2019_seqfish_plus_SScortex), distributed under the [MIT License](data/LICENSE-spatial-datasets-MIT.txt). It contains no raw microscopy images. Study: [Eng et al., Nature (2019)](https://doi.org/10.1038/s41586-019-1049-y); source data: [CaiGroup/seqFISH-PLUS](https://github.com/CaiGroup/seqFISH-PLUS).
