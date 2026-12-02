@@ -1,0 +1,3407 @@
+pathway_name,annotation,interaction_name_2,ligand,receptor
+TGFb,Secreted Signaling,Tgfb1 - (Tgfbr1+Tgfbr2),Tgfb1,"Tgfbr1,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb1 - Tgfbr1,Tgfb1,Tgfbr1
+TGFb,Secreted Signaling,Tgfb1 - Tgfbr2,Tgfb1,Tgfbr2
+TGFb,Secreted Signaling,Tgfb2 - (Tgfbr1+Tgfbr2),Tgfb2,"Tgfbr1,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb2 - Tgfbr1,Tgfb2,Tgfbr1
+TGFb,Secreted Signaling,Tgfb2 - Tgfbr2,Tgfb2,Tgfbr2
+TGFb,Secreted Signaling,Tgfb3 - (Tgfbr1+Tgfbr2),Tgfb3,"Tgfbr1,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb3 - Tgfbr1,Tgfb3,Tgfbr1
+TGFb,Secreted Signaling,Tgfb3 - Tgfbr2,Tgfb3,Tgfbr2
+TGFb,Secreted Signaling,Tgfb1 - (Acvr1b+Tgfbr2),Tgfb1,"Acvr1b,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb1 - Acvr1b,Tgfb1,Acvr1b
+TGFb,Secreted Signaling,Tgfb1 - (Acvr1c+Tgfbr2),Tgfb1,"Acvr1c,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb1 - Acvr1c,Tgfb1,Acvr1c
+TGFb,Secreted Signaling,Tgfb2 - (Acvr1b+Tgfbr2),Tgfb2,"Acvr1b,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb2 - Acvr1b,Tgfb2,Acvr1b
+TGFb,Secreted Signaling,Tgfb2 - (Acvr1c+Tgfbr2),Tgfb2,"Acvr1c,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb2 - Acvr1c,Tgfb2,Acvr1c
+TGFb,Secreted Signaling,Tgfb3 - (Acvr1b+Tgfbr2),Tgfb3,"Acvr1b,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb3 - Acvr1b,Tgfb3,Acvr1b
+TGFb,Secreted Signaling,Tgfb3 - (Acvr1c+Tgfbr2),Tgfb3,"Acvr1c,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb3 - Acvr1c,Tgfb3,Acvr1c
+TGFb,Secreted Signaling,Tgfb1 - (Acvr1+Tgfbr1+Tgfbr2),Tgfb1,"Acvr1,Tgfbr1,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb1 - Acvr1,Tgfb1,Acvr1
+TGFb,Secreted Signaling,Tgfb2 - (Acvr1+Tgfbr1+Tgfbr2),Tgfb2,"Acvr1,Tgfbr1,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb2 - Acvr1,Tgfb2,Acvr1
+TGFb,Secreted Signaling,Tgfb3 - (Acvr1+Tgfbr1+Tgfbr2),Tgfb3,"Acvr1,Tgfbr1,Tgfbr2"
+TGFb,Secreted Signaling,Tgfb3 - Acvr1,Tgfb3,Acvr1
+BMP,Secreted Signaling,Bmp2 - (Bmpr1a+Acvr2a),Bmp2,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Bmp2 - Bmpr1a,Bmp2,Bmpr1a
+BMP,Secreted Signaling,Bmp2 - Acvr2a,Bmp2,Acvr2a
+BMP,Secreted Signaling,Bmp2 - (Bmpr1a+Acvr2b),Bmp2,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Bmp2 - Acvr2b,Bmp2,Acvr2b
+BMP,Secreted Signaling,Bmp2 - (Bmpr1a+Bmpr2),Bmp2,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Bmp2 - Bmpr2,Bmp2,Bmpr2
+BMP,Secreted Signaling,Bmp2 - (Bmpr1b+Acvr2a),Bmp2,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Bmp2 - Bmpr1b,Bmp2,Bmpr1b
+BMP,Secreted Signaling,Bmp2 - (Bmpr1b+Acvr2b),Bmp2,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Bmp2 - (Bmpr1b+Bmpr2),Bmp2,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Bmp4 - (Bmpr1a+Acvr2a),Bmp4,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Bmp4 - Bmpr1a,Bmp4,Bmpr1a
+BMP,Secreted Signaling,Bmp4 - Acvr2a,Bmp4,Acvr2a
+BMP,Secreted Signaling,Bmp4 - (Bmpr1a+Acvr2b),Bmp4,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Bmp4 - Acvr2b,Bmp4,Acvr2b
+BMP,Secreted Signaling,Bmp4 - (Bmpr1a+Bmpr2),Bmp4,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Bmp4 - Bmpr2,Bmp4,Bmpr2
+BMP,Secreted Signaling,Bmp4 - (Bmpr1b+Acvr2a),Bmp4,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Bmp4 - Bmpr1b,Bmp4,Bmpr1b
+BMP,Secreted Signaling,Bmp4 - (Bmpr1b+Acvr2b),Bmp4,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Bmp4 - (Bmpr1b+Bmpr2),Bmp4,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Gdf5 - (Bmpr1a+Acvr2a),Gdf5,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Gdf5 - Bmpr1a,Gdf5,Bmpr1a
+BMP,Secreted Signaling,Gdf5 - Acvr2a,Gdf5,Acvr2a
+BMP,Secreted Signaling,Gdf5 - (Bmpr1a+Acvr2b),Gdf5,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Gdf5 - Acvr2b,Gdf5,Acvr2b
+BMP,Secreted Signaling,Gdf5 - (Bmpr1a+Bmpr2),Gdf5,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Gdf5 - Bmpr2,Gdf5,Bmpr2
+BMP,Secreted Signaling,Gdf5 - (Bmpr1b+Acvr2a),Gdf5,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Gdf5 - Bmpr1b,Gdf5,Bmpr1b
+BMP,Secreted Signaling,Gdf5 - (Bmpr1b+Acvr2b),Gdf5,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Gdf5 - (Bmpr1b+Bmpr2),Gdf5,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Gdf6 - (Bmpr1a+Acvr2a),Gdf6,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Gdf6 - Bmpr1a,Gdf6,Bmpr1a
+BMP,Secreted Signaling,Gdf6 - Acvr2a,Gdf6,Acvr2a
+BMP,Secreted Signaling,Gdf6 - (Bmpr1a+Acvr2b),Gdf6,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Gdf6 - Acvr2b,Gdf6,Acvr2b
+BMP,Secreted Signaling,Gdf6 - (Bmpr1a+Bmpr2),Gdf6,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Gdf6 - Bmpr2,Gdf6,Bmpr2
+BMP,Secreted Signaling,Gdf6 - (Bmpr1b+Acvr2a),Gdf6,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Gdf6 - Bmpr1b,Gdf6,Bmpr1b
+BMP,Secreted Signaling,Gdf6 - (Bmpr1b+Acvr2b),Gdf6,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Gdf6 - (Bmpr1b+Bmpr2),Gdf6,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Gdf7 - (Bmpr1a+Acvr2a),Gdf7,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Gdf7 - Bmpr1a,Gdf7,Bmpr1a
+BMP,Secreted Signaling,Gdf7 - Acvr2a,Gdf7,Acvr2a
+BMP,Secreted Signaling,Gdf7 - (Bmpr1a+Acvr2b),Gdf7,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Gdf7 - Acvr2b,Gdf7,Acvr2b
+BMP,Secreted Signaling,Gdf7 - (Bmpr1a+Bmpr2),Gdf7,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Gdf7 - Bmpr2,Gdf7,Bmpr2
+BMP,Secreted Signaling,Gdf7 - (Bmpr1b+Acvr2a),Gdf7,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Gdf7 - Bmpr1b,Gdf7,Bmpr1b
+BMP,Secreted Signaling,Gdf7 - (Bmpr1b+Acvr2b),Gdf7,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Gdf7 - (Bmpr1b+Bmpr2),Gdf7,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Bmp15 - (Bmpr1b+Bmpr2),Bmp15,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Bmp15 - Bmpr1b,Bmp15,Bmpr1b
+BMP,Secreted Signaling,Bmp15 - Bmpr2,Bmp15,Bmpr2
+BMP,Secreted Signaling,Bmp5 - (Acvr1+Acvr2a),Bmp5,"Acvr1,Acvr2a"
+BMP,Secreted Signaling,Bmp5 - Acvr1,Bmp5,Acvr1
+BMP,Secreted Signaling,Bmp5 - Acvr2a,Bmp5,Acvr2a
+BMP,Secreted Signaling,Bmp5 - (Acvr1+Acvr2b),Bmp5,"Acvr1,Acvr2b"
+BMP,Secreted Signaling,Bmp5 - Acvr2b,Bmp5,Acvr2b
+BMP,Secreted Signaling,Bmp5 - (Acvr1+Bmpr2),Bmp5,"Acvr1,Bmpr2"
+BMP,Secreted Signaling,Bmp5 - Bmpr2,Bmp5,Bmpr2
+BMP,Secreted Signaling,Bmp5 - (Bmpr1a+Acvr2a),Bmp5,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Bmp5 - Bmpr1a,Bmp5,Bmpr1a
+BMP,Secreted Signaling,Bmp5 - (Bmpr1a+Acvr2b),Bmp5,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Bmp5 - (Bmpr1a+Bmpr2),Bmp5,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Bmp5 - (Bmpr1b+Acvr2a),Bmp5,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Bmp5 - Bmpr1b,Bmp5,Bmpr1b
+BMP,Secreted Signaling,Bmp5 - (Bmpr1b+Acvr2b),Bmp5,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Bmp5 - (Bmpr1b+Bmpr2),Bmp5,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Bmp6 - (Acvr1+Acvr2a),Bmp6,"Acvr1,Acvr2a"
+BMP,Secreted Signaling,Bmp6 - Acvr1,Bmp6,Acvr1
+BMP,Secreted Signaling,Bmp6 - Acvr2a,Bmp6,Acvr2a
+BMP,Secreted Signaling,Bmp6 - (Acvr1+Acvr2b),Bmp6,"Acvr1,Acvr2b"
+BMP,Secreted Signaling,Bmp6 - Acvr2b,Bmp6,Acvr2b
+BMP,Secreted Signaling,Bmp6 - (Acvr1+Bmpr2),Bmp6,"Acvr1,Bmpr2"
+BMP,Secreted Signaling,Bmp6 - Bmpr2,Bmp6,Bmpr2
+BMP,Secreted Signaling,Bmp6 - (Bmpr1a+Acvr2a),Bmp6,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Bmp6 - Bmpr1a,Bmp6,Bmpr1a
+BMP,Secreted Signaling,Bmp6 - (Bmpr1a+Acvr2b),Bmp6,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Bmp6 - (Bmpr1a+Bmpr2),Bmp6,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Bmp6 - (Bmpr1b+Acvr2a),Bmp6,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Bmp6 - Bmpr1b,Bmp6,Bmpr1b
+BMP,Secreted Signaling,Bmp6 - (Bmpr1b+Acvr2b),Bmp6,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Bmp6 - (Bmpr1b+Bmpr2),Bmp6,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Bmp7 - (Acvr1+Acvr2a),Bmp7,"Acvr1,Acvr2a"
+BMP,Secreted Signaling,Bmp7 - Acvr1,Bmp7,Acvr1
+BMP,Secreted Signaling,Bmp7 - Acvr2a,Bmp7,Acvr2a
+BMP,Secreted Signaling,Bmp7 - (Acvr1+Acvr2b),Bmp7,"Acvr1,Acvr2b"
+BMP,Secreted Signaling,Bmp7 - Acvr2b,Bmp7,Acvr2b
+BMP,Secreted Signaling,Bmp7 - (Acvr1+Bmpr2),Bmp7,"Acvr1,Bmpr2"
+BMP,Secreted Signaling,Bmp7 - Bmpr2,Bmp7,Bmpr2
+BMP,Secreted Signaling,Bmp7 - (Bmpr1a+Acvr2a),Bmp7,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Bmp7 - Bmpr1a,Bmp7,Bmpr1a
+BMP,Secreted Signaling,Bmp7 - (Bmpr1a+Acvr2b),Bmp7,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Bmp7 - (Bmpr1a+Bmpr2),Bmp7,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Bmp7 - (Bmpr1b+Acvr2a),Bmp7,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Bmp7 - Bmpr1b,Bmp7,Bmpr1b
+BMP,Secreted Signaling,Bmp7 - (Bmpr1b+Acvr2b),Bmp7,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Bmp7 - (Bmpr1b+Bmpr2),Bmp7,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Bmp8a - (Acvr1+Acvr2a),Bmp8a,"Acvr1,Acvr2a"
+BMP,Secreted Signaling,Bmp8a - Acvr1,Bmp8a,Acvr1
+BMP,Secreted Signaling,Bmp8a - Acvr2a,Bmp8a,Acvr2a
+BMP,Secreted Signaling,Bmp8a - (Acvr1+Acvr2b),Bmp8a,"Acvr1,Acvr2b"
+BMP,Secreted Signaling,Bmp8a - Acvr2b,Bmp8a,Acvr2b
+BMP,Secreted Signaling,Bmp8a - (Acvr1+Bmpr2),Bmp8a,"Acvr1,Bmpr2"
+BMP,Secreted Signaling,Bmp8a - Bmpr2,Bmp8a,Bmpr2
+BMP,Secreted Signaling,Bmp8a - (Bmpr1a+Acvr2a),Bmp8a,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Bmp8a - Bmpr1a,Bmp8a,Bmpr1a
+BMP,Secreted Signaling,Bmp8a - (Bmpr1a+Acvr2b),Bmp8a,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Bmp8a - (Bmpr1a+Bmpr2),Bmp8a,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Bmp8a - (Bmpr1b+Acvr2a),Bmp8a,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Bmp8a - Bmpr1b,Bmp8a,Bmpr1b
+BMP,Secreted Signaling,Bmp8a - (Bmpr1b+Acvr2b),Bmp8a,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Bmp8a - (Bmpr1b+Bmpr2),Bmp8a,"Bmpr1b,Bmpr2"
+BMP,Secreted Signaling,Bmp8b - (Acvr1+Acvr2a),Bmp8b,"Acvr1,Acvr2a"
+BMP,Secreted Signaling,Bmp8b - Acvr1,Bmp8b,Acvr1
+BMP,Secreted Signaling,Bmp8b - Acvr2a,Bmp8b,Acvr2a
+BMP,Secreted Signaling,Bmp8b - (Acvr1+Acvr2b),Bmp8b,"Acvr1,Acvr2b"
+BMP,Secreted Signaling,Bmp8b - Acvr2b,Bmp8b,Acvr2b
+BMP,Secreted Signaling,Bmp8b - (Acvr1+Bmpr2),Bmp8b,"Acvr1,Bmpr2"
+BMP,Secreted Signaling,Bmp8b - Bmpr2,Bmp8b,Bmpr2
+BMP,Secreted Signaling,Bmp8b - (Bmpr1a+Acvr2a),Bmp8b,"Bmpr1a,Acvr2a"
+BMP,Secreted Signaling,Bmp8b - Bmpr1a,Bmp8b,Bmpr1a
+BMP,Secreted Signaling,Bmp8b - (Bmpr1a+Acvr2b),Bmp8b,"Bmpr1a,Acvr2b"
+BMP,Secreted Signaling,Bmp8b - (Bmpr1a+Bmpr2),Bmp8b,"Bmpr1a,Bmpr2"
+BMP,Secreted Signaling,Bmp8b - (Bmpr1b+Acvr2a),Bmp8b,"Bmpr1b,Acvr2a"
+BMP,Secreted Signaling,Bmp8b - Bmpr1b,Bmp8b,Bmpr1b
+BMP,Secreted Signaling,Bmp8b - (Bmpr1b+Acvr2b),Bmp8b,"Bmpr1b,Acvr2b"
+BMP,Secreted Signaling,Bmp8b - (Bmpr1b+Bmpr2),Bmp8b,"Bmpr1b,Bmpr2"
+BMP10,Secreted Signaling,Bmp10 - (Acvrl1+Bmpr2),Bmp10,"Acvrl1,Bmpr2"
+BMP10,Secreted Signaling,Bmp10 - Acvrl1,Bmp10,Acvrl1
+BMP10,Secreted Signaling,Bmp10 - Bmpr2,Bmp10,Bmpr2
+BMP10,Secreted Signaling,Bmp10 - (Acvrl1+Acvr2a),Bmp10,"Acvrl1,Acvr2a"
+BMP10,Secreted Signaling,Bmp10 - Acvr2a,Bmp10,Acvr2a
+BMP10,Secreted Signaling,Gdf2 - (Acvrl1+Bmpr2),Gdf2,"Acvrl1,Bmpr2"
+BMP10,Secreted Signaling,Gdf2 - Acvrl1,Gdf2,Acvrl1
+BMP10,Secreted Signaling,Gdf2 - Bmpr2,Gdf2,Bmpr2
+BMP10,Secreted Signaling,Gdf2 - (Acvrl1+Acvr2a),Gdf2,"Acvrl1,Acvr2a"
+BMP10,Secreted Signaling,Gdf2 - Acvr2a,Gdf2,Acvr2a
+GDF,Secreted Signaling,Gdf9 - (Acvr1b+Bmpr2),Gdf9,"Acvr1b,Bmpr2"
+GDF,Secreted Signaling,Gdf9 - Acvr1b,Gdf9,Acvr1b
+GDF,Secreted Signaling,Gdf9 - Bmpr2,Gdf9,Bmpr2
+GDF,Secreted Signaling,Gdf10 - (Acvr1b+Acvr2a),Gdf10,"Acvr1b,Acvr2a"
+GDF,Secreted Signaling,Gdf10 - Acvr1b,Gdf10,Acvr1b
+GDF,Secreted Signaling,Gdf10 - Acvr2a,Gdf10,Acvr2a
+GDF,Secreted Signaling,Gdf11 - (Tgfbr1+Acvr2a),Gdf11,"Tgfbr1,Acvr2a"
+GDF,Secreted Signaling,Gdf11 - Tgfbr1,Gdf11,Tgfbr1
+GDF,Secreted Signaling,Gdf11 - Acvr2a,Gdf11,Acvr2a
+GDF,Secreted Signaling,Gdf11 - (Tgfbr1+Acvr2b),Gdf11,"Tgfbr1,Acvr2b"
+GDF,Secreted Signaling,Gdf11 - Acvr2b,Gdf11,Acvr2b
+GDF,Secreted Signaling,Gdf11 - (Acvr1b+Acvr2b),Gdf11,"Acvr1b,Acvr2b"
+GDF,Secreted Signaling,Gdf11 - Acvr1b,Gdf11,Acvr1b
+GDF,Secreted Signaling,Gdf15 - Tgfbr2,Gdf15,Tgfbr2
+MSTN,Secreted Signaling,Mstn - (Tgfbr1+Acvr2b),Mstn,"Tgfbr1,Acvr2b"
+MSTN,Secreted Signaling,Mstn - Tgfbr1,Mstn,Tgfbr1
+MSTN,Secreted Signaling,Mstn - Acvr2b,Mstn,Acvr2b
+MSTN,Secreted Signaling,Mstn - (Acvr1b+Acvr2b),Mstn,"Acvr1b,Acvr2b"
+MSTN,Secreted Signaling,Mstn - Acvr1b,Mstn,Acvr1b
+MSTN,Secreted Signaling,Mstn - (Acvr1b+Acvr2a),Mstn,"Acvr1b,Acvr2a"
+MSTN,Secreted Signaling,Mstn - Acvr2a,Mstn,Acvr2a
+MSTN,Secreted Signaling,Mstn - (Tgfbr1+Acvr2a),Mstn,"Tgfbr1,Acvr2a"
+AMH,Secreted Signaling,Amh - (Amhr2+Acvr1),Amh,"Amhr2,Acvr1"
+AMH,Secreted Signaling,Amh - Amhr2,Amh,Amhr2
+AMH,Secreted Signaling,Amh - Acvr1,Amh,Acvr1
+AMH,Secreted Signaling,Amh - (Amhr2+Bmpr1a),Amh,"Amhr2,Bmpr1a"
+AMH,Secreted Signaling,Amh - Bmpr1a,Amh,Bmpr1a
+GDNF,Secreted Signaling,Gdnf - (Gfra1+Ret),Gdnf,"Gfra1,Ret"
+GDNF,Secreted Signaling,Gdnf - Gfra1,Gdnf,Gfra1
+GDNF,Secreted Signaling,Gdnf - Ret,Gdnf,Ret
+GDNF,Secreted Signaling,Nrtn - (Gfra2+Ret),Nrtn,"Gfra2,Ret"
+GDNF,Secreted Signaling,Nrtn - Gfra2,Nrtn,Gfra2
+GDNF,Secreted Signaling,Nrtn - Ret,Nrtn,Ret
+GDNF,Secreted Signaling,Artn - (Gfra3+Ret),Artn,"Gfra3,Ret"
+GDNF,Secreted Signaling,Artn - Gfra3,Artn,Gfra3
+GDNF,Secreted Signaling,Artn - Ret,Artn,Ret
+GDNF,Secreted Signaling,Pspn - (Gfra4+Ret),Pspn,"Gfra4,Ret"
+GDNF,Secreted Signaling,Pspn - Gfra4,Pspn,Gfra4
+GDNF,Secreted Signaling,Pspn - Ret,Pspn,Ret
+GDNF,Secreted Signaling,Artn - (Gfra1+Ret),Artn,"Gfra1,Ret"
+GDNF,Secreted Signaling,Artn - Gfra1,Artn,Gfra1
+NODAL,Secreted Signaling,Nodal - (Acvr1b+Acvr2a+Cfc1),Nodal,"Acvr1b,Acvr2a,Cfc1"
+NODAL,Secreted Signaling,Nodal - Acvr1b,Nodal,Acvr1b
+NODAL,Secreted Signaling,Nodal - Acvr2a,Nodal,Acvr2a
+NODAL,Secreted Signaling,Nodal - Cfc1,Nodal,Cfc1
+NODAL,Secreted Signaling,Nodal - (Acvr1c+Acvr2a+Cfc1),Nodal,"Acvr1c,Acvr2a,Cfc1"
+NODAL,Secreted Signaling,Nodal - Acvr1c,Nodal,Acvr1c
+NODAL,Secreted Signaling,Nodal - (Acvr1b+Acvr2b+Cfc1),Nodal,"Acvr1b,Acvr2b,Cfc1"
+NODAL,Secreted Signaling,Nodal - Acvr2b,Nodal,Acvr2b
+NODAL,Secreted Signaling,Nodal - (Acvr1c+Acvr2b+Cfc1),Nodal,"Acvr1c,Acvr2b,Cfc1"
+NODAL,Secreted Signaling,Gdf1 - (Acvr1b+Acvr2a+Cfc1),Gdf1,"Acvr1b,Acvr2a,Cfc1"
+NODAL,Secreted Signaling,Gdf1 - Acvr1b,Gdf1,Acvr1b
+NODAL,Secreted Signaling,Gdf1 - Acvr2a,Gdf1,Acvr2a
+NODAL,Secreted Signaling,Gdf1 - Cfc1,Gdf1,Cfc1
+NODAL,Secreted Signaling,Gdf1 - (Acvr1b+Acvr2b+Cfc1),Gdf1,"Acvr1b,Acvr2b,Cfc1"
+NODAL,Secreted Signaling,Gdf1 - Acvr2b,Gdf1,Acvr2b
+NODAL,Secreted Signaling,Gdf1 - (Acvr1c+Acvr2a+Cfc1),Gdf1,"Acvr1c,Acvr2a,Cfc1"
+NODAL,Secreted Signaling,Gdf1 - Acvr1c,Gdf1,Acvr1c
+NODAL,Secreted Signaling,Gdf1 - (Acvr1c+Acvr2b+Cfc1),Gdf1,"Acvr1c,Acvr2b,Cfc1"
+NODAL,Secreted Signaling,Gdf3 - (Acvr1b+Acvr2a+Cfc1),Gdf3,"Acvr1b,Acvr2a,Cfc1"
+NODAL,Secreted Signaling,Gdf3 - Acvr1b,Gdf3,Acvr1b
+NODAL,Secreted Signaling,Gdf3 - Acvr2a,Gdf3,Acvr2a
+NODAL,Secreted Signaling,Gdf3 - Cfc1,Gdf3,Cfc1
+NODAL,Secreted Signaling,Gdf3 - (Acvr1b+Acvr2b+Cfc1),Gdf3,"Acvr1b,Acvr2b,Cfc1"
+NODAL,Secreted Signaling,Gdf3 - Acvr2b,Gdf3,Acvr2b
+NODAL,Secreted Signaling,Gdf3 - (Acvr1c+Acvr2a+Cfc1),Gdf3,"Acvr1c,Acvr2a,Cfc1"
+NODAL,Secreted Signaling,Gdf3 - Acvr1c,Gdf3,Acvr1c
+NODAL,Secreted Signaling,Gdf3 - (Acvr1c+Acvr2b+Cfc1),Gdf3,"Acvr1c,Acvr2b,Cfc1"
+ACTIVIN,Secreted Signaling,Inhba - (Acvr1b+Acvr2a),Inhba,"Acvr1b,Acvr2a"
+ACTIVIN,Secreted Signaling,Inhba - Acvr1b,Inhba,Acvr1b
+ACTIVIN,Secreted Signaling,Inhba - Acvr2a,Inhba,Acvr2a
+ACTIVIN,Secreted Signaling,Inhba - (Acvr1b+Acvr2b),Inhba,"Acvr1b,Acvr2b"
+ACTIVIN,Secreted Signaling,Inhba - Acvr2b,Inhba,Acvr2b
+ACTIVIN,Secreted Signaling,Inhbb - (Acvr1b+Acvr2a),Inhbb,"Acvr1b,Acvr2a"
+ACTIVIN,Secreted Signaling,Inhbb - Acvr1b,Inhbb,Acvr1b
+ACTIVIN,Secreted Signaling,Inhbb - Acvr2a,Inhbb,Acvr2a
+ACTIVIN,Secreted Signaling,Inhbb - (Acvr1b+Acvr2b),Inhbb,"Acvr1b,Acvr2b"
+ACTIVIN,Secreted Signaling,Inhbb - Acvr2b,Inhbb,Acvr2b
+ACTIVIN,Secreted Signaling,Inhbb - (Acvr1c+Acvr2a),Inhbb,"Acvr1c,Acvr2a"
+ACTIVIN,Secreted Signaling,Inhbb - Acvr1c,Inhbb,Acvr1c
+ACTIVIN,Secreted Signaling,Inhbb - (Acvr1c+Acvr2b),Inhbb,"Acvr1c,Acvr2b"
+ACTIVIN,Secreted Signaling,Inhbc - (Acvr1b+Acvr2a),Inhbc,"Acvr1b,Acvr2a"
+ACTIVIN,Secreted Signaling,Inhbc - Acvr1b,Inhbc,Acvr1b
+ACTIVIN,Secreted Signaling,Inhbc - Acvr2a,Inhbc,Acvr2a
+ACTIVIN,Secreted Signaling,Inhbc - (Acvr1b+Acvr2b),Inhbc,"Acvr1b,Acvr2b"
+ACTIVIN,Secreted Signaling,Inhbc - Acvr2b,Inhbc,Acvr2b
+ACTIVIN,Secreted Signaling,Inhbc - (Acvr1c+Acvr2a),Inhbc,"Acvr1c,Acvr2a"
+ACTIVIN,Secreted Signaling,Inhbc - Acvr1c,Inhbc,Acvr1c
+ACTIVIN,Secreted Signaling,Inhbc - (Acvr1c+Acvr2b),Inhbc,"Acvr1c,Acvr2b"
+ACTIVIN,Secreted Signaling,Inhbe - (Acvr1b+Acvr2a),Inhbe,"Acvr1b,Acvr2a"
+ACTIVIN,Secreted Signaling,Inhbe - Acvr1b,Inhbe,Acvr1b
+ACTIVIN,Secreted Signaling,Inhbe - Acvr2a,Inhbe,Acvr2a
+ACTIVIN,Secreted Signaling,Inhbe - (Acvr1b+Acvr2b),Inhbe,"Acvr1b,Acvr2b"
+ACTIVIN,Secreted Signaling,Inhbe - Acvr2b,Inhbe,Acvr2b
+ACTIVIN,Secreted Signaling,Inhbe - (Acvr1c+Acvr2a),Inhbe,"Acvr1c,Acvr2a"
+ACTIVIN,Secreted Signaling,Inhbe - Acvr1c,Inhbe,Acvr1c
+ACTIVIN,Secreted Signaling,Inhbe - (Acvr1c+Acvr2b),Inhbe,"Acvr1c,Acvr2b"
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - (Acvr1b+Acvr2a)","Inhba, Inhbb","Acvr1b,Acvr2a"
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - Acvr1b","Inhba, Inhbb",Acvr1b
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - Acvr2a","Inhba, Inhbb",Acvr2a
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - (Acvr1b+Acvr2b)","Inhba, Inhbb","Acvr1b,Acvr2b"
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - Acvr2b","Inhba, Inhbb",Acvr2b
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - (Acvr1c+Acvr2a)","Inhba, Inhbb","Acvr1c,Acvr2a"
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - Acvr1c","Inhba, Inhbb",Acvr1c
+ACTIVIN,Secreted Signaling,"Inhba, Inhbb - (Acvr1c+Acvr2b)","Inhba, Inhbb","Acvr1c,Acvr2b"
+ACTIVIN,Secreted Signaling,"Inha, Inhba - Acvr2a","Inha, Inhba",Acvr2a
+ACTIVIN,Secreted Signaling,"Inha, Inhbb - Acvr2b","Inha, Inhbb",Acvr2b
+WNT,Secreted Signaling,Wnt1 - (Fzd1+Lrp5),Wnt1,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd1,Wnt1,Fzd1
+WNT,Secreted Signaling,Wnt1 - Lrp5,Wnt1,Lrp5
+WNT,Secreted Signaling,Wnt1 - (Fzd10+Lrp5),Wnt1,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd10,Wnt1,Fzd10
+WNT,Secreted Signaling,Wnt1 - (Fzd2+Lrp5),Wnt1,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd2,Wnt1,Fzd2
+WNT,Secreted Signaling,Wnt1 - (Fzd3+Lrp5),Wnt1,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd3,Wnt1,Fzd3
+WNT,Secreted Signaling,Wnt1 - (Fzd4+Lrp5),Wnt1,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd4,Wnt1,Fzd4
+WNT,Secreted Signaling,Wnt1 - (Fzd5+Lrp5),Wnt1,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd5,Wnt1,Fzd5
+WNT,Secreted Signaling,Wnt1 - (Fzd6+Lrp5),Wnt1,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd6,Wnt1,Fzd6
+WNT,Secreted Signaling,Wnt1 - (Fzd7+Lrp5),Wnt1,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd7,Wnt1,Fzd7
+WNT,Secreted Signaling,Wnt1 - (Fzd8+Lrp5),Wnt1,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd8,Wnt1,Fzd8
+WNT,Secreted Signaling,Wnt1 - (Fzd9+Lrp5),Wnt1,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt1 - Fzd9,Wnt1,Fzd9
+WNT,Secreted Signaling,Wnt10a - (Fzd1+Lrp5),Wnt10a,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd1,Wnt10a,Fzd1
+WNT,Secreted Signaling,Wnt10a - Lrp5,Wnt10a,Lrp5
+WNT,Secreted Signaling,Wnt10a - (Fzd10+Lrp5),Wnt10a,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd10,Wnt10a,Fzd10
+WNT,Secreted Signaling,Wnt10a - (Fzd2+Lrp5),Wnt10a,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd2,Wnt10a,Fzd2
+WNT,Secreted Signaling,Wnt10a - (Fzd3+Lrp5),Wnt10a,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd3,Wnt10a,Fzd3
+WNT,Secreted Signaling,Wnt10a - (Fzd4+Lrp5),Wnt10a,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd4,Wnt10a,Fzd4
+WNT,Secreted Signaling,Wnt10a - (Fzd5+Lrp5),Wnt10a,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd5,Wnt10a,Fzd5
+WNT,Secreted Signaling,Wnt10a - (Fzd6+Lrp5),Wnt10a,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd6,Wnt10a,Fzd6
+WNT,Secreted Signaling,Wnt10a - (Fzd7+Lrp5),Wnt10a,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd7,Wnt10a,Fzd7
+WNT,Secreted Signaling,Wnt10a - (Fzd8+Lrp5),Wnt10a,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd8,Wnt10a,Fzd8
+WNT,Secreted Signaling,Wnt10a - (Fzd9+Lrp5),Wnt10a,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt10a - Fzd9,Wnt10a,Fzd9
+WNT,Secreted Signaling,Wnt10b - (Fzd1+Lrp5),Wnt10b,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd1,Wnt10b,Fzd1
+WNT,Secreted Signaling,Wnt10b - Lrp5,Wnt10b,Lrp5
+WNT,Secreted Signaling,Wnt10b - (Fzd10+Lrp5),Wnt10b,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd10,Wnt10b,Fzd10
+WNT,Secreted Signaling,Wnt10b - (Fzd2+Lrp5),Wnt10b,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd2,Wnt10b,Fzd2
+WNT,Secreted Signaling,Wnt10b - (Fzd3+Lrp5),Wnt10b,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd3,Wnt10b,Fzd3
+WNT,Secreted Signaling,Wnt10b - (Fzd4+Lrp5),Wnt10b,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd4,Wnt10b,Fzd4
+WNT,Secreted Signaling,Wnt10b - (Fzd5+Lrp5),Wnt10b,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd5,Wnt10b,Fzd5
+WNT,Secreted Signaling,Wnt10b - (Fzd6+Lrp5),Wnt10b,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd6,Wnt10b,Fzd6
+WNT,Secreted Signaling,Wnt10b - (Fzd7+Lrp5),Wnt10b,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd7,Wnt10b,Fzd7
+WNT,Secreted Signaling,Wnt10b - (Fzd8+Lrp5),Wnt10b,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd8,Wnt10b,Fzd8
+WNT,Secreted Signaling,Wnt10b - (Fzd9+Lrp5),Wnt10b,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt10b - Fzd9,Wnt10b,Fzd9
+WNT,Secreted Signaling,Wnt16 - (Fzd1+Lrp5),Wnt16,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd1,Wnt16,Fzd1
+WNT,Secreted Signaling,Wnt16 - Lrp5,Wnt16,Lrp5
+WNT,Secreted Signaling,Wnt16 - (Fzd10+Lrp5),Wnt16,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd10,Wnt16,Fzd10
+WNT,Secreted Signaling,Wnt16 - (Fzd2+Lrp5),Wnt16,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd2,Wnt16,Fzd2
+WNT,Secreted Signaling,Wnt16 - (Fzd3+Lrp5),Wnt16,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd3,Wnt16,Fzd3
+WNT,Secreted Signaling,Wnt16 - (Fzd4+Lrp5),Wnt16,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd4,Wnt16,Fzd4
+WNT,Secreted Signaling,Wnt16 - (Fzd5+Lrp5),Wnt16,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd5,Wnt16,Fzd5
+WNT,Secreted Signaling,Wnt16 - (Fzd6+Lrp5),Wnt16,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd6,Wnt16,Fzd6
+WNT,Secreted Signaling,Wnt16 - (Fzd7+Lrp5),Wnt16,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd7,Wnt16,Fzd7
+WNT,Secreted Signaling,Wnt16 - (Fzd8+Lrp5),Wnt16,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd8,Wnt16,Fzd8
+WNT,Secreted Signaling,Wnt16 - (Fzd9+Lrp5),Wnt16,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt16 - Fzd9,Wnt16,Fzd9
+WNT,Secreted Signaling,Wnt2 - (Fzd1+Lrp5),Wnt2,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd1,Wnt2,Fzd1
+WNT,Secreted Signaling,Wnt2 - Lrp5,Wnt2,Lrp5
+WNT,Secreted Signaling,Wnt2 - (Fzd10+Lrp5),Wnt2,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd10,Wnt2,Fzd10
+WNT,Secreted Signaling,Wnt2 - (Fzd2+Lrp5),Wnt2,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd2,Wnt2,Fzd2
+WNT,Secreted Signaling,Wnt2 - (Fzd3+Lrp5),Wnt2,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd3,Wnt2,Fzd3
+WNT,Secreted Signaling,Wnt2 - (Fzd4+Lrp5),Wnt2,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd4,Wnt2,Fzd4
+WNT,Secreted Signaling,Wnt2 - (Fzd5+Lrp5),Wnt2,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd5,Wnt2,Fzd5
+WNT,Secreted Signaling,Wnt2 - (Fzd6+Lrp5),Wnt2,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd6,Wnt2,Fzd6
+WNT,Secreted Signaling,Wnt2 - (Fzd7+Lrp5),Wnt2,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd7,Wnt2,Fzd7
+WNT,Secreted Signaling,Wnt2 - (Fzd8+Lrp5),Wnt2,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd8,Wnt2,Fzd8
+WNT,Secreted Signaling,Wnt2 - (Fzd9+Lrp5),Wnt2,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt2 - Fzd9,Wnt2,Fzd9
+WNT,Secreted Signaling,Wnt2b - (Fzd1+Lrp5),Wnt2b,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd1,Wnt2b,Fzd1
+WNT,Secreted Signaling,Wnt2b - Lrp5,Wnt2b,Lrp5
+WNT,Secreted Signaling,Wnt2b - (Fzd10+Lrp5),Wnt2b,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd10,Wnt2b,Fzd10
+WNT,Secreted Signaling,Wnt2b - (Fzd2+Lrp5),Wnt2b,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd2,Wnt2b,Fzd2
+WNT,Secreted Signaling,Wnt2b - (Fzd3+Lrp5),Wnt2b,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd3,Wnt2b,Fzd3
+WNT,Secreted Signaling,Wnt2b - (Fzd4+Lrp5),Wnt2b,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd4,Wnt2b,Fzd4
+WNT,Secreted Signaling,Wnt2b - (Fzd5+Lrp5),Wnt2b,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd5,Wnt2b,Fzd5
+WNT,Secreted Signaling,Wnt2b - (Fzd6+Lrp5),Wnt2b,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd6,Wnt2b,Fzd6
+WNT,Secreted Signaling,Wnt2b - (Fzd7+Lrp5),Wnt2b,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd7,Wnt2b,Fzd7
+WNT,Secreted Signaling,Wnt2b - (Fzd8+Lrp5),Wnt2b,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd8,Wnt2b,Fzd8
+WNT,Secreted Signaling,Wnt2b - (Fzd9+Lrp5),Wnt2b,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt2b - Fzd9,Wnt2b,Fzd9
+WNT,Secreted Signaling,Wnt3 - (Fzd1+Lrp5),Wnt3,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd1,Wnt3,Fzd1
+WNT,Secreted Signaling,Wnt3 - Lrp5,Wnt3,Lrp5
+WNT,Secreted Signaling,Wnt3 - (Fzd10+Lrp5),Wnt3,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd10,Wnt3,Fzd10
+WNT,Secreted Signaling,Wnt3 - (Fzd2+Lrp5),Wnt3,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd2,Wnt3,Fzd2
+WNT,Secreted Signaling,Wnt3 - (Fzd3+Lrp5),Wnt3,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd3,Wnt3,Fzd3
+WNT,Secreted Signaling,Wnt3 - (Fzd4+Lrp5),Wnt3,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd4,Wnt3,Fzd4
+WNT,Secreted Signaling,Wnt3 - (Fzd5+Lrp5),Wnt3,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd5,Wnt3,Fzd5
+WNT,Secreted Signaling,Wnt3 - (Fzd6+Lrp5),Wnt3,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd6,Wnt3,Fzd6
+WNT,Secreted Signaling,Wnt3 - (Fzd7+Lrp5),Wnt3,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd7,Wnt3,Fzd7
+WNT,Secreted Signaling,Wnt3 - (Fzd8+Lrp5),Wnt3,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd8,Wnt3,Fzd8
+WNT,Secreted Signaling,Wnt3 - (Fzd9+Lrp5),Wnt3,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt3 - Fzd9,Wnt3,Fzd9
+WNT,Secreted Signaling,Wnt3a - (Fzd1+Lrp5),Wnt3a,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd1,Wnt3a,Fzd1
+WNT,Secreted Signaling,Wnt3a - Lrp5,Wnt3a,Lrp5
+WNT,Secreted Signaling,Wnt3a - (Fzd10+Lrp5),Wnt3a,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd10,Wnt3a,Fzd10
+WNT,Secreted Signaling,Wnt3a - (Fzd2+Lrp5),Wnt3a,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd2,Wnt3a,Fzd2
+WNT,Secreted Signaling,Wnt3a - (Fzd3+Lrp5),Wnt3a,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd3,Wnt3a,Fzd3
+WNT,Secreted Signaling,Wnt3a - (Fzd4+Lrp5),Wnt3a,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd4,Wnt3a,Fzd4
+WNT,Secreted Signaling,Wnt3a - (Fzd5+Lrp5),Wnt3a,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd5,Wnt3a,Fzd5
+WNT,Secreted Signaling,Wnt3a - (Fzd6+Lrp5),Wnt3a,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd6,Wnt3a,Fzd6
+WNT,Secreted Signaling,Wnt3a - (Fzd7+Lrp5),Wnt3a,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd7,Wnt3a,Fzd7
+WNT,Secreted Signaling,Wnt3a - (Fzd8+Lrp5),Wnt3a,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd8,Wnt3a,Fzd8
+WNT,Secreted Signaling,Wnt3a - (Fzd9+Lrp5),Wnt3a,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt3a - Fzd9,Wnt3a,Fzd9
+WNT,Secreted Signaling,Wnt4 - (Fzd1+Lrp5),Wnt4,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd1,Wnt4,Fzd1
+WNT,Secreted Signaling,Wnt4 - Lrp5,Wnt4,Lrp5
+WNT,Secreted Signaling,Wnt4 - (Fzd10+Lrp5),Wnt4,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd10,Wnt4,Fzd10
+WNT,Secreted Signaling,Wnt4 - (Fzd2+Lrp5),Wnt4,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd2,Wnt4,Fzd2
+WNT,Secreted Signaling,Wnt4 - (Fzd3+Lrp5),Wnt4,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd3,Wnt4,Fzd3
+WNT,Secreted Signaling,Wnt4 - (Fzd4+Lrp5),Wnt4,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd4,Wnt4,Fzd4
+WNT,Secreted Signaling,Wnt4 - (Fzd5+Lrp5),Wnt4,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd5,Wnt4,Fzd5
+WNT,Secreted Signaling,Wnt4 - (Fzd6+Lrp5),Wnt4,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd6,Wnt4,Fzd6
+WNT,Secreted Signaling,Wnt4 - (Fzd7+Lrp5),Wnt4,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd7,Wnt4,Fzd7
+WNT,Secreted Signaling,Wnt4 - (Fzd8+Lrp5),Wnt4,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd8,Wnt4,Fzd8
+WNT,Secreted Signaling,Wnt4 - (Fzd9+Lrp5),Wnt4,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt4 - Fzd9,Wnt4,Fzd9
+WNT,Secreted Signaling,Wnt6 - (Fzd1+Lrp5),Wnt6,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd1,Wnt6,Fzd1
+WNT,Secreted Signaling,Wnt6 - Lrp5,Wnt6,Lrp5
+WNT,Secreted Signaling,Wnt6 - (Fzd10+Lrp5),Wnt6,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd10,Wnt6,Fzd10
+WNT,Secreted Signaling,Wnt6 - (Fzd2+Lrp5),Wnt6,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd2,Wnt6,Fzd2
+WNT,Secreted Signaling,Wnt6 - (Fzd3+Lrp5),Wnt6,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd3,Wnt6,Fzd3
+WNT,Secreted Signaling,Wnt6 - (Fzd4+Lrp5),Wnt6,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd4,Wnt6,Fzd4
+WNT,Secreted Signaling,Wnt6 - (Fzd5+Lrp5),Wnt6,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd5,Wnt6,Fzd5
+WNT,Secreted Signaling,Wnt6 - (Fzd6+Lrp5),Wnt6,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd6,Wnt6,Fzd6
+WNT,Secreted Signaling,Wnt6 - (Fzd7+Lrp5),Wnt6,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd7,Wnt6,Fzd7
+WNT,Secreted Signaling,Wnt6 - (Fzd8+Lrp5),Wnt6,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd8,Wnt6,Fzd8
+WNT,Secreted Signaling,Wnt6 - (Fzd9+Lrp5),Wnt6,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt6 - Fzd9,Wnt6,Fzd9
+WNT,Secreted Signaling,Wnt7a - (Fzd1+Lrp5),Wnt7a,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd1,Wnt7a,Fzd1
+WNT,Secreted Signaling,Wnt7a - Lrp5,Wnt7a,Lrp5
+WNT,Secreted Signaling,Wnt7a - (Fzd10+Lrp5),Wnt7a,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd10,Wnt7a,Fzd10
+WNT,Secreted Signaling,Wnt7a - (Fzd2+Lrp5),Wnt7a,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd2,Wnt7a,Fzd2
+WNT,Secreted Signaling,Wnt7a - (Fzd3+Lrp5),Wnt7a,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd3,Wnt7a,Fzd3
+WNT,Secreted Signaling,Wnt7a - (Fzd4+Lrp5),Wnt7a,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd4,Wnt7a,Fzd4
+WNT,Secreted Signaling,Wnt7a - (Fzd5+Lrp5),Wnt7a,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd5,Wnt7a,Fzd5
+WNT,Secreted Signaling,Wnt7a - (Fzd6+Lrp5),Wnt7a,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd6,Wnt7a,Fzd6
+WNT,Secreted Signaling,Wnt7a - (Fzd7+Lrp5),Wnt7a,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd7,Wnt7a,Fzd7
+WNT,Secreted Signaling,Wnt7a - (Fzd8+Lrp5),Wnt7a,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd8,Wnt7a,Fzd8
+WNT,Secreted Signaling,Wnt7a - (Fzd9+Lrp5),Wnt7a,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt7a - Fzd9,Wnt7a,Fzd9
+WNT,Secreted Signaling,Wnt7b - (Fzd1+Lrp5),Wnt7b,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd1,Wnt7b,Fzd1
+WNT,Secreted Signaling,Wnt7b - Lrp5,Wnt7b,Lrp5
+WNT,Secreted Signaling,Wnt7b - (Fzd10+Lrp5),Wnt7b,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd10,Wnt7b,Fzd10
+WNT,Secreted Signaling,Wnt7b - (Fzd2+Lrp5),Wnt7b,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd2,Wnt7b,Fzd2
+WNT,Secreted Signaling,Wnt7b - (Fzd3+Lrp5),Wnt7b,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd3,Wnt7b,Fzd3
+WNT,Secreted Signaling,Wnt7b - (Fzd4+Lrp5),Wnt7b,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd4,Wnt7b,Fzd4
+WNT,Secreted Signaling,Wnt7b - (Fzd5+Lrp5),Wnt7b,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd5,Wnt7b,Fzd5
+WNT,Secreted Signaling,Wnt7b - (Fzd6+Lrp5),Wnt7b,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd6,Wnt7b,Fzd6
+WNT,Secreted Signaling,Wnt7b - (Fzd7+Lrp5),Wnt7b,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd7,Wnt7b,Fzd7
+WNT,Secreted Signaling,Wnt7b - (Fzd8+Lrp5),Wnt7b,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd8,Wnt7b,Fzd8
+WNT,Secreted Signaling,Wnt7b - (Fzd9+Lrp5),Wnt7b,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt7b - Fzd9,Wnt7b,Fzd9
+WNT,Secreted Signaling,Wnt8a - (Fzd1+Lrp5),Wnt8a,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd1,Wnt8a,Fzd1
+WNT,Secreted Signaling,Wnt8a - Lrp5,Wnt8a,Lrp5
+WNT,Secreted Signaling,Wnt8a - (Fzd10+Lrp5),Wnt8a,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd10,Wnt8a,Fzd10
+WNT,Secreted Signaling,Wnt8a - (Fzd2+Lrp5),Wnt8a,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd2,Wnt8a,Fzd2
+WNT,Secreted Signaling,Wnt8a - (Fzd3+Lrp5),Wnt8a,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd3,Wnt8a,Fzd3
+WNT,Secreted Signaling,Wnt8a - (Fzd4+Lrp5),Wnt8a,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd4,Wnt8a,Fzd4
+WNT,Secreted Signaling,Wnt8a - (Fzd5+Lrp5),Wnt8a,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd5,Wnt8a,Fzd5
+WNT,Secreted Signaling,Wnt8a - (Fzd6+Lrp5),Wnt8a,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd6,Wnt8a,Fzd6
+WNT,Secreted Signaling,Wnt8a - (Fzd7+Lrp5),Wnt8a,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd7,Wnt8a,Fzd7
+WNT,Secreted Signaling,Wnt8a - (Fzd8+Lrp5),Wnt8a,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd8,Wnt8a,Fzd8
+WNT,Secreted Signaling,Wnt8a - (Fzd9+Lrp5),Wnt8a,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt8a - Fzd9,Wnt8a,Fzd9
+WNT,Secreted Signaling,Wnt8b - (Fzd1+Lrp5),Wnt8b,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd1,Wnt8b,Fzd1
+WNT,Secreted Signaling,Wnt8b - Lrp5,Wnt8b,Lrp5
+WNT,Secreted Signaling,Wnt8b - (Fzd10+Lrp5),Wnt8b,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd10,Wnt8b,Fzd10
+WNT,Secreted Signaling,Wnt8b - (Fzd2+Lrp5),Wnt8b,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd2,Wnt8b,Fzd2
+WNT,Secreted Signaling,Wnt8b - (Fzd3+Lrp5),Wnt8b,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd3,Wnt8b,Fzd3
+WNT,Secreted Signaling,Wnt8b - (Fzd4+Lrp5),Wnt8b,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd4,Wnt8b,Fzd4
+WNT,Secreted Signaling,Wnt8b - (Fzd5+Lrp5),Wnt8b,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd5,Wnt8b,Fzd5
+WNT,Secreted Signaling,Wnt8b - (Fzd6+Lrp5),Wnt8b,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd6,Wnt8b,Fzd6
+WNT,Secreted Signaling,Wnt8b - (Fzd7+Lrp5),Wnt8b,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd7,Wnt8b,Fzd7
+WNT,Secreted Signaling,Wnt8b - (Fzd8+Lrp5),Wnt8b,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd8,Wnt8b,Fzd8
+WNT,Secreted Signaling,Wnt8b - (Fzd9+Lrp5),Wnt8b,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt8b - Fzd9,Wnt8b,Fzd9
+WNT,Secreted Signaling,Wnt9a - (Fzd1+Lrp5),Wnt9a,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd1,Wnt9a,Fzd1
+WNT,Secreted Signaling,Wnt9a - Lrp5,Wnt9a,Lrp5
+WNT,Secreted Signaling,Wnt9a - (Fzd10+Lrp5),Wnt9a,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd10,Wnt9a,Fzd10
+WNT,Secreted Signaling,Wnt9a - (Fzd2+Lrp5),Wnt9a,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd2,Wnt9a,Fzd2
+WNT,Secreted Signaling,Wnt9a - (Fzd3+Lrp5),Wnt9a,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd3,Wnt9a,Fzd3
+WNT,Secreted Signaling,Wnt9a - (Fzd4+Lrp5),Wnt9a,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd4,Wnt9a,Fzd4
+WNT,Secreted Signaling,Wnt9a - (Fzd5+Lrp5),Wnt9a,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd5,Wnt9a,Fzd5
+WNT,Secreted Signaling,Wnt9a - (Fzd6+Lrp5),Wnt9a,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd6,Wnt9a,Fzd6
+WNT,Secreted Signaling,Wnt9a - (Fzd7+Lrp5),Wnt9a,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd7,Wnt9a,Fzd7
+WNT,Secreted Signaling,Wnt9a - (Fzd8+Lrp5),Wnt9a,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd8,Wnt9a,Fzd8
+WNT,Secreted Signaling,Wnt9a - (Fzd9+Lrp5),Wnt9a,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt9a - Fzd9,Wnt9a,Fzd9
+WNT,Secreted Signaling,Wnt9b - (Fzd1+Lrp5),Wnt9b,"Fzd1,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd1,Wnt9b,Fzd1
+WNT,Secreted Signaling,Wnt9b - Lrp5,Wnt9b,Lrp5
+WNT,Secreted Signaling,Wnt9b - (Fzd10+Lrp5),Wnt9b,"Fzd10,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd10,Wnt9b,Fzd10
+WNT,Secreted Signaling,Wnt9b - (Fzd2+Lrp5),Wnt9b,"Fzd2,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd2,Wnt9b,Fzd2
+WNT,Secreted Signaling,Wnt9b - (Fzd3+Lrp5),Wnt9b,"Fzd3,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd3,Wnt9b,Fzd3
+WNT,Secreted Signaling,Wnt9b - (Fzd4+Lrp5),Wnt9b,"Fzd4,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd4,Wnt9b,Fzd4
+WNT,Secreted Signaling,Wnt9b - (Fzd5+Lrp5),Wnt9b,"Fzd5,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd5,Wnt9b,Fzd5
+WNT,Secreted Signaling,Wnt9b - (Fzd6+Lrp5),Wnt9b,"Fzd6,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd6,Wnt9b,Fzd6
+WNT,Secreted Signaling,Wnt9b - (Fzd7+Lrp5),Wnt9b,"Fzd7,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd7,Wnt9b,Fzd7
+WNT,Secreted Signaling,Wnt9b - (Fzd8+Lrp5),Wnt9b,"Fzd8,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd8,Wnt9b,Fzd8
+WNT,Secreted Signaling,Wnt9b - (Fzd9+Lrp5),Wnt9b,"Fzd9,Lrp5"
+WNT,Secreted Signaling,Wnt9b - Fzd9,Wnt9b,Fzd9
+WNT,Secreted Signaling,Wnt1 - (Fzd1+Lrp6),Wnt1,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt1 - Lrp6,Wnt1,Lrp6
+WNT,Secreted Signaling,Wnt1 - (Fzd10+Lrp6),Wnt1,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd2+Lrp6),Wnt1,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd3+Lrp6),Wnt1,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd4+Lrp6),Wnt1,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd5+Lrp6),Wnt1,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd6+Lrp6),Wnt1,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd7+Lrp6),Wnt1,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd8+Lrp6),Wnt1,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt1 - (Fzd9+Lrp6),Wnt1,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd1+Lrp6),Wnt10a,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt10a - Lrp6,Wnt10a,Lrp6
+WNT,Secreted Signaling,Wnt10a - (Fzd10+Lrp6),Wnt10a,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd2+Lrp6),Wnt10a,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd3+Lrp6),Wnt10a,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd4+Lrp6),Wnt10a,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd5+Lrp6),Wnt10a,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd6+Lrp6),Wnt10a,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd7+Lrp6),Wnt10a,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd8+Lrp6),Wnt10a,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt10a - (Fzd9+Lrp6),Wnt10a,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd1+Lrp6),Wnt10b,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt10b - Lrp6,Wnt10b,Lrp6
+WNT,Secreted Signaling,Wnt10b - (Fzd10+Lrp6),Wnt10b,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd2+Lrp6),Wnt10b,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd3+Lrp6),Wnt10b,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd4+Lrp6),Wnt10b,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd5+Lrp6),Wnt10b,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd6+Lrp6),Wnt10b,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd7+Lrp6),Wnt10b,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd8+Lrp6),Wnt10b,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt10b - (Fzd9+Lrp6),Wnt10b,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd1+Lrp6),Wnt16,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt16 - Lrp6,Wnt16,Lrp6
+WNT,Secreted Signaling,Wnt16 - (Fzd10+Lrp6),Wnt16,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd2+Lrp6),Wnt16,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd3+Lrp6),Wnt16,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd4+Lrp6),Wnt16,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd5+Lrp6),Wnt16,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd6+Lrp6),Wnt16,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd7+Lrp6),Wnt16,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd8+Lrp6),Wnt16,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt16 - (Fzd9+Lrp6),Wnt16,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd1+Lrp6),Wnt2,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt2 - Lrp6,Wnt2,Lrp6
+WNT,Secreted Signaling,Wnt2 - (Fzd10+Lrp6),Wnt2,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd2+Lrp6),Wnt2,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd3+Lrp6),Wnt2,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd4+Lrp6),Wnt2,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd5+Lrp6),Wnt2,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd6+Lrp6),Wnt2,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd7+Lrp6),Wnt2,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd8+Lrp6),Wnt2,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt2 - (Fzd9+Lrp6),Wnt2,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd1+Lrp6),Wnt2b,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt2b - Lrp6,Wnt2b,Lrp6
+WNT,Secreted Signaling,Wnt2b - (Fzd10+Lrp6),Wnt2b,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd2+Lrp6),Wnt2b,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd3+Lrp6),Wnt2b,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd4+Lrp6),Wnt2b,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd5+Lrp6),Wnt2b,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd6+Lrp6),Wnt2b,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd7+Lrp6),Wnt2b,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd8+Lrp6),Wnt2b,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt2b - (Fzd9+Lrp6),Wnt2b,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd1+Lrp6),Wnt3,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt3 - Lrp6,Wnt3,Lrp6
+WNT,Secreted Signaling,Wnt3 - (Fzd10+Lrp6),Wnt3,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd2+Lrp6),Wnt3,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd3+Lrp6),Wnt3,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd4+Lrp6),Wnt3,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd5+Lrp6),Wnt3,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd6+Lrp6),Wnt3,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd7+Lrp6),Wnt3,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd8+Lrp6),Wnt3,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt3 - (Fzd9+Lrp6),Wnt3,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd1+Lrp6),Wnt3a,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt3a - Lrp6,Wnt3a,Lrp6
+WNT,Secreted Signaling,Wnt3a - (Fzd10+Lrp6),Wnt3a,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd2+Lrp6),Wnt3a,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd3+Lrp6),Wnt3a,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd4+Lrp6),Wnt3a,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd5+Lrp6),Wnt3a,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd6+Lrp6),Wnt3a,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd7+Lrp6),Wnt3a,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd8+Lrp6),Wnt3a,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt3a - (Fzd9+Lrp6),Wnt3a,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd1+Lrp6),Wnt4,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt4 - Lrp6,Wnt4,Lrp6
+WNT,Secreted Signaling,Wnt4 - (Fzd10+Lrp6),Wnt4,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd2+Lrp6),Wnt4,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd3+Lrp6),Wnt4,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd4+Lrp6),Wnt4,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd5+Lrp6),Wnt4,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd6+Lrp6),Wnt4,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd7+Lrp6),Wnt4,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd8+Lrp6),Wnt4,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt4 - (Fzd9+Lrp6),Wnt4,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd1+Lrp6),Wnt6,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt6 - Lrp6,Wnt6,Lrp6
+WNT,Secreted Signaling,Wnt6 - (Fzd10+Lrp6),Wnt6,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd2+Lrp6),Wnt6,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd3+Lrp6),Wnt6,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd4+Lrp6),Wnt6,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd5+Lrp6),Wnt6,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd6+Lrp6),Wnt6,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd7+Lrp6),Wnt6,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd8+Lrp6),Wnt6,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt6 - (Fzd9+Lrp6),Wnt6,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd1+Lrp6),Wnt7a,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt7a - Lrp6,Wnt7a,Lrp6
+WNT,Secreted Signaling,Wnt7a - (Fzd10+Lrp6),Wnt7a,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd2+Lrp6),Wnt7a,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd3+Lrp6),Wnt7a,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd4+Lrp6),Wnt7a,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd5+Lrp6),Wnt7a,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd6+Lrp6),Wnt7a,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd7+Lrp6),Wnt7a,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd8+Lrp6),Wnt7a,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt7a - (Fzd9+Lrp6),Wnt7a,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd1+Lrp6),Wnt7b,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt7b - Lrp6,Wnt7b,Lrp6
+WNT,Secreted Signaling,Wnt7b - (Fzd10+Lrp6),Wnt7b,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd2+Lrp6),Wnt7b,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd3+Lrp6),Wnt7b,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd4+Lrp6),Wnt7b,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd5+Lrp6),Wnt7b,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd6+Lrp6),Wnt7b,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd7+Lrp6),Wnt7b,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd8+Lrp6),Wnt7b,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt7b - (Fzd9+Lrp6),Wnt7b,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd1+Lrp6),Wnt8a,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt8a - Lrp6,Wnt8a,Lrp6
+WNT,Secreted Signaling,Wnt8a - (Fzd10+Lrp6),Wnt8a,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd2+Lrp6),Wnt8a,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd3+Lrp6),Wnt8a,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd4+Lrp6),Wnt8a,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd5+Lrp6),Wnt8a,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd6+Lrp6),Wnt8a,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd7+Lrp6),Wnt8a,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd8+Lrp6),Wnt8a,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt8a - (Fzd9+Lrp6),Wnt8a,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd1+Lrp6),Wnt8b,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt8b - Lrp6,Wnt8b,Lrp6
+WNT,Secreted Signaling,Wnt8b - (Fzd10+Lrp6),Wnt8b,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd2+Lrp6),Wnt8b,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd3+Lrp6),Wnt8b,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd4+Lrp6),Wnt8b,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd5+Lrp6),Wnt8b,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd6+Lrp6),Wnt8b,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd7+Lrp6),Wnt8b,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd8+Lrp6),Wnt8b,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt8b - (Fzd9+Lrp6),Wnt8b,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd1+Lrp6),Wnt9a,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt9a - Lrp6,Wnt9a,Lrp6
+WNT,Secreted Signaling,Wnt9a - (Fzd10+Lrp6),Wnt9a,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd2+Lrp6),Wnt9a,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd3+Lrp6),Wnt9a,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd4+Lrp6),Wnt9a,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd5+Lrp6),Wnt9a,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd6+Lrp6),Wnt9a,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd7+Lrp6),Wnt9a,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd8+Lrp6),Wnt9a,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt9a - (Fzd9+Lrp6),Wnt9a,"Fzd9,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd1+Lrp6),Wnt9b,"Fzd1,Lrp6"
+WNT,Secreted Signaling,Wnt9b - Lrp6,Wnt9b,Lrp6
+WNT,Secreted Signaling,Wnt9b - (Fzd10+Lrp6),Wnt9b,"Fzd10,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd2+Lrp6),Wnt9b,"Fzd2,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd3+Lrp6),Wnt9b,"Fzd3,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd4+Lrp6),Wnt9b,"Fzd4,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd5+Lrp6),Wnt9b,"Fzd5,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd6+Lrp6),Wnt9b,"Fzd6,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd7+Lrp6),Wnt9b,"Fzd7,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd8+Lrp6),Wnt9b,"Fzd8,Lrp6"
+WNT,Secreted Signaling,Wnt9b - (Fzd9+Lrp6),Wnt9b,"Fzd9,Lrp6"
+ncWNT,Secreted Signaling,Wnt5a - Fzd1,Wnt5a,Fzd1
+ncWNT,Secreted Signaling,Wnt5a - Fzd10,Wnt5a,Fzd10
+ncWNT,Secreted Signaling,Wnt5a - Fzd2,Wnt5a,Fzd2
+ncWNT,Secreted Signaling,Wnt5a - Fzd3,Wnt5a,Fzd3
+ncWNT,Secreted Signaling,Wnt5a - Fzd4,Wnt5a,Fzd4
+ncWNT,Secreted Signaling,Wnt5a - Fzd5,Wnt5a,Fzd5
+ncWNT,Secreted Signaling,Wnt5a - Fzd6,Wnt5a,Fzd6
+ncWNT,Secreted Signaling,Wnt5a - Fzd7,Wnt5a,Fzd7
+ncWNT,Secreted Signaling,Wnt5a - Fzd8,Wnt5a,Fzd8
+ncWNT,Secreted Signaling,Wnt5a - Fzd9,Wnt5a,Fzd9
+ncWNT,Secreted Signaling,Wnt5a - Mcam,Wnt5a,Mcam
+ncWNT,Secreted Signaling,Wnt5b - Fzd1,Wnt5b,Fzd1
+ncWNT,Secreted Signaling,Wnt5b - Fzd10,Wnt5b,Fzd10
+ncWNT,Secreted Signaling,Wnt5b - Fzd2,Wnt5b,Fzd2
+ncWNT,Secreted Signaling,Wnt5b - Fzd3,Wnt5b,Fzd3
+ncWNT,Secreted Signaling,Wnt5b - Fzd4,Wnt5b,Fzd4
+ncWNT,Secreted Signaling,Wnt5b - Fzd5,Wnt5b,Fzd5
+ncWNT,Secreted Signaling,Wnt5b - Fzd6,Wnt5b,Fzd6
+ncWNT,Secreted Signaling,Wnt5b - Fzd7,Wnt5b,Fzd7
+ncWNT,Secreted Signaling,Wnt5b - Fzd8,Wnt5b,Fzd8
+ncWNT,Secreted Signaling,Wnt5b - Fzd9,Wnt5b,Fzd9
+ncWNT,Secreted Signaling,Wnt11 - Fzd1,Wnt11,Fzd1
+ncWNT,Secreted Signaling,Wnt11 - Fzd10,Wnt11,Fzd10
+ncWNT,Secreted Signaling,Wnt11 - Fzd2,Wnt11,Fzd2
+ncWNT,Secreted Signaling,Wnt11 - Fzd3,Wnt11,Fzd3
+ncWNT,Secreted Signaling,Wnt11 - Fzd4,Wnt11,Fzd4
+ncWNT,Secreted Signaling,Wnt11 - Fzd5,Wnt11,Fzd5
+ncWNT,Secreted Signaling,Wnt11 - Fzd6,Wnt11,Fzd6
+ncWNT,Secreted Signaling,Wnt11 - Fzd7,Wnt11,Fzd7
+ncWNT,Secreted Signaling,Wnt11 - Fzd8,Wnt11,Fzd8
+ncWNT,Secreted Signaling,Wnt11 - Fzd9,Wnt11,Fzd9
+EGF,Secreted Signaling,Egf - Egfr,Egf,Egfr
+EGF,Secreted Signaling,Egf - (Egfr+Erbb2),Egf,"Egfr,Erbb2"
+EGF,Secreted Signaling,Egf - Erbb2,Egf,Erbb2
+EGF,Secreted Signaling,Tgfa - Egfr,Tgfa,Egfr
+EGF,Secreted Signaling,Tgfa - (Egfr+Erbb2),Tgfa,"Egfr,Erbb2"
+EGF,Secreted Signaling,Tgfa - Erbb2,Tgfa,Erbb2
+EGF,Secreted Signaling,Areg - Egfr,Areg,Egfr
+EGF,Secreted Signaling,Areg - (Egfr+Erbb2),Areg,"Egfr,Erbb2"
+EGF,Secreted Signaling,Areg - Erbb2,Areg,Erbb2
+EGF,Secreted Signaling,Btc - Egfr,Btc,Egfr
+EGF,Secreted Signaling,Btc - (Egfr+Erbb2),Btc,"Egfr,Erbb2"
+EGF,Secreted Signaling,Btc - Erbb2,Btc,Erbb2
+EGF,Secreted Signaling,Btc - Erbb4,Btc,Erbb4
+EGF,Secreted Signaling,Btc - (Erbb2+Erbb4),Btc,"Erbb2,Erbb4"
+EGF,Secreted Signaling,Hbegf - Egfr,Hbegf,Egfr
+EGF,Secreted Signaling,Hbegf - (Egfr+Erbb2),Hbegf,"Egfr,Erbb2"
+EGF,Secreted Signaling,Hbegf - Erbb2,Hbegf,Erbb2
+EGF,Secreted Signaling,Hbegf - Erbb4,Hbegf,Erbb4
+EGF,Secreted Signaling,Hbegf - (Erbb2+Erbb4),Hbegf,"Erbb2,Erbb4"
+EGF,Secreted Signaling,Ereg - Egfr,Ereg,Egfr
+EGF,Secreted Signaling,Ereg - (Egfr+Erbb2),Ereg,"Egfr,Erbb2"
+EGF,Secreted Signaling,Ereg - Erbb2,Ereg,Erbb2
+EGF,Secreted Signaling,Ereg - Erbb4,Ereg,Erbb4
+EGF,Secreted Signaling,Ereg - (Erbb2+Erbb4),Ereg,"Erbb2,Erbb4"
+NRG,Secreted Signaling,Nrg1 - Erbb3,Nrg1,Erbb3
+NRG,Secreted Signaling,Nrg1 - (Erbb2+Erbb3),Nrg1,"Erbb2,Erbb3"
+NRG,Secreted Signaling,Nrg1 - Erbb2,Nrg1,Erbb2
+NRG,Secreted Signaling,Nrg1 - Erbb4,Nrg1,Erbb4
+NRG,Secreted Signaling,Nrg1 - (Erbb2+Erbb4),Nrg1,"Erbb2,Erbb4"
+NRG,Secreted Signaling,Nrg2 - Erbb3,Nrg2,Erbb3
+NRG,Secreted Signaling,Nrg2 - (Erbb2+Erbb3),Nrg2,"Erbb2,Erbb3"
+NRG,Secreted Signaling,Nrg2 - Erbb2,Nrg2,Erbb2
+NRG,Secreted Signaling,Nrg2 - Erbb4,Nrg2,Erbb4
+NRG,Secreted Signaling,Nrg2 - (Erbb2+Erbb4),Nrg2,"Erbb2,Erbb4"
+NRG,Secreted Signaling,Nrg3 - Erbb4,Nrg3,Erbb4
+NRG,Secreted Signaling,Nrg3 - (Erbb2+Erbb4),Nrg3,"Erbb2,Erbb4"
+NRG,Secreted Signaling,Nrg3 - Erbb2,Nrg3,Erbb2
+NRG,Secreted Signaling,Nrg4 - Erbb4,Nrg4,Erbb4
+NRG,Secreted Signaling,Nrg4 - (Erbb2+Erbb4),Nrg4,"Erbb2,Erbb4"
+NRG,Secreted Signaling,Nrg4 - Erbb2,Nrg4,Erbb2
+NRG,Secreted Signaling,Nrg1 - (Itgav+Itgb3),Nrg1,"Itgav,Itgb3"
+NRG,Secreted Signaling,Nrg1 - Itgav,Nrg1,Itgav
+NRG,Secreted Signaling,Nrg1 - Itgb3,Nrg1,Itgb3
+FGF,Secreted Signaling,Fgf1 - Fgfr1,Fgf1,Fgfr1
+FGF,Secreted Signaling,Fgf1 - Fgfr2,Fgf1,Fgfr2
+FGF,Secreted Signaling,Fgf1 - Fgfr3,Fgf1,Fgfr3
+FGF,Secreted Signaling,Fgf1 - Fgfr4,Fgf1,Fgfr4
+FGF,Secreted Signaling,Fgf2 - Fgfr1,Fgf2,Fgfr1
+FGF,Secreted Signaling,Fgf2 - Fgfr2,Fgf2,Fgfr2
+FGF,Secreted Signaling,Fgf2 - Fgfr3,Fgf2,Fgfr3
+FGF,Secreted Signaling,Fgf2 - Fgfr4,Fgf2,Fgfr4
+FGF,Secreted Signaling,Fgf4 - Fgfr1,Fgf4,Fgfr1
+FGF,Secreted Signaling,Fgf4 - Fgfr2,Fgf4,Fgfr2
+FGF,Secreted Signaling,Fgf4 - Fgfr3,Fgf4,Fgfr3
+FGF,Secreted Signaling,Fgf4 - Fgfr4,Fgf4,Fgfr4
+FGF,Secreted Signaling,Fgf5 - Fgfr1,Fgf5,Fgfr1
+FGF,Secreted Signaling,Fgf5 - Fgfr2,Fgf5,Fgfr2
+FGF,Secreted Signaling,Fgf5 - Fgfr3,Fgf5,Fgfr3
+FGF,Secreted Signaling,Fgf5 - Fgfr4,Fgf5,Fgfr4
+FGF,Secreted Signaling,Fgf6 - Fgfr1,Fgf6,Fgfr1
+FGF,Secreted Signaling,Fgf6 - Fgfr2,Fgf6,Fgfr2
+FGF,Secreted Signaling,Fgf6 - Fgfr3,Fgf6,Fgfr3
+FGF,Secreted Signaling,Fgf6 - Fgfr4,Fgf6,Fgfr4
+FGF,Secreted Signaling,Fgf7 - Fgfr1,Fgf7,Fgfr1
+FGF,Secreted Signaling,Fgf7 - Fgfr2,Fgf7,Fgfr2
+FGF,Secreted Signaling,Fgf3 - Fgfr1,Fgf3,Fgfr1
+FGF,Secreted Signaling,Fgf3 - Fgfr2,Fgf3,Fgfr2
+FGF,Secreted Signaling,Fgf10 - Fgfr1,Fgf10,Fgfr1
+FGF,Secreted Signaling,Fgf10 - Fgfr2,Fgf10,Fgfr2
+FGF,Secreted Signaling,Fgf22 - Fgfr2,Fgf22,Fgfr2
+FGF,Secreted Signaling,Fgf8 - Fgfr1,Fgf8,Fgfr1
+FGF,Secreted Signaling,Fgf8 - Fgfr2,Fgf8,Fgfr2
+FGF,Secreted Signaling,Fgf8 - Fgfr3,Fgf8,Fgfr3
+FGF,Secreted Signaling,Fgf8 - Fgfr4,Fgf8,Fgfr4
+FGF,Secreted Signaling,Fgf17 - Fgfr1,Fgf17,Fgfr1
+FGF,Secreted Signaling,Fgf17 - Fgfr2,Fgf17,Fgfr2
+FGF,Secreted Signaling,Fgf17 - Fgfr3,Fgf17,Fgfr3
+FGF,Secreted Signaling,Fgf17 - Fgfr4,Fgf17,Fgfr4
+FGF,Secreted Signaling,Fgf18 - Fgfr1,Fgf18,Fgfr1
+FGF,Secreted Signaling,Fgf18 - Fgfr2,Fgf18,Fgfr2
+FGF,Secreted Signaling,Fgf18 - Fgfr3,Fgf18,Fgfr3
+FGF,Secreted Signaling,Fgf18 - Fgfr4,Fgf18,Fgfr4
+FGF,Secreted Signaling,Fgf9 - Fgfr1,Fgf9,Fgfr1
+FGF,Secreted Signaling,Fgf9 - Fgfr2,Fgf9,Fgfr2
+FGF,Secreted Signaling,Fgf9 - Fgfr3,Fgf9,Fgfr3
+FGF,Secreted Signaling,Fgf9 - Fgfr4,Fgf9,Fgfr4
+FGF,Secreted Signaling,Fgf20 - Fgfr1,Fgf20,Fgfr1
+FGF,Secreted Signaling,Fgf20 - Fgfr2,Fgf20,Fgfr2
+FGF,Secreted Signaling,Fgf20 - Fgfr3,Fgf20,Fgfr3
+FGF,Secreted Signaling,Fgf20 - Fgfr4,Fgf20,Fgfr4
+FGF,Secreted Signaling,Fgf16 - Fgfr1,Fgf16,Fgfr1
+FGF,Secreted Signaling,Fgf16 - Fgfr2,Fgf16,Fgfr2
+FGF,Secreted Signaling,Fgf16 - Fgfr3,Fgf16,Fgfr3
+FGF,Secreted Signaling,Fgf16 - Fgfr4,Fgf16,Fgfr4
+FGF,Secreted Signaling,Fgf15 - Fgfr1,Fgf15,Fgfr1
+FGF,Secreted Signaling,Fgf15 - Fgfr2,Fgf15,Fgfr2
+FGF,Secreted Signaling,Fgf15 - Fgfr3,Fgf15,Fgfr3
+FGF,Secreted Signaling,Fgf15 - Fgfr4,Fgf15,Fgfr4
+FGF,Secreted Signaling,Fgf21 - Fgfr1,Fgf21,Fgfr1
+FGF,Secreted Signaling,Fgf21 - Fgfr3,Fgf21,Fgfr3
+FGF,Secreted Signaling,Fgf23 - Fgfr1,Fgf23,Fgfr1
+FGF,Secreted Signaling,Fgf23 - Fgfr3,Fgf23,Fgfr3
+FGF,Secreted Signaling,Fgf23 - Fgfr4,Fgf23,Fgfr4
+PDGF,Secreted Signaling,Pdgfa - Pdgfra,Pdgfa,Pdgfra
+PDGF,Secreted Signaling,Pdgfa - Pdgfrb,Pdgfa,Pdgfrb
+PDGF,Secreted Signaling,Pdgfb - Pdgfra,Pdgfb,Pdgfra
+PDGF,Secreted Signaling,Pdgfb - Pdgfrb,Pdgfb,Pdgfrb
+PDGF,Secreted Signaling,Pdgfc - Pdgfra,Pdgfc,Pdgfra
+PDGF,Secreted Signaling,Pdgfd - Pdgfrb,Pdgfd,Pdgfrb
+VEGF,Secreted Signaling,Vegfa - Flt1,Vegfa,Flt1
+VEGF,Secreted Signaling,Vegfa - Kdr,Vegfa,Kdr
+VEGF,Secreted Signaling,Vegfb - Flt1,Vegfb,Flt1
+VEGF,Secreted Signaling,Vegfc - Flt4,Vegfc,Flt4
+VEGF,Secreted Signaling,Vegfc - Kdr,Vegfc,Kdr
+VEGF,Secreted Signaling,Vegfd - Flt4,Vegfd,Flt4
+VEGF,Secreted Signaling,Vegfd - Kdr,Vegfd,Kdr
+VEGF,Secreted Signaling,Pgf - Flt1,Pgf,Flt1
+VEGF,Secreted Signaling,Vegfa - (Flt1+Kdr),Vegfa,"Flt1,Kdr"
+VEGF,Secreted Signaling,Vegfc - (Flt4+Kdr),Vegfc,"Flt4,Kdr"
+VEGF,Secreted Signaling,Vegfd - (Flt4+Kdr),Vegfd,"Flt4,Kdr"
+IGF,Secreted Signaling,Igf1 - Igf1r,Igf1,Igf1r
+IGF,Secreted Signaling,Igf2 - Igf1r,Igf2,Igf1r
+IGF,Secreted Signaling,Igf2 - Igf2r,Igf2,Igf2r
+IGF,Secreted Signaling,Igf1 - (Itgav+Itgb3),Igf1,"Itgav,Itgb3"
+IGF,Secreted Signaling,Igf1 - Itgav,Igf1,Itgav
+IGF,Secreted Signaling,Igf1 - Itgb3,Igf1,Itgb3
+IGF,Secreted Signaling,Igf1 - (Itga6+Itgb4),Igf1,"Itga6,Itgb4"
+IGF,Secreted Signaling,Igf1 - Itga6,Igf1,Itga6
+IGF,Secreted Signaling,Igf1 - Itgb4,Igf1,Itgb4
+IGF,Secreted Signaling,Igf2 - (Itgav+Itgb3),Igf2,"Itgav,Itgb3"
+IGF,Secreted Signaling,Igf2 - Itgav,Igf2,Itgav
+IGF,Secreted Signaling,Igf2 - Itgb3,Igf2,Itgb3
+IGF,Secreted Signaling,Igf2 - (Itga6+Itgb4),Igf2,"Itga6,Itgb4"
+IGF,Secreted Signaling,Igf2 - Itga6,Igf2,Itga6
+IGF,Secreted Signaling,Igf2 - Itgb4,Igf2,Itgb4
+IGF,Secreted Signaling,Igfl3 - Igflr1,Igfl3,Igflr1
+INSULIN,Secreted Signaling,Ins1 - Insr,Ins1,Insr
+INSULIN,Secreted Signaling,Ins2 - Insr,Ins2,Insr
+APELIN,Secreted Signaling,Apln - Aplnr,Apln,Aplnr
+HH,Secreted Signaling,Dhh - (Ptch1+Smo),Dhh,"Ptch1,Smo"
+HH,Secreted Signaling,Dhh - Ptch1,Dhh,Ptch1
+HH,Secreted Signaling,Dhh - Smo,Dhh,Smo
+HH,Secreted Signaling,Ihh - (Ptch1+Smo),Ihh,"Ptch1,Smo"
+HH,Secreted Signaling,Ihh - Ptch1,Ihh,Ptch1
+HH,Secreted Signaling,Ihh - Smo,Ihh,Smo
+HH,Secreted Signaling,Shh - (Ptch1+Smo),Shh,"Ptch1,Smo"
+HH,Secreted Signaling,Shh - Ptch1,Shh,Ptch1
+HH,Secreted Signaling,Shh - Smo,Shh,Smo
+HH,Secreted Signaling,Dhh - (Ptch2+Smo),Dhh,"Ptch2,Smo"
+HH,Secreted Signaling,Dhh - Ptch2,Dhh,Ptch2
+HH,Secreted Signaling,Ihh - (Ptch2+Smo),Ihh,"Ptch2,Smo"
+HH,Secreted Signaling,Ihh - Ptch2,Ihh,Ptch2
+HH,Secreted Signaling,Shh - (Ptch2+Smo),Shh,"Ptch2,Smo"
+HH,Secreted Signaling,Shh - Ptch2,Shh,Ptch2
+CCL,Secreted Signaling,Ccl5 - Ccr1,Ccl5,Ccr1
+CCL,Secreted Signaling,Ccl3 - Ccr1,Ccl3,Ccr1
+CCL,Secreted Signaling,Ccl8 - Ccr1,Ccl8,Ccr1
+CCL,Secreted Signaling,Ccl9 - Ccr1,Ccl9,Ccr1
+CCL,Secreted Signaling,Ccl6 - Ccr1,Ccl6,Ccr1
+CCL,Secreted Signaling,Ccl7 - Ccr1,Ccl7,Ccr1
+CCL,Secreted Signaling,Ccl5 - Ccr1l1,Ccl5,Ccr1l1
+CCL,Secreted Signaling,Ccl3 - Ccr1l1,Ccl3,Ccr1l1
+CCL,Secreted Signaling,Ccl8 - Ccr1l1,Ccl8,Ccr1l1
+CCL,Secreted Signaling,Ccl9 - Ccr1l1,Ccl9,Ccr1l1
+CCL,Secreted Signaling,Ccl6 - Ccr1l1,Ccl6,Ccr1l1
+CCL,Secreted Signaling,Ccl7 - Ccr1l1,Ccl7,Ccr1l1
+CCL,Secreted Signaling,Ccl8 - Ccr2,Ccl8,Ccr2
+CCL,Secreted Signaling,Ccl6 - Ccr2,Ccl6,Ccr2
+CCL,Secreted Signaling,Ccl7 - Ccr2,Ccl7,Ccr2
+CCL,Secreted Signaling,Ccl2 - Ccr2,Ccl2,Ccr2
+CCL,Secreted Signaling,Ccl12 - Ccr2,Ccl12,Ccr2
+CCL,Secreted Signaling,Ccl27a - Ccr2,Ccl27a,Ccr2
+CCL,Secreted Signaling,Ccl27b - Ccr2,Ccl27b,Ccr2
+CCL,Secreted Signaling,Ccl5 - Ccr3,Ccl5,Ccr3
+CCL,Secreted Signaling,Ccl6 - Ccr3,Ccl6,Ccr3
+CCL,Secreted Signaling,Ccl7 - Ccr3,Ccl7,Ccr3
+CCL,Secreted Signaling,Ccl11 - Ccr3,Ccl11,Ccr3
+CCL,Secreted Signaling,Ccl24 - Ccr3,Ccl24,Ccr3
+CCL,Secreted Signaling,Ccl26 - Ccr3,Ccl26,Ccr3
+CCL,Secreted Signaling,Ccl28 - Ccr3,Ccl28,Ccr3
+CCL,Secreted Signaling,Ccl27a - Ccr3,Ccl27a,Ccr3
+CCL,Secreted Signaling,Ccl27b - Ccr3,Ccl27b,Ccr3
+CCL,Secreted Signaling,Ccl17 - Ccr4,Ccl17,Ccr4
+CCL,Secreted Signaling,Ccl22 - Ccr4,Ccl22,Ccr4
+CCL,Secreted Signaling,Ccl5 - Ccr4,Ccl5,Ccr4
+CCL,Secreted Signaling,Ccl4 - Ccr5,Ccl4,Ccr5
+CCL,Secreted Signaling,Ccl5 - Ccr5,Ccl5,Ccr5
+CCL,Secreted Signaling,Ccl3 - Ccr5,Ccl3,Ccr5
+CCL,Secreted Signaling,Ccl8 - Ccr5,Ccl8,Ccr5
+CCL,Secreted Signaling,Ccl20 - Ccr6,Ccl20,Ccr6
+CCL,Secreted Signaling,Ccl19 - Ccr7,Ccl19,Ccr7
+CCL,Secreted Signaling,Ccl21 - Ccr7,Ccl21,Ccr7
+CCL,Secreted Signaling,Ccl21a - Ccr7,Ccl21a,Ccr7
+CCL,Secreted Signaling,Ccl21b - Ccr7,Ccl21b,Ccr7
+CCL,Secreted Signaling,Ccl21d - Ccr7,Ccl21d,Ccr7
+CCL,Secreted Signaling,Ccl21f - Ccr7,Ccl21f,Ccr7
+CCL,Secreted Signaling,Ccl21e - Ccr7,Ccl21e,Ccr7
+CCL,Secreted Signaling,Ccl19 - Ackr4,Ccl19,Ackr4
+CCL,Secreted Signaling,Ccl21 - Ackr4,Ccl21,Ackr4
+CCL,Secreted Signaling,Ccl21a - Ackr4,Ccl21a,Ackr4
+CCL,Secreted Signaling,Ccl21b - Ackr4,Ccl21b,Ackr4
+CCL,Secreted Signaling,Ccl21d - Ackr4,Ccl21d,Ackr4
+CCL,Secreted Signaling,Ccl21f - Ackr4,Ccl21f,Ackr4
+CCL,Secreted Signaling,Ccl21e - Ackr4,Ccl21e,Ackr4
+CCL,Secreted Signaling,Ccl1 - Ccr8,Ccl1,Ccr8
+CCL,Secreted Signaling,Ccl25 - Ccr9,Ccl25,Ccr9
+CCL,Secreted Signaling,Ccl25 - Ackr4,Ccl25,Ackr4
+CCL,Secreted Signaling,Ccl28 - Ccr10,Ccl28,Ccr10
+CCL,Secreted Signaling,Ccl27a - Ccr10,Ccl27a,Ccr10
+CCL,Secreted Signaling,Ccl27b - Ccr10,Ccl27b,Ccr10
+CCL,Secreted Signaling,Ccl1 - Ackr4,Ccl1,Ackr4
+CCL,Secreted Signaling,Ccl8 - Ackr4,Ccl8,Ackr4
+CCL,Secreted Signaling,Ccl1 - Ackr1,Ccl1,Ackr1
+CCL,Secreted Signaling,Ccl2 - Ackr1,Ccl2,Ackr1
+CCL,Secreted Signaling,Ccl2 - Ackr2,Ccl2,Ackr2
+CCL,Secreted Signaling,Ccl3 - Ackr2,Ccl3,Ackr2
+CCL,Secreted Signaling,Ccl4 - Ackr2,Ccl4,Ackr2
+CCL,Secreted Signaling,Ccl5 - Ackr1,Ccl5,Ackr1
+CCL,Secreted Signaling,Ccl5 - Ackr2,Ccl5,Ackr2
+CCL,Secreted Signaling,Ccl7 - Ackr1,Ccl7,Ackr1
+CCL,Secreted Signaling,Ccl8 - Ackr1,Ccl8,Ackr1
+CCL,Secreted Signaling,Ccl11 - Ackr1,Ccl11,Ackr1
+CCL,Secreted Signaling,Ccl11 - Ackr2,Ccl11,Ackr2
+CCL,Secreted Signaling,Ccl22 - Ackr2,Ccl22,Ackr2
+CCL,Secreted Signaling,Ccl24 - Ackr2,Ccl24,Ackr2
+CCL,Secreted Signaling,Ccl26 - Ackr2,Ccl26,Ackr2
+CCL,Secreted Signaling,Ccl17 - Ackr1,Ccl17,Ackr1
+CCL,Secreted Signaling,Ccl17 - Ackr2,Ccl17,Ackr2
+CXCL,Secreted Signaling,Cxcl1 - Cxcr1,Cxcl1,Cxcr1
+CXCL,Secreted Signaling,Cxcl5 - Cxcr1,Cxcl5,Cxcr1
+CXCL,Secreted Signaling,Cxcl2 - Cxcr1,Cxcl2,Cxcr1
+CXCL,Secreted Signaling,Cxcl3 - Cxcr1,Cxcl3,Cxcr1
+CXCL,Secreted Signaling,Cxcl1 - Cxcr2,Cxcl1,Cxcr2
+CXCL,Secreted Signaling,Cxcl5 - Cxcr2,Cxcl5,Cxcr2
+CXCL,Secreted Signaling,Cxcl2 - Cxcr2,Cxcl2,Cxcr2
+CXCL,Secreted Signaling,Cxcl3 - Cxcr2,Cxcl3,Cxcr2
+CXCL,Secreted Signaling,Ppbp - Cxcr2,Ppbp,Cxcr2
+CXCL,Secreted Signaling,Pf4 - Cxcr3,Pf4,Cxcr3
+CXCL,Secreted Signaling,Cxcl9 - Cxcr3,Cxcl9,Cxcr3
+CXCL,Secreted Signaling,Cxcl10 - Cxcr3,Cxcl10,Cxcr3
+CXCL,Secreted Signaling,Cxcl11 - Cxcr3,Cxcl11,Cxcr3
+CXCL,Secreted Signaling,Cxcl13 - Cxcr3,Cxcl13,Cxcr3
+CXCL,Secreted Signaling,Cxcl12 - Cxcr4,Cxcl12,Cxcr4
+CXCL,Secreted Signaling,Cxcl12 - Ackr3,Cxcl12,Ackr3
+CXCL,Secreted Signaling,Cxcl13 - Cxcr5,Cxcl13,Cxcr5
+CXCL,Secreted Signaling,Cxcl16 - Cxcr6,Cxcl16,Cxcr6
+CXCL,Secreted Signaling,Cxcl1 - Ackr1,Cxcl1,Ackr1
+CXCL,Secreted Signaling,Cxcl2 - Ackr1,Cxcl2,Ackr1
+CXCL,Secreted Signaling,Cxcl3 - Ackr1,Cxcl3,Ackr1
+CXCL,Secreted Signaling,Cxcl5 - Ackr1,Cxcl5,Ackr1
+CXCL,Secreted Signaling,Cxcl9 - Ackr1,Cxcl9,Ackr1
+CXCL,Secreted Signaling,Cxcl10 - Ackr1,Cxcl10,Ackr1
+CXCL,Secreted Signaling,Cxcl11 - Ackr1,Cxcl11,Ackr1
+CXCL,Secreted Signaling,Cxcl11 - Ackr3,Cxcl11,Ackr3
+CXCL,Secreted Signaling,Cxcl13 - Ackr1,Cxcl13,Ackr1
+MIF,Secreted Signaling,Mif - (Cd74+Cxcr4),Mif,"Cd74,Cxcr4"
+MIF,Secreted Signaling,Mif - Cd74,Mif,Cd74
+MIF,Secreted Signaling,Mif - Cxcr4,Mif,Cxcr4
+MIF,Secreted Signaling,Mif - (Cd74+Cd44),Mif,"Cd74,Cd44"
+MIF,Secreted Signaling,Mif - Cd44,Mif,Cd44
+MIF,Secreted Signaling,Mif - (Cd74+Cxcr2),Mif,"Cd74,Cxcr2"
+MIF,Secreted Signaling,Mif - Cxcr2,Mif,Cxcr2
+MIF,Secreted Signaling,Mif - Ackr3,Mif,Ackr3
+CX3C,Secreted Signaling,Cx3cl1 - Cx3cr1,Cx3cl1,Cx3cr1
+XCR,Secreted Signaling,Xcl1 - Xcr1,Xcl1,Xcr1
+IL2,Secreted Signaling,Il2 - (Il2ra+Il2rb+Il2rg),Il2,"Il2ra,Il2rb,Il2rg"
+IL2,Secreted Signaling,Il2 - Il2ra,Il2,Il2ra
+IL2,Secreted Signaling,Il2 - Il2rb,Il2,Il2rb
+IL2,Secreted Signaling,Il2 - Il2rg,Il2,Il2rg
+IL2,Secreted Signaling,Il2 - (Il2rb+Il2rg),Il2,"Il2rb,Il2rg"
+IL2,Secreted Signaling,Il4 - (Il4ra+Il2rg),Il4,"Il4ra,Il2rg"
+IL2,Secreted Signaling,Il4 - Il4ra,Il4,Il4ra
+IL2,Secreted Signaling,Il4 - Il2rg,Il4,Il2rg
+IL2,Secreted Signaling,Il7 - (Il7r+Il2rg),Il7,"Il7r,Il2rg"
+IL2,Secreted Signaling,Il7 - Il7r,Il7,Il7r
+IL2,Secreted Signaling,Il7 - Il2rg,Il7,Il2rg
+IL2,Secreted Signaling,Il9 - (Il9r+Il2rg),Il9,"Il9r,Il2rg"
+IL2,Secreted Signaling,Il9 - Il9r,Il9,Il9r
+IL2,Secreted Signaling,Il9 - Il2rg,Il9,Il2rg
+IL2,Secreted Signaling,Il15 - (Il15ra+Il2rb+Il2rg),Il15,"Il15ra,Il2rb,Il2rg"
+IL2,Secreted Signaling,Il15 - Il15ra,Il15,Il15ra
+IL2,Secreted Signaling,Il15 - Il2rb,Il15,Il2rb
+IL2,Secreted Signaling,Il15 - Il2rg,Il15,Il2rg
+IL2,Secreted Signaling,Il21 - (Il21r+Il2rg),Il21,"Il21r,Il2rg"
+IL2,Secreted Signaling,Il21 - Il21r,Il21,Il21r
+IL2,Secreted Signaling,Il21 - Il2rg,Il21,Il2rg
+IL2,Secreted Signaling,Tslp - (Il7r+Crlf2),Tslp,"Il7r,Crlf2"
+IL2,Secreted Signaling,Tslp - Il7r,Tslp,Il7r
+IL2,Secreted Signaling,Tslp - Crlf2,Tslp,Crlf2
+IL4,Secreted Signaling,Il3 - (Il3ra+Csf2rb),Il3,"Il3ra,Csf2rb"
+IL4,Secreted Signaling,Il3 - Il3ra,Il3,Il3ra
+IL4,Secreted Signaling,Il3 - Csf2rb,Il3,Csf2rb
+IL4,Secreted Signaling,Il5 - (Il5ra+Csf2rb),Il5,"Il5ra,Csf2rb"
+IL4,Secreted Signaling,Il5 - Il5ra,Il5,Il5ra
+IL4,Secreted Signaling,Il5 - Csf2rb,Il5,Csf2rb
+IL4,Secreted Signaling,Csf2 - (Csf2ra+Csf2rb),Csf2,"Csf2ra,Csf2rb"
+IL4,Secreted Signaling,Csf2 - Csf2ra,Csf2,Csf2ra
+IL4,Secreted Signaling,Csf2 - Csf2rb,Csf2,Csf2rb
+IL4,Secreted Signaling,Il4 - Il4ra,Il4,Il4ra
+IL4,Secreted Signaling,Il4 - (Il4ra+Il13ra1),Il4,"Il4ra,Il13ra1"
+IL4,Secreted Signaling,Il4 - Il13ra1,Il4,Il13ra1
+IL4,Secreted Signaling,Il4 - (Il4ra+Il13ra2),Il4,"Il4ra,Il13ra2"
+IL4,Secreted Signaling,Il4 - Il13ra2,Il4,Il13ra2
+IL4,Secreted Signaling,Il13 - (Il4ra+Il13ra1),Il13,"Il4ra,Il13ra1"
+IL4,Secreted Signaling,Il13 - Il4ra,Il13,Il4ra
+IL4,Secreted Signaling,Il13 - Il13ra1,Il13,Il13ra1
+IL4,Secreted Signaling,Il13 - (Il4ra+Il13ra2),Il13,"Il4ra,Il13ra2"
+IL4,Secreted Signaling,Il13 - Il13ra2,Il13,Il13ra2
+IL6,Secreted Signaling,Il6 - (Il6ra+Il6st),Il6,"Il6ra,Il6st"
+IL6,Secreted Signaling,Il6 - Il6ra,Il6,Il6ra
+IL6,Secreted Signaling,Il6 - Il6st,Il6,Il6st
+IL6,Secreted Signaling,Il11 - (Il11ra1+Il6st),Il11,"Il11ra1,Il6st"
+IL6,Secreted Signaling,Il11 - Il11ra1,Il11,Il11ra1
+IL6,Secreted Signaling,Il11 - Il6st,Il11,Il6st
+IL6,Secreted Signaling,Il11 - (Il11ra2+Il6st),Il11,"Il11ra2,Il6st"
+IL6,Secreted Signaling,Il11 - Il11ra2,Il11,Il11ra2
+IL12,Secreted Signaling,"Il12a, Il12b - (Il12rb1+Il12rb2)","Il12a, Il12b","Il12rb1,Il12rb2"
+IL12,Secreted Signaling,"Il12a, Il12b - Il12rb1","Il12a, Il12b",Il12rb1
+IL12,Secreted Signaling,"Il12a, Il12b - Il12rb2","Il12a, Il12b",Il12rb2
+IL12,Secreted Signaling,"Il12b, Il23a - (Il23r+Il12rb1)","Il12b, Il23a","Il23r,Il12rb1"
+IL12,Secreted Signaling,"Il12b, Il23a - Il23r","Il12b, Il23a",Il23r
+IL12,Secreted Signaling,"Il12b, Il23a - Il12rb1","Il12b, Il23a",Il12rb1
+IL12,Secreted Signaling,"Il27, Ebi3 - (Il27ra+Il6st)","Il27, Ebi3","Il27ra,Il6st"
+IL12,Secreted Signaling,"Il27, Ebi3 - Il27ra","Il27, Ebi3",Il27ra
+IL12,Secreted Signaling,"Il27, Ebi3 - Il6st","Il27, Ebi3",Il6st
+IL6,Secreted Signaling,Il31 - (Il31ra+Osmr),Il31,"Il31ra,Osmr"
+IL6,Secreted Signaling,Il31 - Il31ra,Il31,Il31ra
+IL6,Secreted Signaling,Il31 - Osmr,Il31,Osmr
+LIFR,Secreted Signaling,Cntf - (Cntfr+Lifr+Il6st),Cntf,"Cntfr,Lifr,Il6st"
+LIFR,Secreted Signaling,Cntf - Cntfr,Cntf,Cntfr
+LIFR,Secreted Signaling,Cntf - Lifr,Cntf,Lifr
+LIFR,Secreted Signaling,Cntf - Il6st,Cntf,Il6st
+LIFR,Secreted Signaling,Clcf1 - (Cntfr+Lifr+Il6st),Clcf1,"Cntfr,Lifr,Il6st"
+LIFR,Secreted Signaling,Clcf1 - Cntfr,Clcf1,Cntfr
+LIFR,Secreted Signaling,Clcf1 - Lifr,Clcf1,Lifr
+LIFR,Secreted Signaling,Clcf1 - Il6st,Clcf1,Il6st
+LIFR,Secreted Signaling,Ctf1 - (Lifr+Il6st),Ctf1,"Lifr,Il6st"
+LIFR,Secreted Signaling,Ctf1 - Lifr,Ctf1,Lifr
+LIFR,Secreted Signaling,Ctf1 - Il6st,Ctf1,Il6st
+LIFR,Secreted Signaling,Lif - (Lifr+Il6st),Lif,"Lifr,Il6st"
+LIFR,Secreted Signaling,Lif - Lifr,Lif,Lifr
+LIFR,Secreted Signaling,Lif - Il6st,Lif,Il6st
+OSM,Secreted Signaling,Osm - (Lifr+Il6st),Osm,"Lifr,Il6st"
+OSM,Secreted Signaling,Osm - Lifr,Osm,Lifr
+OSM,Secreted Signaling,Osm - Il6st,Osm,Il6st
+OSM,Secreted Signaling,Osm - (Osmr+Il6st),Osm,"Osmr,Il6st"
+OSM,Secreted Signaling,Osm - Osmr,Osm,Osmr
+IL10,Secreted Signaling,Il10 - (Il10ra+Il10rb),Il10,"Il10ra,Il10rb"
+IL10,Secreted Signaling,Il10 - Il10ra,Il10,Il10ra
+IL10,Secreted Signaling,Il10 - Il10rb,Il10,Il10rb
+IL10,Secreted Signaling,Il19 - (Il20ra+Il20rb),Il19,"Il20ra,Il20rb"
+IL10,Secreted Signaling,Il19 - Il20ra,Il19,Il20ra
+IL10,Secreted Signaling,Il19 - Il20rb,Il19,Il20rb
+IL10,Secreted Signaling,Il20 - (Il20ra+Il20rb),Il20,"Il20ra,Il20rb"
+IL10,Secreted Signaling,Il20 - Il20ra,Il20,Il20ra
+IL10,Secreted Signaling,Il20 - Il20rb,Il20,Il20rb
+IL10,Secreted Signaling,Il24 - (Il20ra+Il20rb),Il24,"Il20ra,Il20rb"
+IL10,Secreted Signaling,Il24 - Il20ra,Il24,Il20ra
+IL10,Secreted Signaling,Il24 - Il20rb,Il24,Il20rb
+IL10,Secreted Signaling,Il20 - (Il22ra1+Il20rb),Il20,"Il22ra1,Il20rb"
+IL10,Secreted Signaling,Il20 - Il22ra1,Il20,Il22ra1
+IL10,Secreted Signaling,Il24 - (Il22ra1+Il20rb),Il24,"Il22ra1,Il20rb"
+IL10,Secreted Signaling,Il24 - Il22ra1,Il24,Il22ra1
+IL10,Secreted Signaling,Il22 - (Il22ra1+Il10rb),Il22,"Il22ra1,Il10rb"
+IL10,Secreted Signaling,Il22 - Il22ra1,Il22,Il22ra1
+IL10,Secreted Signaling,Il22 - Il10rb,Il22,Il10rb
+IL1,Secreted Signaling,Il1a - (Il1r1+Il1rap),Il1a,"Il1r1,Il1rap"
+IL1,Secreted Signaling,Il1a - Il1r1,Il1a,Il1r1
+IL1,Secreted Signaling,Il1a - Il1rap,Il1a,Il1rap
+IL1,Secreted Signaling,Il1b - (Il1r1+Il1rap),Il1b,"Il1r1,Il1rap"
+IL1,Secreted Signaling,Il1b - Il1r1,Il1b,Il1r1
+IL1,Secreted Signaling,Il1b - Il1rap,Il1b,Il1rap
+IL1,Secreted Signaling,Il36a - (Il1rl2+Il1rap),Il36a,"Il1rl2,Il1rap"
+IL1,Secreted Signaling,Il36a - Il1rl2,Il36a,Il1rl2
+IL1,Secreted Signaling,Il36a - Il1rap,Il36a,Il1rap
+IL1,Secreted Signaling,Il36b - (Il1rl2+Il1rap),Il36b,"Il1rl2,Il1rap"
+IL1,Secreted Signaling,Il36b - Il1rl2,Il36b,Il1rl2
+IL1,Secreted Signaling,Il36b - Il1rap,Il36b,Il1rap
+IL1,Secreted Signaling,Il36g - (Il1rl2+Il1rap),Il36g,"Il1rl2,Il1rap"
+IL1,Secreted Signaling,Il36g - Il1rl2,Il36g,Il1rl2
+IL1,Secreted Signaling,Il36g - Il1rap,Il36g,Il1rap
+IL1,Secreted Signaling,Il1f10 - (Il1rl2+Il1rap),Il1f10,"Il1rl2,Il1rap"
+IL1,Secreted Signaling,Il1f10 - Il1rl2,Il1f10,Il1rl2
+IL1,Secreted Signaling,Il1f10 - Il1rap,Il1f10,Il1rap
+IL1,Secreted Signaling,Il18 - (Il18r1+Il18rap),Il18,"Il18r1,Il18rap"
+IL1,Secreted Signaling,Il18 - Il18r1,Il18,Il18r1
+IL1,Secreted Signaling,Il18 - Il18rap,Il18,Il18rap
+IL1,Secreted Signaling,Il33 - (Il1rl1+Il1rap),Il33,"Il1rl1,Il1rap"
+IL1,Secreted Signaling,Il33 - Il1rl1,Il33,Il1rl1
+IL1,Secreted Signaling,Il33 - Il1rap,Il33,Il1rap
+IL17,Secreted Signaling,Il17a - (Il17ra+Il17rc),Il17a,"Il17ra,Il17rc"
+IL17,Secreted Signaling,Il17a - Il17ra,Il17a,Il17ra
+IL17,Secreted Signaling,Il17a - Il17rc,Il17a,Il17rc
+IL17,Secreted Signaling,Il17f - (Il17ra+Il17rc),Il17f,"Il17ra,Il17rc"
+IL17,Secreted Signaling,Il17f - Il17ra,Il17f,Il17ra
+IL17,Secreted Signaling,Il17f - Il17rc,Il17f,Il17rc
+IL17,Secreted Signaling,"Il17a, Il17f - (Il17ra+Il17rc)","Il17a, Il17f","Il17ra,Il17rc"
+IL17,Secreted Signaling,"Il17a, Il17f - Il17ra","Il17a, Il17f",Il17ra
+IL17,Secreted Signaling,"Il17a, Il17f - Il17rc","Il17a, Il17f",Il17rc
+IL17,Secreted Signaling,Il17b - Il17rb,Il17b,Il17rb
+IL17,Secreted Signaling,Il17c - (Il17ra+Il17re),Il17c,"Il17ra,Il17re"
+IL17,Secreted Signaling,Il17c - Il17ra,Il17c,Il17ra
+IL17,Secreted Signaling,Il17c - Il17re,Il17c,Il17re
+IL17,Secreted Signaling,Il25 - (Il17ra+Il17rb),Il25,"Il17ra,Il17rb"
+IL17,Secreted Signaling,Il25 - Il17ra,Il25,Il17ra
+IL17,Secreted Signaling,Il25 - Il17rb,Il25,Il17rb
+CSF,Secreted Signaling,Il34 - Csf1r,Il34,Csf1r
+CSF,Secreted Signaling,Csf1 - Csf1r,Csf1,Csf1r
+IL16,Secreted Signaling,Il16 - Cd4,Il16,Cd4
+EPO,Secreted Signaling,Epo - Epor,Epo,Epor
+GH,Secreted Signaling,Gh - Ghr,Gh,Ghr
+PRL,Secreted Signaling,Prl - Prlr,Prl,Prlr
+THPO,Secreted Signaling,Thpo - Mpl,Thpo,Mpl
+CSF3,Secreted Signaling,Csf3 - Csf3r,Csf3,Csf3r
+IFN-I,Secreted Signaling,Ifnb1 - (Ifnar1+Ifnar2),Ifnb1,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifnb1 - Ifnar1,Ifnb1,Ifnar1
+IFN-I,Secreted Signaling,Ifnb1 - Ifnar2,Ifnb1,Ifnar2
+IFN-I,Secreted Signaling,Ifnk - (Ifnar1+Ifnar2),Ifnk,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifnk - Ifnar1,Ifnk,Ifnar1
+IFN-I,Secreted Signaling,Ifnk - Ifnar2,Ifnk,Ifnar2
+IFN-I,Secreted Signaling,Ifne - (Ifnar1+Ifnar2),Ifne,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifne - Ifnar1,Ifne,Ifnar1
+IFN-I,Secreted Signaling,Ifne - Ifnar2,Ifne,Ifnar2
+IFN-I,Secreted Signaling,Ifna11 - (Ifnar1+Ifnar2),Ifna11,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna11 - Ifnar1,Ifna11,Ifnar1
+IFN-I,Secreted Signaling,Ifna11 - Ifnar2,Ifna11,Ifnar2
+IFN-I,Secreted Signaling,Ifna1 - (Ifnar1+Ifnar2),Ifna1,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna1 - Ifnar1,Ifna1,Ifnar1
+IFN-I,Secreted Signaling,Ifna1 - Ifnar2,Ifna1,Ifnar2
+IFN-I,Secreted Signaling,Ifna2 - (Ifnar1+Ifnar2),Ifna2,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna2 - Ifnar1,Ifna2,Ifnar1
+IFN-I,Secreted Signaling,Ifna2 - Ifnar2,Ifna2,Ifnar2
+IFN-I,Secreted Signaling,Ifna4 - (Ifnar1+Ifnar2),Ifna4,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna4 - Ifnar1,Ifna4,Ifnar1
+IFN-I,Secreted Signaling,Ifna4 - Ifnar2,Ifna4,Ifnar2
+IFN-I,Secreted Signaling,Ifna5 - (Ifnar1+Ifnar2),Ifna5,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna5 - Ifnar1,Ifna5,Ifnar1
+IFN-I,Secreted Signaling,Ifna5 - Ifnar2,Ifna5,Ifnar2
+IFN-I,Secreted Signaling,Ifna6 - (Ifnar1+Ifnar2),Ifna6,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna6 - Ifnar1,Ifna6,Ifnar1
+IFN-I,Secreted Signaling,Ifna6 - Ifnar2,Ifna6,Ifnar2
+IFN-I,Secreted Signaling,Ifna7 - (Ifnar1+Ifnar2),Ifna7,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna7 - Ifnar1,Ifna7,Ifnar1
+IFN-I,Secreted Signaling,Ifna7 - Ifnar2,Ifna7,Ifnar2
+IFN-I,Secreted Signaling,Ifna9 - (Ifnar1+Ifnar2),Ifna9,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna9 - Ifnar1,Ifna9,Ifnar1
+IFN-I,Secreted Signaling,Ifna9 - Ifnar2,Ifna9,Ifnar2
+IFN-I,Secreted Signaling,Ifnab - (Ifnar1+Ifnar2),Ifnab,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifnab - Ifnar1,Ifnab,Ifnar1
+IFN-I,Secreted Signaling,Ifnab - Ifnar2,Ifnab,Ifnar2
+IFN-I,Secreted Signaling,Ifna12 - (Ifnar1+Ifnar2),Ifna12,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna12 - Ifnar1,Ifna12,Ifnar1
+IFN-I,Secreted Signaling,Ifna12 - Ifnar2,Ifna12,Ifnar2
+IFN-I,Secreted Signaling,Ifna13 - (Ifnar1+Ifnar2),Ifna13,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna13 - Ifnar1,Ifna13,Ifnar1
+IFN-I,Secreted Signaling,Ifna13 - Ifnar2,Ifna13,Ifnar2
+IFN-I,Secreted Signaling,Ifna14 - (Ifnar1+Ifnar2),Ifna14,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna14 - Ifnar1,Ifna14,Ifnar1
+IFN-I,Secreted Signaling,Ifna14 - Ifnar2,Ifna14,Ifnar2
+IFN-I,Secreted Signaling,Ifna15 - (Ifnar1+Ifnar2),Ifna15,"Ifnar1,Ifnar2"
+IFN-I,Secreted Signaling,Ifna15 - Ifnar1,Ifna15,Ifnar1
+IFN-I,Secreted Signaling,Ifna15 - Ifnar2,Ifna15,Ifnar2
+IFN-II,Secreted Signaling,Ifng - (Ifngr1+Ifngr2),Ifng,"Ifngr1,Ifngr2"
+IFN-II,Secreted Signaling,Ifng - Ifngr1,Ifng,Ifngr1
+IFN-II,Secreted Signaling,Ifng - Ifngr2,Ifng,Ifngr2
+IFN-lII,Secreted Signaling,Ifnl2 - (Ifnlr1+Il10rb),Ifnl2,"Ifnlr1,Il10rb"
+IFN-lII,Secreted Signaling,Ifnl2 - Ifnlr1,Ifnl2,Ifnlr1
+IFN-lII,Secreted Signaling,Ifnl2 - Il10rb,Ifnl2,Il10rb
+IFN-lII,Secreted Signaling,Ifnl3 - (Ifnlr1+Il10rb),Ifnl3,"Ifnlr1,Il10rb"
+IFN-lII,Secreted Signaling,Ifnl3 - Ifnlr1,Ifnl3,Ifnlr1
+IFN-lII,Secreted Signaling,Ifnl3 - Il10rb,Ifnl3,Il10rb
+TNF,Secreted Signaling,Tnf - Tnfrsf1a,Tnf,Tnfrsf1a
+TNF,Secreted Signaling,Tnf - Tnfrsf1b,Tnf,Tnfrsf1b
+LT,Secreted Signaling,Lta - Tnfrsf1a,Lta,Tnfrsf1a
+LT,Secreted Signaling,Lta - Tnfrsf1b,Lta,Tnfrsf1b
+LT,Secreted Signaling,Lta - Tnfrsf14,Lta,Tnfrsf14
+LT,Secreted Signaling,"Lta, Ltb - Ltbr","Lta, Ltb",Ltbr
+LIGHT,Secreted Signaling,Tnfsf14 - Ltbr,Tnfsf14,Ltbr
+LIGHT,Secreted Signaling,Tnfsf14 - Tnfrsf14,Tnfsf14,Tnfrsf14
+FASLG,Secreted Signaling,Fasl - Fas,Fasl,Fas
+VEGI,Secreted Signaling,Tnfsf15 - Tnfrsf25,Tnfsf15,Tnfrsf25
+TRAIL,Secreted Signaling,Tnfsf10 - Tnfrsf10b,Tnfsf10,Tnfrsf10b
+EDA,Secreted Signaling,Eda - Edar,Eda,Edar
+EDA,Secreted Signaling,Eda - Eda2r,Eda,Eda2r
+NGF,Secreted Signaling,Ngf - Ngfr,Ngf,Ngfr
+NGF,Secreted Signaling,Klk1b4 - Ngfr,Klk1b4,Ngfr
+RANKL,Secreted Signaling,Tnfsf11 - Tnfrsf11a,Tnfsf11,Tnfrsf11a
+RANKL,Secreted Signaling,Tnfsf11 - Tnfrsf11b,Tnfsf11,Tnfrsf11b
+TWEAK,Secreted Signaling,Tnfsf12 - Tnfrsf12a,Tnfsf12,Tnfrsf12a
+CD70,Secreted Signaling,Cd70 - Cd27,Cd70,Cd27
+CD30,Secreted Signaling,Tnfsf8 - Tnfrsf8,Tnfsf8,Tnfrsf8
+CD137,Secreted Signaling,Tnfsf9 - Tnfrsf9,Tnfsf9,Tnfrsf9
+OX40,Secreted Signaling,Tnfsf4 - Tnfrsf4,Tnfsf4,Tnfrsf4
+GITRL,Secreted Signaling,Tnfsf18 - Tnfrsf18,Tnfsf18,Tnfrsf18
+APRIL,Secreted Signaling,Tnfsf13 - Tnfrsf17,Tnfsf13,Tnfrsf17
+APRIL,Secreted Signaling,Tnfsf13 - Tnfrsf13b,Tnfsf13,Tnfrsf13b
+BAFF,Secreted Signaling,Tnfsf13b - Tnfrsf17,Tnfsf13b,Tnfrsf17
+BAFF,Secreted Signaling,Tnfsf13b - Tnfrsf13b,Tnfsf13b,Tnfrsf13b
+BAFF,Secreted Signaling,Tnfsf13b - Tnfrsf13c,Tnfsf13b,Tnfrsf13c
+CD40,Secreted Signaling,Cd40lg - (Itga2b+Itgb3),Cd40lg,"Itga2b,Itgb3"
+CD40,Secreted Signaling,Cd40lg - Itga2b,Cd40lg,Itga2b
+CD40,Secreted Signaling,Cd40lg - Itgb3,Cd40lg,Itgb3
+CD40,Secreted Signaling,Cd40lg - (Itga5+Itgb1),Cd40lg,"Itga5,Itgb1"
+CD40,Secreted Signaling,Cd40lg - Itga5,Cd40lg,Itga5
+CD40,Secreted Signaling,Cd40lg - Itgb1,Cd40lg,Itgb1
+CD40,Secreted Signaling,Cd40lg - (Itgam+Itgb2),Cd40lg,"Itgam,Itgb2"
+CD40,Secreted Signaling,Cd40lg - Itgam,Cd40lg,Itgam
+CD40,Secreted Signaling,Cd40lg - Itgb2,Cd40lg,Itgb2
+SPP1,Secreted Signaling,Spp1 - Cd44,Spp1,Cd44
+SPP1,Secreted Signaling,Spp1 - (Itgav+Itgb3),Spp1,"Itgav,Itgb3"
+SPP1,Secreted Signaling,Spp1 - Itgav,Spp1,Itgav
+SPP1,Secreted Signaling,Spp1 - Itgb3,Spp1,Itgb3
+SPP1,Secreted Signaling,Spp1 - (Itgav+Itgb1),Spp1,"Itgav,Itgb1"
+SPP1,Secreted Signaling,Spp1 - Itgb1,Spp1,Itgb1
+SPP1,Secreted Signaling,Spp1 - (Itgav+Itgb5),Spp1,"Itgav,Itgb5"
+SPP1,Secreted Signaling,Spp1 - Itgb5,Spp1,Itgb5
+SPP1,Secreted Signaling,Spp1 - (Itgav+Itgb6),Spp1,"Itgav,Itgb6"
+SPP1,Secreted Signaling,Spp1 - Itgb6,Spp1,Itgb6
+SPP1,Secreted Signaling,Spp1 - (Itga4+Itgb1),Spp1,"Itga4,Itgb1"
+SPP1,Secreted Signaling,Spp1 - Itga4,Spp1,Itga4
+SPP1,Secreted Signaling,Spp1 - (Itga9+Itgb1),Spp1,"Itga9,Itgb1"
+SPP1,Secreted Signaling,Spp1 - Itga9,Spp1,Itga9
+SPP1,Secreted Signaling,Spp1 - (Itga8+Itgb1),Spp1,"Itga8,Itgb1"
+SPP1,Secreted Signaling,Spp1 - Itga8,Spp1,Itga8
+SPP1,Secreted Signaling,Spp1 - (Itga5+Itgb1),Spp1,"Itga5,Itgb1"
+SPP1,Secreted Signaling,Spp1 - Itga5,Spp1,Itga5
+ADIPONECTIN,Secreted Signaling,Adipoq - Adipor1,Adipoq,Adipor1
+ADIPONECTIN,Secreted Signaling,Adipoq - Adipor2,Adipoq,Adipor2
+RESISTIN,Secreted Signaling,Retn - Tlr4,Retn,Tlr4
+RESISTIN,Secreted Signaling,Retn - Cap1,Retn,Cap1
+VISFATIN,Secreted Signaling,Nampt - (Itga5+Itgb1),Nampt,"Itga5,Itgb1"
+VISFATIN,Secreted Signaling,Nampt - Itga5,Nampt,Itga5
+VISFATIN,Secreted Signaling,Nampt - Itgb1,Nampt,Itgb1
+ANGPTL,Secreted Signaling,Angptl1 - (Itga1+Itgb1),Angptl1,"Itga1,Itgb1"
+ANGPTL,Secreted Signaling,Angptl1 - Itga1,Angptl1,Itga1
+ANGPTL,Secreted Signaling,Angptl1 - Itgb1,Angptl1,Itgb1
+ANGPTL,Secreted Signaling,Angptl2 - (Itga5+Itgb1),Angptl2,"Itga5,Itgb1"
+ANGPTL,Secreted Signaling,Angptl2 - Itga5,Angptl2,Itga5
+ANGPTL,Secreted Signaling,Angptl2 - Itgb1,Angptl2,Itgb1
+ANGPTL,Secreted Signaling,Angptl2 - Tlr4,Angptl2,Tlr4
+ANGPTL,Secreted Signaling,Angptl2 - Pirb,Angptl2,Pirb
+ANGPTL,Secreted Signaling,Angptl1 - Pirb,Angptl1,Pirb
+ANGPTL,Secreted Signaling,Angptl7 - Pirb,Angptl7,Pirb
+ANGPTL,Secreted Signaling,Angptl4 - (Itga5+Itgb1),Angptl4,"Itga5,Itgb1"
+ANGPTL,Secreted Signaling,Angptl4 - Itga5,Angptl4,Itga5
+ANGPTL,Secreted Signaling,Angptl4 - Itgb1,Angptl4,Itgb1
+ANGPTL,Secreted Signaling,Angptl4 - (Itgav+Itgb3),Angptl4,"Itgav,Itgb3"
+ANGPTL,Secreted Signaling,Angptl4 - Itgav,Angptl4,Itgav
+ANGPTL,Secreted Signaling,Angptl4 - Itgb3,Angptl4,Itgb3
+ANGPTL,Secreted Signaling,Angptl4 - Cdh5,Angptl4,Cdh5
+ANGPTL,Secreted Signaling,Angptl4 - Cdh11,Angptl4,Cdh11
+ANGPTL,Secreted Signaling,Angptl4 - Sdc1,Angptl4,Sdc1
+ANGPTL,Secreted Signaling,Angptl4 - Sdc2,Angptl4,Sdc2
+ANGPTL,Secreted Signaling,Angptl4 - Sdc3,Angptl4,Sdc3
+ANGPTL,Secreted Signaling,Angptl4 - Sdc4,Angptl4,Sdc4
+ANGPTL,Secreted Signaling,Angptl3 - (Itgav+Itgb3),Angptl3,"Itgav,Itgb3"
+ANGPTL,Secreted Signaling,Angptl3 - Itgav,Angptl3,Itgav
+ANGPTL,Secreted Signaling,Angptl3 - Itgb3,Angptl3,Itgb3
+ANGPT,Secreted Signaling,Angpt1 - Tek,Angpt1,Tek
+ANGPT,Secreted Signaling,Angpt2 - Tek,Angpt2,Tek
+ANGPT,Secreted Signaling,Angpt2 - (Itga5+Itgb1),Angpt2,"Itga5,Itgb1"
+ANGPT,Secreted Signaling,Angpt2 - Itga5,Angpt2,Itga5
+ANGPT,Secreted Signaling,Angpt2 - Itgb1,Angpt2,Itgb1
+MK,Secreted Signaling,Mdk - Sdc1,Mdk,Sdc1
+MK,Secreted Signaling,Mdk - Sdc2,Mdk,Sdc2
+MK,Secreted Signaling,Mdk - Sdc4,Mdk,Sdc4
+MK,Secreted Signaling,Mdk - Ptprz1,Mdk,Ptprz1
+MK,Secreted Signaling,Mdk - (Itga4+Itgb1),Mdk,"Itga4,Itgb1"
+MK,Secreted Signaling,Mdk - Itga4,Mdk,Itga4
+MK,Secreted Signaling,Mdk - Itgb1,Mdk,Itgb1
+MK,Secreted Signaling,Mdk - (Itga6+Itgb1),Mdk,"Itga6,Itgb1"
+MK,Secreted Signaling,Mdk - Itga6,Mdk,Itga6
+MK,Secreted Signaling,Mdk - Lrp1,Mdk,Lrp1
+MK,Secreted Signaling,Mdk - Ncl,Mdk,Ncl
+MK,Secreted Signaling,Mdk - Alk,Mdk,Alk
+PTN,Secreted Signaling,Ptn - Ptprz1,Ptn,Ptprz1
+PTN,Secreted Signaling,Ptn - Sdc1,Ptn,Sdc1
+PTN,Secreted Signaling,Ptn - Sdc2,Ptn,Sdc2
+PTN,Secreted Signaling,Ptn - Sdc3,Ptn,Sdc3
+PTN,Secreted Signaling,Ptn - Sdc4,Ptn,Sdc4
+PTN,Secreted Signaling,Ptn - (Itgav+Itgb3),Ptn,"Itgav,Itgb3"
+PTN,Secreted Signaling,Ptn - Itgav,Ptn,Itgav
+PTN,Secreted Signaling,Ptn - Itgb3,Ptn,Itgb3
+PTN,Secreted Signaling,Ptn - Ncl,Ptn,Ncl
+PTN,Secreted Signaling,Ptn - Alk,Ptn,Alk
+PERIOSTIN,Secreted Signaling,Postn - (Itgav+Itgb3),Postn,"Itgav,Itgb3"
+PERIOSTIN,Secreted Signaling,Postn - Itgav,Postn,Itgav
+PERIOSTIN,Secreted Signaling,Postn - Itgb3,Postn,Itgb3
+PERIOSTIN,Secreted Signaling,Postn - (Itgav+Itgb5),Postn,"Itgav,Itgb5"
+PERIOSTIN,Secreted Signaling,Postn - Itgb5,Postn,Itgb5
+AGT,Secreted Signaling,Agt - Agtr1a,Agt,Agtr1a
+AGT,Secreted Signaling,Agt - Agtr1b,Agt,Agtr1b
+GPR,Secreted Signaling,Grp - Grpr,Grp,Grpr
+GPR,Secreted Signaling,Nmb - Nmbr,Nmb,Nmbr
+BRADYKININ,Secreted Signaling,Kng1 - Bdkrb1,Kng1,Bdkrb1
+BRADYKININ,Secreted Signaling,Kng1 - Bdkrb2,Kng1,Bdkrb2
+BRADYKININ,Secreted Signaling,Kng2 - Bdkrb1,Kng2,Bdkrb1
+BRADYKININ,Secreted Signaling,Kng2 - Bdkrb2,Kng2,Bdkrb2
+COMPLEMENT,Secreted Signaling,C3 - C3ar1,C3,C3ar1
+COMPLEMENT,Secreted Signaling,C3 - Cr2,C3,Cr2
+COMPLEMENT,Secreted Signaling,C3 - (Itgam+Itgb2),C3,"Itgam,Itgb2"
+COMPLEMENT,Secreted Signaling,C3 - Itgam,C3,Itgam
+COMPLEMENT,Secreted Signaling,C3 - Itgb2,C3,Itgb2
+COMPLEMENT,Secreted Signaling,C3 - (Itgax+Itgb2),C3,"Itgax,Itgb2"
+COMPLEMENT,Secreted Signaling,C3 - Itgax,C3,Itgax
+COMPLEMENT,Secreted Signaling,C4a - C3ar1,C4a,C3ar1
+COMPLEMENT,Secreted Signaling,C4b - Cr2,C4b,Cr2
+COMPLEMENT,Secreted Signaling,Hc - C5ar1,Hc,C5ar1
+CCK,Secreted Signaling,Cck - Cckar,Cck,Cckar
+CCK,Secreted Signaling,Cck - Cckbr,Cck,Cckbr
+EDN,Secreted Signaling,Edn1 - Ednra,Edn1,Ednra
+EDN,Secreted Signaling,Edn2 - Ednra,Edn2,Ednra
+EDN,Secreted Signaling,Edn3 - Ednra,Edn3,Ednra
+EDN,Secreted Signaling,Edn1 - Ednrb,Edn1,Ednrb
+EDN,Secreted Signaling,Edn2 - Ednrb,Edn2,Ednrb
+EDN,Secreted Signaling,Edn3 - Ednrb,Edn3,Ednrb
+GALANIN,Secreted Signaling,Gal - Galr1,Gal,Galr1
+GALANIN,Secreted Signaling,Gal - Galr2,Gal,Galr2
+GALANIN,Secreted Signaling,Gal - Galr3,Gal,Galr3
+GALANIN,Secreted Signaling,Galp - Galr1,Galp,Galr1
+GALANIN,Secreted Signaling,Galp - Galr2,Galp,Galr2
+GHRELIN,Secreted Signaling,Ghrl - Ghsr,Ghrl,Ghsr
+KISS1,Secreted Signaling,Kiss1 - Kiss1r,Kiss1,Kiss1r
+MELANOCORTIN,Secreted Signaling,Pomc - Mc1r,Pomc,Mc1r
+MELANOCORTIN,Secreted Signaling,Pomc - Mc2r,Pomc,Mc2r
+MELANOCORTIN,Secreted Signaling,Pomc - Mc3r,Pomc,Mc3r
+MELANOCORTIN,Secreted Signaling,Pomc - Mc4r,Pomc,Mc4r
+MELANOCORTIN,Secreted Signaling,Pomc - Mc5r,Pomc,Mc5r
+NMU,Secreted Signaling,Nmu - Nmur1,Nmu,Nmur1
+NMU,Secreted Signaling,Nmu - Nmur2,Nmu,Nmur2
+NMU,Secreted Signaling,Nms - Nmur1,Nms,Nmur1
+NMU,Secreted Signaling,Nms - Nmur2,Nms,Nmur2
+NPFF,Secreted Signaling,Npff - Npffr1,Npff,Npffr1
+NPFF,Secreted Signaling,Npff - Npffr2,Npff,Npffr2
+NPY,Secreted Signaling,Npy - Npy1r,Npy,Npy1r
+NPY,Secreted Signaling,Npy - Npy2r,Npy,Npy2r
+NPY,Secreted Signaling,Npy - Npy4r,Npy,Npy4r
+NPY,Secreted Signaling,Npy - Npy5r,Npy,Npy5r
+NPY,Secreted Signaling,Npy - Npy6r,Npy,Npy6r
+NPY,Secreted Signaling,Npy - Gpr83,Npy,Gpr83
+NPY,Secreted Signaling,Npy - Pgr15l,Npy,Pgr15l
+NPY,Secreted Signaling,Ppy - Npy1r,Ppy,Npy1r
+NPY,Secreted Signaling,Ppy - Npy2r,Ppy,Npy2r
+NPY,Secreted Signaling,Ppy - Npy4r,Ppy,Npy4r
+NPY,Secreted Signaling,Ppy - Npy5r,Ppy,Npy5r
+NPY,Secreted Signaling,Ppy - Npy6r,Ppy,Npy6r
+NPY,Secreted Signaling,Ppy - Gpr83,Ppy,Gpr83
+NPY,Secreted Signaling,Ppy - Pgr15l,Ppy,Pgr15l
+NPY,Secreted Signaling,Pyy - Npy1r,Pyy,Npy1r
+NPY,Secreted Signaling,Pyy - Npy2r,Pyy,Npy2r
+NPY,Secreted Signaling,Pyy - Npy4r,Pyy,Npy4r
+NPY,Secreted Signaling,Pyy - Npy5r,Pyy,Npy5r
+NPY,Secreted Signaling,Pyy - Npy6r,Pyy,Npy6r
+NPY,Secreted Signaling,Pyy - Gpr83,Pyy,Gpr83
+NPY,Secreted Signaling,Pyy - Pgr15l,Pyy,Pgr15l
+NPW-B,Secreted Signaling,Npb - Npbwr1,Npb,Npbwr1
+NPW-B,Secreted Signaling,Npw - Npbwr1,Npw,Npbwr1
+NTS,Secreted Signaling,Nts - Ntsr1,Nts,Ntsr1
+NTS,Secreted Signaling,Nts - Ntsr2,Nts,Ntsr2
+OPIOID,Secreted Signaling,Pdyn - Oprd1,Pdyn,Oprd1
+OPIOID,Secreted Signaling,Pdyn - Oprk1,Pdyn,Oprk1
+OPIOID,Secreted Signaling,Pdyn - Oprl1,Pdyn,Oprl1
+OPIOID,Secreted Signaling,Pdyn - Oprm1,Pdyn,Oprm1
+OPIOID,Secreted Signaling,Penk - Oprd1,Penk,Oprd1
+OPIOID,Secreted Signaling,Penk - Oprk1,Penk,Oprk1
+OPIOID,Secreted Signaling,Penk - Oprl1,Penk,Oprl1
+OPIOID,Secreted Signaling,Penk - Oprm1,Penk,Oprm1
+OPIOID,Secreted Signaling,Pomc - Oprd1,Pomc,Oprd1
+OPIOID,Secreted Signaling,Pomc - Oprk1,Pomc,Oprk1
+OPIOID,Secreted Signaling,Pomc - Oprl1,Pomc,Oprl1
+OPIOID,Secreted Signaling,Pomc - Oprm1,Pomc,Oprm1
+HCRT,Secreted Signaling,Hcrt - Hcrtr1,Hcrt,Hcrtr1
+HCRT,Secreted Signaling,Hcrt - Hcrtr2,Hcrt,Hcrtr2
+OXT,Secreted Signaling,Oxt - Oxtr,Oxt,Oxtr
+SOMATOSTATIN,Secreted Signaling,Sst - Sstr1,Sst,Sstr1
+SOMATOSTATIN,Secreted Signaling,Sst - Sstr2,Sst,Sstr2
+SOMATOSTATIN,Secreted Signaling,Sst - Sstr3,Sst,Sstr3
+SOMATOSTATIN,Secreted Signaling,Sst - Sstr4,Sst,Sstr4
+SOMATOSTATIN,Secreted Signaling,Sst - Sstr5,Sst,Sstr5
+SOMATOSTATIN,Secreted Signaling,Cort - Sstr1,Cort,Sstr1
+SOMATOSTATIN,Secreted Signaling,Cort - Sstr2,Cort,Sstr2
+SOMATOSTATIN,Secreted Signaling,Cort - Sstr3,Cort,Sstr3
+SOMATOSTATIN,Secreted Signaling,Cort - Sstr4,Cort,Sstr4
+SOMATOSTATIN,Secreted Signaling,Cort - Sstr5,Cort,Sstr5
+TAC,Secreted Signaling,Tac1 - Tacr1,Tac1,Tacr1
+TAC,Secreted Signaling,Tac4 - Tacr1,Tac4,Tacr1
+TAC,Secreted Signaling,Tac1 - Tacr2,Tac1,Tacr2
+TAC,Secreted Signaling,Tac2 - Tacr3,Tac2,Tacr3
+UTS2,Secreted Signaling,Uts2 - Uts2r,Uts2,Uts2r
+AVP,Secreted Signaling,Avp - Avpr2,Avp,Avpr2
+AVP,Secreted Signaling,Avp - Avpr1a,Avp,Avpr1a
+AVP,Secreted Signaling,Avp - Avpr1b,Avp,Avpr1b
+PRLH,Secreted Signaling,Prlh - Prlhr,Prlh,Prlhr
+PARs,Secreted Signaling,Prss3l - F2r,Prss3l,F2r
+PARs,Secreted Signaling,Try5 - F2r,Try5,F2r
+PARs,Secreted Signaling,Ctsg - F2r,Ctsg,F2r
+PARs,Secreted Signaling,F2 - F2r,F2,F2r
+PARs,Secreted Signaling,Gzma - F2r,Gzma,F2r
+PARs,Secreted Signaling,Prss2 - F2r,Prss2,F2r
+PARs,Secreted Signaling,Try4 - F2r,Try4,F2r
+PARs,Secreted Signaling,Try10 - F2r,Try10,F2r
+PARs,Secreted Signaling,Prss3l - F2rl1,Prss3l,F2rl1
+PARs,Secreted Signaling,Try5 - F2rl1,Try5,F2rl1
+PARs,Secreted Signaling,Ctsg - F2rl1,Ctsg,F2rl1
+PARs,Secreted Signaling,F2 - F2rl1,F2,F2rl1
+PARs,Secreted Signaling,Gzma - F2rl1,Gzma,F2rl1
+PARs,Secreted Signaling,Prss2 - F2rl1,Prss2,F2rl1
+PARs,Secreted Signaling,Try4 - F2rl1,Try4,F2rl1
+PARs,Secreted Signaling,Try10 - F2rl1,Try10,F2rl1
+PARs,Secreted Signaling,Prss3l - F2rl2,Prss3l,F2rl2
+PARs,Secreted Signaling,Try5 - F2rl2,Try5,F2rl2
+PARs,Secreted Signaling,Ctsg - F2rl2,Ctsg,F2rl2
+PARs,Secreted Signaling,F2 - F2rl2,F2,F2rl2
+PARs,Secreted Signaling,Gzma - F2rl2,Gzma,F2rl2
+PARs,Secreted Signaling,Prss2 - F2rl2,Prss2,F2rl2
+PARs,Secreted Signaling,Try4 - F2rl2,Try4,F2rl2
+PARs,Secreted Signaling,Try10 - F2rl2,Try10,F2rl2
+PARs,Secreted Signaling,Prss3l - F2rl3,Prss3l,F2rl3
+PARs,Secreted Signaling,Try5 - F2rl3,Try5,F2rl3
+PARs,Secreted Signaling,Ctsg - F2rl3,Ctsg,F2rl3
+PARs,Secreted Signaling,F2 - F2rl3,F2,F2rl3
+PARs,Secreted Signaling,Gzma - F2rl3,Gzma,F2rl3
+PARs,Secreted Signaling,Plg - F2rl3,Plg,F2rl3
+PARs,Secreted Signaling,Prss2 - F2rl3,Prss2,F2rl3
+PARs,Secreted Signaling,Try4 - F2rl3,Try4,F2rl3
+PARs,Secreted Signaling,Try10 - F2rl3,Try10,F2rl3
+PARs,Secreted Signaling,Prss3l - Pard3,Prss3l,Pard3
+PARs,Secreted Signaling,Try5 - Pard3,Try5,Pard3
+PARs,Secreted Signaling,Ctsg - Pard3,Ctsg,Pard3
+PARs,Secreted Signaling,F2 - Pard3,F2,Pard3
+PARs,Secreted Signaling,Gzma - Pard3,Gzma,Pard3
+PARs,Secreted Signaling,Plg - Pard3,Plg,Pard3
+PARs,Secreted Signaling,Prss2 - Pard3,Prss2,Pard3
+PARs,Secreted Signaling,Try4 - Pard3,Try4,Pard3
+PARs,Secreted Signaling,Try10 - Pard3,Try10,Pard3
+PMCH,Secreted Signaling,Pmch - Mchr1,Pmch,Mchr1
+PROK,Secreted Signaling,Prok1 - Prokr2,Prok1,Prokr2
+PROK,Secreted Signaling,Prok1 - Prokr1,Prok1,Prokr1
+PROK,Secreted Signaling,Prok2 - Prokr1,Prok2,Prokr1
+PROK,Secreted Signaling,Prok2 - Prokr2,Prok2,Prokr2
+PACAP,Secreted Signaling,Adcyap1 - Adcyap1r1,Adcyap1,Adcyap1r1
+VIP,Secreted Signaling,Vip - Vipr1,Vip,Vipr1
+VIP,Secreted Signaling,Vip - Vipr2,Vip,Vipr2
+NPR1,Secreted Signaling,Nppa - Npr1,Nppa,Npr1
+NPR1,Secreted Signaling,Nppb - Npr1,Nppb,Npr1
+NPR2,Secreted Signaling,Nppc - Npr2,Nppc,Npr2
+KIT,Secreted Signaling,Kitl - Kit,Kitl,Kit
+GIPR,Secreted Signaling,Gcg - Gipr,Gcg,Gipr
+GIPR,Secreted Signaling,Gip - Gipr,Gip,Gipr
+FSH,Secreted Signaling,Fshb - Fshr,Fshb,Fshr
+FSH,Secreted Signaling,Cga - Fshr,Cga,Fshr
+LHB,Secreted Signaling,Lhb - Lhcgr,Lhb,Lhcgr
+LHB,Secreted Signaling,Cga - Lhcgr,Cga,Lhcgr
+TSH,Secreted Signaling,Tshb - Tshr,Tshb,Tshr
+TSH,Secreted Signaling,Cga - Tshr,Cga,Tshr
+NT,Secreted Signaling,Bdnf - Ntrk2,Bdnf,Ntrk2
+NT,Secreted Signaling,Ngf - Ntrk1,Ngf,Ntrk1
+FLT3,Secreted Signaling,Flt3l - Flt3,Flt3l,Flt3
+HGF,Secreted Signaling,Hgf - Met,Hgf,Met
+NT,Secreted Signaling,Klk1b4 - Ntrk1,Klk1b4,Ntrk1
+NT,Secreted Signaling,Ntf3 - Ntrk1,Ntf3,Ntrk1
+NT,Secreted Signaling,Ntf3 - Ntrk2,Ntf3,Ntrk2
+NT,Secreted Signaling,Ntf3 - Ntrk3,Ntf3,Ntrk3
+NT,Secreted Signaling,Ntf5 - Ntrk2,Ntf5,Ntrk2
+SEMA3,Secreted Signaling,Sema3a - (Nrp1+Plxna1),Sema3a,"Nrp1,Plxna1"
+SEMA3,Secreted Signaling,Sema3a - Nrp1,Sema3a,Nrp1
+SEMA3,Secreted Signaling,Sema3a - Plxna1,Sema3a,Plxna1
+SEMA3,Secreted Signaling,Sema3a - (Nrp1+Plxna2),Sema3a,"Nrp1,Plxna2"
+SEMA3,Secreted Signaling,Sema3a - Plxna2,Sema3a,Plxna2
+SEMA3,Secreted Signaling,Sema3a - (Nrp1+Plxna3),Sema3a,"Nrp1,Plxna3"
+SEMA3,Secreted Signaling,Sema3a - Plxna3,Sema3a,Plxna3
+SEMA3,Secreted Signaling,Sema3a - (Nrp1+Plxna4),Sema3a,"Nrp1,Plxna4"
+SEMA3,Secreted Signaling,Sema3a - Plxna4,Sema3a,Plxna4
+SEMA3,Secreted Signaling,Sema3b - (Nrp1+Plxna1),Sema3b,"Nrp1,Plxna1"
+SEMA3,Secreted Signaling,Sema3b - Nrp1,Sema3b,Nrp1
+SEMA3,Secreted Signaling,Sema3b - Plxna1,Sema3b,Plxna1
+SEMA3,Secreted Signaling,Sema3b - (Nrp1+Plxna2),Sema3b,"Nrp1,Plxna2"
+SEMA3,Secreted Signaling,Sema3b - Plxna2,Sema3b,Plxna2
+SEMA3,Secreted Signaling,Sema3b - (Nrp1+Plxna3),Sema3b,"Nrp1,Plxna3"
+SEMA3,Secreted Signaling,Sema3b - Plxna3,Sema3b,Plxna3
+SEMA3,Secreted Signaling,Sema3b - (Nrp1+Plxna4),Sema3b,"Nrp1,Plxna4"
+SEMA3,Secreted Signaling,Sema3b - Plxna4,Sema3b,Plxna4
+SEMA3,Secreted Signaling,Sema3c - (Nrp1+Plxna1),Sema3c,"Nrp1,Plxna1"
+SEMA3,Secreted Signaling,Sema3c - Nrp1,Sema3c,Nrp1
+SEMA3,Secreted Signaling,Sema3c - Plxna1,Sema3c,Plxna1
+SEMA3,Secreted Signaling,Sema3c - (Nrp1+Plxna2),Sema3c,"Nrp1,Plxna2"
+SEMA3,Secreted Signaling,Sema3c - Plxna2,Sema3c,Plxna2
+SEMA3,Secreted Signaling,Sema3c - (Nrp1+Plxna3),Sema3c,"Nrp1,Plxna3"
+SEMA3,Secreted Signaling,Sema3c - Plxna3,Sema3c,Plxna3
+SEMA3,Secreted Signaling,Sema3c - (Nrp1+Plxna4),Sema3c,"Nrp1,Plxna4"
+SEMA3,Secreted Signaling,Sema3c - Plxna4,Sema3c,Plxna4
+SEMA3,Secreted Signaling,Sema3d - (Nrp1+Plxna1),Sema3d,"Nrp1,Plxna1"
+SEMA3,Secreted Signaling,Sema3d - Nrp1,Sema3d,Nrp1
+SEMA3,Secreted Signaling,Sema3d - Plxna1,Sema3d,Plxna1
+SEMA3,Secreted Signaling,Sema3d - (Nrp1+Plxna2),Sema3d,"Nrp1,Plxna2"
+SEMA3,Secreted Signaling,Sema3d - Plxna2,Sema3d,Plxna2
+SEMA3,Secreted Signaling,Sema3d - (Nrp1+Plxna3),Sema3d,"Nrp1,Plxna3"
+SEMA3,Secreted Signaling,Sema3d - Plxna3,Sema3d,Plxna3
+SEMA3,Secreted Signaling,Sema3d - (Nrp1+Plxna4),Sema3d,"Nrp1,Plxna4"
+SEMA3,Secreted Signaling,Sema3d - Plxna4,Sema3d,Plxna4
+SEMA3,Secreted Signaling,Sema3b - (Nrp2+Plxna1),Sema3b,"Nrp2,Plxna1"
+SEMA3,Secreted Signaling,Sema3b - Nrp2,Sema3b,Nrp2
+SEMA3,Secreted Signaling,Sema3b - (Nrp2+Plxna2),Sema3b,"Nrp2,Plxna2"
+SEMA3,Secreted Signaling,Sema3b - (Nrp2+Plxna3),Sema3b,"Nrp2,Plxna3"
+SEMA3,Secreted Signaling,Sema3b - (Nrp2+Plxna4),Sema3b,"Nrp2,Plxna4"
+SEMA3,Secreted Signaling,Sema3c - (Nrp2+Plxna1),Sema3c,"Nrp2,Plxna1"
+SEMA3,Secreted Signaling,Sema3c - Nrp2,Sema3c,Nrp2
+SEMA3,Secreted Signaling,Sema3c - (Nrp2+Plxna2),Sema3c,"Nrp2,Plxna2"
+SEMA3,Secreted Signaling,Sema3c - (Nrp2+Plxna3),Sema3c,"Nrp2,Plxna3"
+SEMA3,Secreted Signaling,Sema3c - (Nrp2+Plxna4),Sema3c,"Nrp2,Plxna4"
+SEMA3,Secreted Signaling,Sema3d - (Nrp2+Plxna1),Sema3d,"Nrp2,Plxna1"
+SEMA3,Secreted Signaling,Sema3d - Nrp2,Sema3d,Nrp2
+SEMA3,Secreted Signaling,Sema3d - (Nrp2+Plxna2),Sema3d,"Nrp2,Plxna2"
+SEMA3,Secreted Signaling,Sema3d - (Nrp2+Plxna3),Sema3d,"Nrp2,Plxna3"
+SEMA3,Secreted Signaling,Sema3d - (Nrp2+Plxna4),Sema3d,"Nrp2,Plxna4"
+SEMA3,Secreted Signaling,Sema3f - (Nrp2+Plxna1),Sema3f,"Nrp2,Plxna1"
+SEMA3,Secreted Signaling,Sema3f - Nrp2,Sema3f,Nrp2
+SEMA3,Secreted Signaling,Sema3f - Plxna1,Sema3f,Plxna1
+SEMA3,Secreted Signaling,Sema3f - (Nrp2+Plxna2),Sema3f,"Nrp2,Plxna2"
+SEMA3,Secreted Signaling,Sema3f - Plxna2,Sema3f,Plxna2
+SEMA3,Secreted Signaling,Sema3f - (Nrp2+Plxna3),Sema3f,"Nrp2,Plxna3"
+SEMA3,Secreted Signaling,Sema3f - Plxna3,Sema3f,Plxna3
+SEMA3,Secreted Signaling,Sema3f - (Nrp2+Plxna4),Sema3f,"Nrp2,Plxna4"
+SEMA3,Secreted Signaling,Sema3f - Plxna4,Sema3f,Plxna4
+SEMA3,Secreted Signaling,Sema3g - (Nrp2+Plxna1),Sema3g,"Nrp2,Plxna1"
+SEMA3,Secreted Signaling,Sema3g - Nrp2,Sema3g,Nrp2
+SEMA3,Secreted Signaling,Sema3g - Plxna1,Sema3g,Plxna1
+SEMA3,Secreted Signaling,Sema3g - (Nrp2+Plxna2),Sema3g,"Nrp2,Plxna2"
+SEMA3,Secreted Signaling,Sema3g - Plxna2,Sema3g,Plxna2
+SEMA3,Secreted Signaling,Sema3g - (Nrp2+Plxna3),Sema3g,"Nrp2,Plxna3"
+SEMA3,Secreted Signaling,Sema3g - Plxna3,Sema3g,Plxna3
+SEMA3,Secreted Signaling,Sema3g - (Nrp2+Plxna4),Sema3g,"Nrp2,Plxna4"
+SEMA3,Secreted Signaling,Sema3g - Plxna4,Sema3g,Plxna4
+SEMA3,Secreted Signaling,Sema3c - (Nrp1+Nrp2+Plxnd1),Sema3c,"Nrp1,Nrp2,Plxnd1"
+SEMA3,Secreted Signaling,Sema3c - Plxnd1,Sema3c,Plxnd1
+SEMA3,Secreted Signaling,Sema3e - Plxnd1,Sema3e,Plxnd1
+AGT,Secreted Signaling,Agt - Mas1,Agt,Mas1
+ANNEXIN,Secreted Signaling,Anxa1 - Fpr2,Anxa1,Fpr2
+ANNEXIN,Secreted Signaling,Anxa1 - Fpr1,Anxa1,Fpr1
+APJ,Secreted Signaling,Apela - Aplnr,Apela,Aplnr
+CRH,Secreted Signaling,Crh - Crhr1,Crh,Crhr1
+CRH,Secreted Signaling,Crh - Crhr2,Crh,Crhr2
+ENHO,Secreted Signaling,Enho - Gpr19,Enho,Gpr19
+GAS,Secreted Signaling,Gas6 - Axl,Gas6,Axl
+GAS,Secreted Signaling,Gas6 - Mertk,Gas6,Mertk
+GAS,Secreted Signaling,Gas6 - Tyro3,Gas6,Tyro3
+GCG,Secreted Signaling,Gcg - Gcgr,Gcg,Gcgr
+GCG,Secreted Signaling,Gcg - Glp1r,Gcg,Glp1r
+GCG,Secreted Signaling,Gcg - Glp2r,Gcg,Glp2r
+GH,Secreted Signaling,Gh - Prlr,Gh,Prlr
+GHRH,Secreted Signaling,Ghrh - Vipr1,Ghrh,Vipr1
+GHRH,Secreted Signaling,Ghrh - Vipr2,Ghrh,Vipr2
+GHRH,Secreted Signaling,Ghrh - Ghsr,Ghrh,Ghsr
+GHRH,Secreted Signaling,Ghrh - Ghrhr,Ghrh,Ghrhr
+GNRH,Secreted Signaling,Gnrh1 - Gnrhr,Gnrh1,Gnrhr
+GRN,Secreted Signaling,Grn - Sort1,Grn,Sort1
+GUCA,Secreted Signaling,Guca2a - Gucy2c,Guca2a,Gucy2c
+GUCA,Secreted Signaling,Guca2b - Gucy2c,Guca2b,Gucy2c
+RLN,Secreted Signaling,Insl3 - Rxfp2,Insl3,Rxfp2
+RLN,Secreted Signaling,Insl3 - Rxfp1,Insl3,Rxfp1
+RLN,Secreted Signaling,Insl3 - Rxfp4,Insl3,Rxfp4
+RLN,Secreted Signaling,Insl3 - Rxfp3,Insl3,Rxfp3
+RLN,Secreted Signaling,Insl5 - Rxfp4,Insl5,Rxfp4
+RLN,Secreted Signaling,Insl5 - Rxfp3,Insl5,Rxfp3
+RLN,Secreted Signaling,Insl5 - Rxfp2,Insl5,Rxfp2
+RLN,Secreted Signaling,Insl5 - Rxfp1,Insl5,Rxfp1
+LEP,Secreted Signaling,Lep - Lepr,Lep,Lepr
+GALECTIN,Secreted Signaling,Lgals9 - Ptprc,Lgals9,Ptprc
+GALECTIN,Secreted Signaling,Lgals9 - Ighm,Lgals9,Ighm
+NPS,Secreted Signaling,Nps - Npsr1,Nps,Npsr1
+NPVF,Secreted Signaling,Npvf - Npffr1,Npvf,Npffr1
+NPVF,Secreted Signaling,Npvf - Npffr2,Npvf,Npffr2
+OSTN,Secreted Signaling,Ostn - Npr3,Ostn,Npr3
+PMCH,Secreted Signaling,Pmch - Mertk,Pmch,Mertk
+PROS,Secreted Signaling,Pros1 - Axl,Pros1,Axl
+PROS,Secreted Signaling,Pros1 - Tyro3,Pros1,Tyro3
+PSAP,Secreted Signaling,Psap - Gpr37l1,Psap,Gpr37l1
+PSAP,Secreted Signaling,Psap - Gpr37,Psap,Gpr37
+PTH,Secreted Signaling,Pth - Pth1r,Pth,Pth1r
+PTH,Secreted Signaling,Pth - Pth2r,Pth,Pth2r
+PTH,Secreted Signaling,Pth2 - Pth1r,Pth2,Pth1r
+PTH,Secreted Signaling,Pth2 - Pth2r,Pth2,Pth2r
+PTH,Secreted Signaling,Pthlh - Pth1r,Pthlh,Pth1r
+QRFP,Secreted Signaling,Qrfp - Qrfpr,Qrfp,Qrfpr
+CHEMERIN,Secreted Signaling,Rarres2 - Cmklr2,Rarres2,Cmklr2
+CHEMERIN,Secreted Signaling,Rarres2 - Cmklr1,Rarres2,Cmklr1
+RLN,Secreted Signaling,Rln1 - Rxfp2,Rln1,Rxfp2
+RLN,Secreted Signaling,Rln1 - Rxfp1,Rln1,Rxfp1
+RLN,Secreted Signaling,Rln1 - Rxfp3,Rln1,Rxfp3
+RLN,Secreted Signaling,Rln1 - Rxfp4,Rln1,Rxfp4
+RLN,Secreted Signaling,Rln3 - Rxfp3,Rln3,Rxfp3
+RLN,Secreted Signaling,Rln3 - Rxfp1,Rln3,Rxfp1
+RLN,Secreted Signaling,Rln3 - Rxfp4,Rln3,Rxfp4
+RLN,Secreted Signaling,Rln3 - Rxfp2,Rln3,Rxfp2
+SAA,Secreted Signaling,Saa2 - Fpr2,Saa2,Fpr2
+UGRP1,Secreted Signaling,Scgb3a2 - Marco,Scgb3a2,Marco
+SCT,Secreted Signaling,Sct - Sctr,Sct,Sctr
+SLURP,Secreted Signaling,Slurp1 - Chrnb1,Slurp1,Chrnb1
+SLURP,Secreted Signaling,Slurp1 - Chrnb2,Slurp1,Chrnb2
+SLURP,Secreted Signaling,Slurp1 - Chrnb3,Slurp1,Chrnb3
+SLURP,Secreted Signaling,Slurp1 - Chrnb4,Slurp1,Chrnb4
+SLURP,Secreted Signaling,Slurp1 - Chrna1,Slurp1,Chrna1
+SLURP,Secreted Signaling,Slurp1 - Chrna2,Slurp1,Chrna2
+SLURP,Secreted Signaling,Slurp1 - Chrna3,Slurp1,Chrna3
+SLURP,Secreted Signaling,Slurp1 - Chrna4,Slurp1,Chrna4
+SLURP,Secreted Signaling,Slurp1 - Chrna5,Slurp1,Chrna5
+SLURP,Secreted Signaling,Slurp1 - Chrna6,Slurp1,Chrna6
+SLURP,Secreted Signaling,Slurp1 - Chrna9,Slurp1,Chrna9
+SLURP,Secreted Signaling,Slurp1 - Chrna10,Slurp1,Chrna10
+SLURP,Secreted Signaling,Slurp1 - Chrnd,Slurp1,Chrnd
+SLURP,Secreted Signaling,Slurp1 - Chrne,Slurp1,Chrne
+SLURP,Secreted Signaling,Slurp1 - Chrng,Slurp1,Chrng
+SLURP,Secreted Signaling,Slurp1 - Chrna7,Slurp1,Chrna7
+SLURP,Secreted Signaling,Slurp2 - Chrnb1,Slurp2,Chrnb1
+SLURP,Secreted Signaling,Slurp2 - Chrnb2,Slurp2,Chrnb2
+SLURP,Secreted Signaling,Slurp2 - Chrnb3,Slurp2,Chrnb3
+SLURP,Secreted Signaling,Slurp2 - Chrnb4,Slurp2,Chrnb4
+SLURP,Secreted Signaling,Slurp2 - Chrna1,Slurp2,Chrna1
+SLURP,Secreted Signaling,Slurp2 - Chrna2,Slurp2,Chrna2
+SLURP,Secreted Signaling,Slurp2 - Chrna3,Slurp2,Chrna3
+SLURP,Secreted Signaling,Slurp2 - Chrna4,Slurp2,Chrna4
+SLURP,Secreted Signaling,Slurp2 - Chrna5,Slurp2,Chrna5
+SLURP,Secreted Signaling,Slurp2 - Chrna6,Slurp2,Chrna6
+SLURP,Secreted Signaling,Slurp2 - Chrna7,Slurp2,Chrna7
+SLURP,Secreted Signaling,Slurp2 - Chrna9,Slurp2,Chrna9
+SLURP,Secreted Signaling,Slurp2 - Chrna10,Slurp2,Chrna10
+SLURP,Secreted Signaling,Slurp2 - Chrnd,Slurp2,Chrnd
+SLURP,Secreted Signaling,Slurp2 - Chrne,Slurp2,Chrne
+SLURP,Secreted Signaling,Slurp2 - Chrng,Slurp2,Chrng
+BTLA,Secreted Signaling,Btla - Tnfrsf14,Btla,Tnfrsf14
+TRH,Secreted Signaling,Trh - Trhr,Trh,Trhr
+TRH,Secreted Signaling,Trh - Trhr2,Trh,Trhr2
+UCN,Secreted Signaling,Ucn - Crhr1,Ucn,Crhr1
+UCN,Secreted Signaling,Ucn - Crhr2,Ucn,Crhr2
+UCN,Secreted Signaling,Ucn2 - Crhr1,Ucn2,Crhr1
+UCN,Secreted Signaling,Ucn2 - Crhr2,Ucn2,Crhr2
+UCN,Secreted Signaling,Ucn3 - Crhr1,Ucn3,Crhr1
+UCN,Secreted Signaling,Ucn3 - Crhr2,Ucn3,Crhr2
+UROTENSIN,Secreted Signaling,Uts2b - Uts2r,Uts2b,Uts2r
+UROTENSIN,Secreted Signaling,Uts2b - Sstr5,Uts2b,Sstr5
+BAG,Secreted Signaling,Bag6 - Ncr3-ps,Bag6,Ncr3-ps
+GALECTIN,Secreted Signaling,Lgals9 - Havcr2,Lgals9,Havcr2
+GALECTIN,Secreted Signaling,Lgals9 - Cd44,Lgals9,Cd44
+COLLAGEN,ECM-Receptor,Col1a1 - (Itga1+Itgb1),Col1a1,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a1 - Itga1,Col1a1,Itga1
+COLLAGEN,ECM-Receptor,Col1a1 - Itgb1,Col1a1,Itgb1
+COLLAGEN,ECM-Receptor,Col1a2 - (Itga1+Itgb1),Col1a2,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a2 - Itga1,Col1a2,Itga1
+COLLAGEN,ECM-Receptor,Col1a2 - Itgb1,Col1a2,Itgb1
+COLLAGEN,ECM-Receptor,Col2a1 - (Itga1+Itgb1),Col2a1,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col2a1 - Itga1,Col2a1,Itga1
+COLLAGEN,ECM-Receptor,Col2a1 - Itgb1,Col2a1,Itgb1
+COLLAGEN,ECM-Receptor,Col4a1 - (Itga1+Itgb1),Col4a1,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a1 - Itga1,Col4a1,Itga1
+COLLAGEN,ECM-Receptor,Col4a1 - Itgb1,Col4a1,Itgb1
+COLLAGEN,ECM-Receptor,Col4a2 - (Itga1+Itgb1),Col4a2,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a2 - Itga1,Col4a2,Itga1
+COLLAGEN,ECM-Receptor,Col4a2 - Itgb1,Col4a2,Itgb1
+COLLAGEN,ECM-Receptor,Col4a3 - (Itga1+Itgb1),Col4a3,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a3 - Itga1,Col4a3,Itga1
+COLLAGEN,ECM-Receptor,Col4a3 - Itgb1,Col4a3,Itgb1
+COLLAGEN,ECM-Receptor,Col4a4 - (Itga1+Itgb1),Col4a4,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a4 - Itga1,Col4a4,Itga1
+COLLAGEN,ECM-Receptor,Col4a4 - Itgb1,Col4a4,Itgb1
+COLLAGEN,ECM-Receptor,Col4a5 - (Itga1+Itgb1),Col4a5,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a5 - Itga1,Col4a5,Itga1
+COLLAGEN,ECM-Receptor,Col4a5 - Itgb1,Col4a5,Itgb1
+COLLAGEN,ECM-Receptor,Col4a6 - (Itga1+Itgb1),Col4a6,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a6 - Itga1,Col4a6,Itga1
+COLLAGEN,ECM-Receptor,Col4a6 - Itgb1,Col4a6,Itgb1
+COLLAGEN,ECM-Receptor,Col6a1 - (Itga1+Itgb1),Col6a1,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a1 - Itga1,Col6a1,Itga1
+COLLAGEN,ECM-Receptor,Col6a1 - Itgb1,Col6a1,Itgb1
+COLLAGEN,ECM-Receptor,Col6a2 - (Itga1+Itgb1),Col6a2,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a2 - Itga1,Col6a2,Itga1
+COLLAGEN,ECM-Receptor,Col6a2 - Itgb1,Col6a2,Itgb1
+COLLAGEN,ECM-Receptor,Col6a3 - (Itga1+Itgb1),Col6a3,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a3 - Itga1,Col6a3,Itga1
+COLLAGEN,ECM-Receptor,Col6a3 - Itgb1,Col6a3,Itgb1
+COLLAGEN,ECM-Receptor,Col6a4 - (Itga1+Itgb1),Col6a4,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a4 - Itga1,Col6a4,Itga1
+COLLAGEN,ECM-Receptor,Col6a4 - Itgb1,Col6a4,Itgb1
+COLLAGEN,ECM-Receptor,Col6a5 - (Itga1+Itgb1),Col6a5,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a5 - Itga1,Col6a5,Itga1
+COLLAGEN,ECM-Receptor,Col6a5 - Itgb1,Col6a5,Itgb1
+COLLAGEN,ECM-Receptor,Col6a6 - (Itga1+Itgb1),Col6a6,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a6 - Itga1,Col6a6,Itga1
+COLLAGEN,ECM-Receptor,Col6a6 - Itgb1,Col6a6,Itgb1
+COLLAGEN,ECM-Receptor,Col9a1 - (Itga1+Itgb1),Col9a1,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a1 - Itga1,Col9a1,Itga1
+COLLAGEN,ECM-Receptor,Col9a1 - Itgb1,Col9a1,Itgb1
+COLLAGEN,ECM-Receptor,Col9a2 - (Itga1+Itgb1),Col9a2,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a2 - Itga1,Col9a2,Itga1
+COLLAGEN,ECM-Receptor,Col9a2 - Itgb1,Col9a2,Itgb1
+COLLAGEN,ECM-Receptor,Col9a3 - (Itga1+Itgb1),Col9a3,"Itga1,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a3 - Itga1,Col9a3,Itga1
+COLLAGEN,ECM-Receptor,Col9a3 - Itgb1,Col9a3,Itgb1
+COLLAGEN,ECM-Receptor,Col1a1 - (Itga2+Itgb1),Col1a1,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a1 - Itga2,Col1a1,Itga2
+COLLAGEN,ECM-Receptor,Col1a2 - (Itga2+Itgb1),Col1a2,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a2 - Itga2,Col1a2,Itga2
+COLLAGEN,ECM-Receptor,Col2a1 - (Itga2+Itgb1),Col2a1,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col2a1 - Itga2,Col2a1,Itga2
+COLLAGEN,ECM-Receptor,Col4a1 - (Itga2+Itgb1),Col4a1,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a1 - Itga2,Col4a1,Itga2
+COLLAGEN,ECM-Receptor,Col4a2 - (Itga2+Itgb1),Col4a2,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a2 - Itga2,Col4a2,Itga2
+COLLAGEN,ECM-Receptor,Col4a3 - (Itga2+Itgb1),Col4a3,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a3 - Itga2,Col4a3,Itga2
+COLLAGEN,ECM-Receptor,Col4a4 - (Itga2+Itgb1),Col4a4,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a4 - Itga2,Col4a4,Itga2
+COLLAGEN,ECM-Receptor,Col4a5 - (Itga2+Itgb1),Col4a5,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a5 - Itga2,Col4a5,Itga2
+COLLAGEN,ECM-Receptor,Col4a6 - (Itga2+Itgb1),Col4a6,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a6 - Itga2,Col4a6,Itga2
+COLLAGEN,ECM-Receptor,Col6a1 - (Itga2+Itgb1),Col6a1,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a1 - Itga2,Col6a1,Itga2
+COLLAGEN,ECM-Receptor,Col6a2 - (Itga2+Itgb1),Col6a2,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a2 - Itga2,Col6a2,Itga2
+COLLAGEN,ECM-Receptor,Col6a3 - (Itga2+Itgb1),Col6a3,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a3 - Itga2,Col6a3,Itga2
+COLLAGEN,ECM-Receptor,Col6a4 - (Itga2+Itgb1),Col6a4,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a4 - Itga2,Col6a4,Itga2
+COLLAGEN,ECM-Receptor,Col6a5 - (Itga2+Itgb1),Col6a5,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a5 - Itga2,Col6a5,Itga2
+COLLAGEN,ECM-Receptor,Col6a6 - (Itga2+Itgb1),Col6a6,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a6 - Itga2,Col6a6,Itga2
+COLLAGEN,ECM-Receptor,Col9a1 - (Itga2+Itgb1),Col9a1,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a1 - Itga2,Col9a1,Itga2
+COLLAGEN,ECM-Receptor,Col9a2 - (Itga2+Itgb1),Col9a2,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a2 - Itga2,Col9a2,Itga2
+COLLAGEN,ECM-Receptor,Col9a3 - (Itga2+Itgb1),Col9a3,"Itga2,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a3 - Itga2,Col9a3,Itga2
+FN1,ECM-Receptor,Fn1 - (Itga3+Itgb1),Fn1,"Itga3,Itgb1"
+FN1,ECM-Receptor,Fn1 - Itga3,Fn1,Itga3
+FN1,ECM-Receptor,Fn1 - Itgb1,Fn1,Itgb1
+FN1,ECM-Receptor,Fn1 - (Itga4+Itgb1),Fn1,"Itga4,Itgb1"
+FN1,ECM-Receptor,Fn1 - Itga4,Fn1,Itga4
+FN1,ECM-Receptor,Fn1 - (Itga5+Itgb1),Fn1,"Itga5,Itgb1"
+FN1,ECM-Receptor,Fn1 - Itga5,Fn1,Itga5
+FN1,ECM-Receptor,Fn1 - (Itga8+Itgb1),Fn1,"Itga8,Itgb1"
+FN1,ECM-Receptor,Fn1 - Itga8,Fn1,Itga8
+LAMININ,ECM-Receptor,Lama1 - (Itga1+Itgb1),Lama1,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lama1 - Itga1,Lama1,Itga1
+LAMININ,ECM-Receptor,Lama1 - Itgb1,Lama1,Itgb1
+LAMININ,ECM-Receptor,Lama2 - (Itga1+Itgb1),Lama2,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lama2 - Itga1,Lama2,Itga1
+LAMININ,ECM-Receptor,Lama2 - Itgb1,Lama2,Itgb1
+LAMININ,ECM-Receptor,Lama3 - (Itga1+Itgb1),Lama3,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lama3 - Itga1,Lama3,Itga1
+LAMININ,ECM-Receptor,Lama3 - Itgb1,Lama3,Itgb1
+LAMININ,ECM-Receptor,Lama4 - (Itga1+Itgb1),Lama4,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lama4 - Itga1,Lama4,Itga1
+LAMININ,ECM-Receptor,Lama4 - Itgb1,Lama4,Itgb1
+LAMININ,ECM-Receptor,Lama5 - (Itga1+Itgb1),Lama5,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lama5 - Itga1,Lama5,Itga1
+LAMININ,ECM-Receptor,Lama5 - Itgb1,Lama5,Itgb1
+LAMININ,ECM-Receptor,Lamb1 - (Itga1+Itgb1),Lamb1,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lamb1 - Itga1,Lamb1,Itga1
+LAMININ,ECM-Receptor,Lamb1 - Itgb1,Lamb1,Itgb1
+LAMININ,ECM-Receptor,Lamb2 - (Itga1+Itgb1),Lamb2,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lamb2 - Itga1,Lamb2,Itga1
+LAMININ,ECM-Receptor,Lamb2 - Itgb1,Lamb2,Itgb1
+LAMININ,ECM-Receptor,Lamb3 - (Itga1+Itgb1),Lamb3,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lamb3 - Itga1,Lamb3,Itga1
+LAMININ,ECM-Receptor,Lamb3 - Itgb1,Lamb3,Itgb1
+LAMININ,ECM-Receptor,Lamc1 - (Itga1+Itgb1),Lamc1,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lamc1 - Itga1,Lamc1,Itga1
+LAMININ,ECM-Receptor,Lamc1 - Itgb1,Lamc1,Itgb1
+LAMININ,ECM-Receptor,Lamc2 - (Itga1+Itgb1),Lamc2,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lamc2 - Itga1,Lamc2,Itga1
+LAMININ,ECM-Receptor,Lamc2 - Itgb1,Lamc2,Itgb1
+LAMININ,ECM-Receptor,Lamc3 - (Itga1+Itgb1),Lamc3,"Itga1,Itgb1"
+LAMININ,ECM-Receptor,Lamc3 - Itga1,Lamc3,Itga1
+LAMININ,ECM-Receptor,Lamc3 - Itgb1,Lamc3,Itgb1
+LAMININ,ECM-Receptor,Lama1 - (Itga2+Itgb1),Lama1,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lama1 - Itga2,Lama1,Itga2
+LAMININ,ECM-Receptor,Lama2 - (Itga2+Itgb1),Lama2,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lama2 - Itga2,Lama2,Itga2
+LAMININ,ECM-Receptor,Lama3 - (Itga2+Itgb1),Lama3,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lama3 - Itga2,Lama3,Itga2
+LAMININ,ECM-Receptor,Lama4 - (Itga2+Itgb1),Lama4,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lama4 - Itga2,Lama4,Itga2
+LAMININ,ECM-Receptor,Lama5 - (Itga2+Itgb1),Lama5,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lama5 - Itga2,Lama5,Itga2
+LAMININ,ECM-Receptor,Lamb1 - (Itga2+Itgb1),Lamb1,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lamb1 - Itga2,Lamb1,Itga2
+LAMININ,ECM-Receptor,Lamb2 - (Itga2+Itgb1),Lamb2,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lamb2 - Itga2,Lamb2,Itga2
+LAMININ,ECM-Receptor,Lamb3 - (Itga2+Itgb1),Lamb3,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lamb3 - Itga2,Lamb3,Itga2
+LAMININ,ECM-Receptor,Lamc1 - (Itga2+Itgb1),Lamc1,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lamc1 - Itga2,Lamc1,Itga2
+LAMININ,ECM-Receptor,Lamc2 - (Itga2+Itgb1),Lamc2,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lamc2 - Itga2,Lamc2,Itga2
+LAMININ,ECM-Receptor,Lamc3 - (Itga2+Itgb1),Lamc3,"Itga2,Itgb1"
+LAMININ,ECM-Receptor,Lamc3 - Itga2,Lamc3,Itga2
+CHAD,ECM-Receptor,Chad - (Itga2+Itgb1),Chad,"Itga2,Itgb1"
+CHAD,ECM-Receptor,Chad - Itga2,Chad,Itga2
+CHAD,ECM-Receptor,Chad - Itgb1,Chad,Itgb1
+LAMININ,ECM-Receptor,Lama1 - (Itga3+Itgb1),Lama1,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lama1 - Itga3,Lama1,Itga3
+LAMININ,ECM-Receptor,Lama2 - (Itga3+Itgb1),Lama2,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lama2 - Itga3,Lama2,Itga3
+LAMININ,ECM-Receptor,Lama3 - (Itga3+Itgb1),Lama3,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lama3 - Itga3,Lama3,Itga3
+LAMININ,ECM-Receptor,Lama4 - (Itga3+Itgb1),Lama4,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lama4 - Itga3,Lama4,Itga3
+LAMININ,ECM-Receptor,Lama5 - (Itga3+Itgb1),Lama5,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lama5 - Itga3,Lama5,Itga3
+LAMININ,ECM-Receptor,Lamb1 - (Itga3+Itgb1),Lamb1,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lamb1 - Itga3,Lamb1,Itga3
+LAMININ,ECM-Receptor,Lamb2 - (Itga3+Itgb1),Lamb2,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lamb2 - Itga3,Lamb2,Itga3
+LAMININ,ECM-Receptor,Lamb3 - (Itga3+Itgb1),Lamb3,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lamb3 - Itga3,Lamb3,Itga3
+LAMININ,ECM-Receptor,Lamc1 - (Itga3+Itgb1),Lamc1,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lamc1 - Itga3,Lamc1,Itga3
+LAMININ,ECM-Receptor,Lamc2 - (Itga3+Itgb1),Lamc2,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lamc2 - Itga3,Lamc2,Itga3
+LAMININ,ECM-Receptor,Lamc3 - (Itga3+Itgb1),Lamc3,"Itga3,Itgb1"
+LAMININ,ECM-Receptor,Lamc3 - Itga3,Lamc3,Itga3
+RELN,ECM-Receptor,Reln - (Itga3+Itgb1),Reln,"Itga3,Itgb1"
+RELN,ECM-Receptor,Reln - Itga3,Reln,Itga3
+RELN,ECM-Receptor,Reln - Itgb1,Reln,Itgb1
+THBS,ECM-Receptor,Thbs1 - (Itga3+Itgb1),Thbs1,"Itga3,Itgb1"
+THBS,ECM-Receptor,Thbs1 - Itga3,Thbs1,Itga3
+THBS,ECM-Receptor,Thbs1 - Itgb1,Thbs1,Itgb1
+THBS,ECM-Receptor,Thbs2 - (Itga3+Itgb1),Thbs2,"Itga3,Itgb1"
+THBS,ECM-Receptor,Thbs2 - Itga3,Thbs2,Itga3
+THBS,ECM-Receptor,Thbs2 - Itgb1,Thbs2,Itgb1
+THBS,ECM-Receptor,Thbs3 - (Itga3+Itgb1),Thbs3,"Itga3,Itgb1"
+THBS,ECM-Receptor,Thbs3 - Itga3,Thbs3,Itga3
+THBS,ECM-Receptor,Thbs3 - Itgb1,Thbs3,Itgb1
+THBS,ECM-Receptor,Thbs4 - (Itga3+Itgb1),Thbs4,"Itga3,Itgb1"
+THBS,ECM-Receptor,Thbs4 - Itga3,Thbs4,Itga3
+THBS,ECM-Receptor,Thbs4 - Itgb1,Thbs4,Itgb1
+THBS,ECM-Receptor,Comp - (Itga3+Itgb1),Comp,"Itga3,Itgb1"
+THBS,ECM-Receptor,Comp - Itga3,Comp,Itga3
+THBS,ECM-Receptor,Comp - Itgb1,Comp,Itgb1
+COLLAGEN,ECM-Receptor,Col1a1 - (Itga3+Itgb1),Col1a1,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a1 - Itga3,Col1a1,Itga3
+COLLAGEN,ECM-Receptor,Col1a2 - (Itga3+Itgb1),Col1a2,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a2 - Itga3,Col1a2,Itga3
+COLLAGEN,ECM-Receptor,Col2a1 - (Itga3+Itgb1),Col2a1,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col2a1 - Itga3,Col2a1,Itga3
+COLLAGEN,ECM-Receptor,Col4a1 - (Itga3+Itgb1),Col4a1,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a1 - Itga3,Col4a1,Itga3
+COLLAGEN,ECM-Receptor,Col4a2 - (Itga3+Itgb1),Col4a2,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a2 - Itga3,Col4a2,Itga3
+COLLAGEN,ECM-Receptor,Col4a3 - (Itga3+Itgb1),Col4a3,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a3 - Itga3,Col4a3,Itga3
+COLLAGEN,ECM-Receptor,Col4a4 - (Itga3+Itgb1),Col4a4,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a4 - Itga3,Col4a4,Itga3
+COLLAGEN,ECM-Receptor,Col4a5 - (Itga3+Itgb1),Col4a5,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a5 - Itga3,Col4a5,Itga3
+COLLAGEN,ECM-Receptor,Col4a6 - (Itga3+Itgb1),Col4a6,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a6 - Itga3,Col4a6,Itga3
+COLLAGEN,ECM-Receptor,Col6a1 - (Itga3+Itgb1),Col6a1,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a1 - Itga3,Col6a1,Itga3
+COLLAGEN,ECM-Receptor,Col6a2 - (Itga3+Itgb1),Col6a2,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a2 - Itga3,Col6a2,Itga3
+COLLAGEN,ECM-Receptor,Col6a3 - (Itga3+Itgb1),Col6a3,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a3 - Itga3,Col6a3,Itga3
+COLLAGEN,ECM-Receptor,Col6a4 - (Itga3+Itgb1),Col6a4,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a4 - Itga3,Col6a4,Itga3
+COLLAGEN,ECM-Receptor,Col6a5 - (Itga3+Itgb1),Col6a5,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a5 - Itga3,Col6a5,Itga3
+COLLAGEN,ECM-Receptor,Col6a6 - (Itga3+Itgb1),Col6a6,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a6 - Itga3,Col6a6,Itga3
+COLLAGEN,ECM-Receptor,Col9a1 - (Itga3+Itgb1),Col9a1,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a1 - Itga3,Col9a1,Itga3
+COLLAGEN,ECM-Receptor,Col9a2 - (Itga3+Itgb1),Col9a2,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a2 - Itga3,Col9a2,Itga3
+COLLAGEN,ECM-Receptor,Col9a3 - (Itga3+Itgb1),Col9a3,"Itga3,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a3 - Itga3,Col9a3,Itga3
+LAMININ,ECM-Receptor,Lama1 - (Itga6+Itgb1),Lama1,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lama1 - Itga6,Lama1,Itga6
+LAMININ,ECM-Receptor,Lama2 - (Itga6+Itgb1),Lama2,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lama2 - Itga6,Lama2,Itga6
+LAMININ,ECM-Receptor,Lama3 - (Itga6+Itgb1),Lama3,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lama3 - Itga6,Lama3,Itga6
+LAMININ,ECM-Receptor,Lama4 - (Itga6+Itgb1),Lama4,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lama4 - Itga6,Lama4,Itga6
+LAMININ,ECM-Receptor,Lama5 - (Itga6+Itgb1),Lama5,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lama5 - Itga6,Lama5,Itga6
+LAMININ,ECM-Receptor,Lamb1 - (Itga6+Itgb1),Lamb1,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lamb1 - Itga6,Lamb1,Itga6
+LAMININ,ECM-Receptor,Lamb2 - (Itga6+Itgb1),Lamb2,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lamb2 - Itga6,Lamb2,Itga6
+LAMININ,ECM-Receptor,Lamb3 - (Itga6+Itgb1),Lamb3,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lamb3 - Itga6,Lamb3,Itga6
+LAMININ,ECM-Receptor,Lamc1 - (Itga6+Itgb1),Lamc1,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lamc1 - Itga6,Lamc1,Itga6
+LAMININ,ECM-Receptor,Lamc2 - (Itga6+Itgb1),Lamc2,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lamc2 - Itga6,Lamc2,Itga6
+LAMININ,ECM-Receptor,Lamc3 - (Itga6+Itgb1),Lamc3,"Itga6,Itgb1"
+LAMININ,ECM-Receptor,Lamc3 - Itga6,Lamc3,Itga6
+LAMININ,ECM-Receptor,Lama1 - (Itga7+Itgb1),Lama1,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lama1 - Itga7,Lama1,Itga7
+LAMININ,ECM-Receptor,Lama2 - (Itga7+Itgb1),Lama2,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lama2 - Itga7,Lama2,Itga7
+LAMININ,ECM-Receptor,Lama3 - (Itga7+Itgb1),Lama3,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lama3 - Itga7,Lama3,Itga7
+LAMININ,ECM-Receptor,Lama4 - (Itga7+Itgb1),Lama4,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lama4 - Itga7,Lama4,Itga7
+LAMININ,ECM-Receptor,Lama5 - (Itga7+Itgb1),Lama5,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lama5 - Itga7,Lama5,Itga7
+LAMININ,ECM-Receptor,Lamb1 - (Itga7+Itgb1),Lamb1,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lamb1 - Itga7,Lamb1,Itga7
+LAMININ,ECM-Receptor,Lamb2 - (Itga7+Itgb1),Lamb2,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lamb2 - Itga7,Lamb2,Itga7
+LAMININ,ECM-Receptor,Lamb3 - (Itga7+Itgb1),Lamb3,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lamb3 - Itga7,Lamb3,Itga7
+LAMININ,ECM-Receptor,Lamc1 - (Itga7+Itgb1),Lamc1,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lamc1 - Itga7,Lamc1,Itga7
+LAMININ,ECM-Receptor,Lamc2 - (Itga7+Itgb1),Lamc2,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lamc2 - Itga7,Lamc2,Itga7
+LAMININ,ECM-Receptor,Lamc3 - (Itga7+Itgb1),Lamc3,"Itga7,Itgb1"
+LAMININ,ECM-Receptor,Lamc3 - Itga7,Lamc3,Itga7
+VTN,ECM-Receptor,Vtn - (Itga8+Itgb1),Vtn,"Itga8,Itgb1"
+VTN,ECM-Receptor,Vtn - Itga8,Vtn,Itga8
+VTN,ECM-Receptor,Vtn - Itgb1,Vtn,Itgb1
+TENASCIN,ECM-Receptor,Tnc - (Itga8+Itgb1),Tnc,"Itga8,Itgb1"
+TENASCIN,ECM-Receptor,Tnc - Itga8,Tnc,Itga8
+TENASCIN,ECM-Receptor,Tnc - Itgb1,Tnc,Itgb1
+TENASCIN,ECM-Receptor,Tnr - (Itga8+Itgb1),Tnr,"Itga8,Itgb1"
+TENASCIN,ECM-Receptor,Tnr - Itga8,Tnr,Itga8
+TENASCIN,ECM-Receptor,Tnr - Itgb1,Tnr,Itgb1
+TENASCIN,ECM-Receptor,Tnn - (Itga8+Itgb1),Tnn,"Itga8,Itgb1"
+TENASCIN,ECM-Receptor,Tnn - Itga8,Tnn,Itga8
+TENASCIN,ECM-Receptor,Tnn - Itgb1,Tnn,Itgb1
+TENASCIN,ECM-Receptor,Tnxb - (Itga8+Itgb1),Tnxb,"Itga8,Itgb1"
+TENASCIN,ECM-Receptor,Tnxb - Itga8,Tnxb,Itga8
+TENASCIN,ECM-Receptor,Tnxb - Itgb1,Tnxb,Itgb1
+NPNT,ECM-Receptor,"Npnt, Fras1, Frem1 - (Itga8+Itgb1)","Npnt, Fras1, Frem1","Itga8,Itgb1"
+NPNT,ECM-Receptor,"Npnt, Fras1, Frem1 - Itga8","Npnt, Fras1, Frem1",Itga8
+NPNT,ECM-Receptor,"Npnt, Fras1, Frem1 - Itgb1","Npnt, Fras1, Frem1",Itgb1
+NPNT,ECM-Receptor,"Npnt, Fras1, Frem2 - (Itga8+Itgb1)","Npnt, Fras1, Frem2","Itga8,Itgb1"
+NPNT,ECM-Receptor,"Npnt, Fras1, Frem2 - Itga8","Npnt, Fras1, Frem2",Itga8
+NPNT,ECM-Receptor,"Npnt, Fras1, Frem2 - Itgb1","Npnt, Fras1, Frem2",Itgb1
+TENASCIN,ECM-Receptor,Tnc - (Itga9+Itgb1),Tnc,"Itga9,Itgb1"
+TENASCIN,ECM-Receptor,Tnc - Itga9,Tnc,Itga9
+TENASCIN,ECM-Receptor,Tnr - (Itga9+Itgb1),Tnr,"Itga9,Itgb1"
+TENASCIN,ECM-Receptor,Tnr - Itga9,Tnr,Itga9
+TENASCIN,ECM-Receptor,Tnn - (Itga9+Itgb1),Tnn,"Itga9,Itgb1"
+TENASCIN,ECM-Receptor,Tnn - Itga9,Tnn,Itga9
+TENASCIN,ECM-Receptor,Tnxb - (Itga9+Itgb1),Tnxb,"Itga9,Itgb1"
+TENASCIN,ECM-Receptor,Tnxb - Itga9,Tnxb,Itga9
+COLLAGEN,ECM-Receptor,Col1a1 - (Itga9+Itgb1),Col1a1,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a1 - Itga9,Col1a1,Itga9
+COLLAGEN,ECM-Receptor,Col1a2 - (Itga9+Itgb1),Col1a2,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a2 - Itga9,Col1a2,Itga9
+COLLAGEN,ECM-Receptor,Col2a1 - (Itga9+Itgb1),Col2a1,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col2a1 - Itga9,Col2a1,Itga9
+COLLAGEN,ECM-Receptor,Col4a1 - (Itga9+Itgb1),Col4a1,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a1 - Itga9,Col4a1,Itga9
+COLLAGEN,ECM-Receptor,Col4a2 - (Itga9+Itgb1),Col4a2,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a2 - Itga9,Col4a2,Itga9
+COLLAGEN,ECM-Receptor,Col4a3 - (Itga9+Itgb1),Col4a3,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a3 - Itga9,Col4a3,Itga9
+COLLAGEN,ECM-Receptor,Col4a4 - (Itga9+Itgb1),Col4a4,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a4 - Itga9,Col4a4,Itga9
+COLLAGEN,ECM-Receptor,Col4a5 - (Itga9+Itgb1),Col4a5,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a5 - Itga9,Col4a5,Itga9
+COLLAGEN,ECM-Receptor,Col4a6 - (Itga9+Itgb1),Col4a6,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a6 - Itga9,Col4a6,Itga9
+COLLAGEN,ECM-Receptor,Col6a1 - (Itga9+Itgb1),Col6a1,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a1 - Itga9,Col6a1,Itga9
+COLLAGEN,ECM-Receptor,Col6a2 - (Itga9+Itgb1),Col6a2,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a2 - Itga9,Col6a2,Itga9
+COLLAGEN,ECM-Receptor,Col6a3 - (Itga9+Itgb1),Col6a3,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a3 - Itga9,Col6a3,Itga9
+COLLAGEN,ECM-Receptor,Col6a4 - (Itga9+Itgb1),Col6a4,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a4 - Itga9,Col6a4,Itga9
+COLLAGEN,ECM-Receptor,Col6a5 - (Itga9+Itgb1),Col6a5,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a5 - Itga9,Col6a5,Itga9
+COLLAGEN,ECM-Receptor,Col6a6 - (Itga9+Itgb1),Col6a6,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a6 - Itga9,Col6a6,Itga9
+COLLAGEN,ECM-Receptor,Col9a1 - (Itga9+Itgb1),Col9a1,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a1 - Itga9,Col9a1,Itga9
+COLLAGEN,ECM-Receptor,Col9a2 - (Itga9+Itgb1),Col9a2,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a2 - Itga9,Col9a2,Itga9
+COLLAGEN,ECM-Receptor,Col9a3 - (Itga9+Itgb1),Col9a3,"Itga9,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a3 - Itga9,Col9a3,Itga9
+LAMININ,ECM-Receptor,Lama1 - (Itga9+Itgb1),Lama1,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lama1 - Itga9,Lama1,Itga9
+LAMININ,ECM-Receptor,Lama2 - (Itga9+Itgb1),Lama2,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lama2 - Itga9,Lama2,Itga9
+LAMININ,ECM-Receptor,Lama3 - (Itga9+Itgb1),Lama3,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lama3 - Itga9,Lama3,Itga9
+LAMININ,ECM-Receptor,Lama4 - (Itga9+Itgb1),Lama4,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lama4 - Itga9,Lama4,Itga9
+LAMININ,ECM-Receptor,Lama5 - (Itga9+Itgb1),Lama5,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lama5 - Itga9,Lama5,Itga9
+LAMININ,ECM-Receptor,Lamb1 - (Itga9+Itgb1),Lamb1,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lamb1 - Itga9,Lamb1,Itga9
+LAMININ,ECM-Receptor,Lamb2 - (Itga9+Itgb1),Lamb2,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lamb2 - Itga9,Lamb2,Itga9
+LAMININ,ECM-Receptor,Lamb3 - (Itga9+Itgb1),Lamb3,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lamb3 - Itga9,Lamb3,Itga9
+LAMININ,ECM-Receptor,Lamc1 - (Itga9+Itgb1),Lamc1,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lamc1 - Itga9,Lamc1,Itga9
+LAMININ,ECM-Receptor,Lamc2 - (Itga9+Itgb1),Lamc2,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lamc2 - Itga9,Lamc2,Itga9
+LAMININ,ECM-Receptor,Lamc3 - (Itga9+Itgb1),Lamc3,"Itga9,Itgb1"
+LAMININ,ECM-Receptor,Lamc3 - Itga9,Lamc3,Itga9
+COLLAGEN,ECM-Receptor,Col1a1 - (Itga10+Itgb1),Col1a1,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a1 - Itga10,Col1a1,Itga10
+COLLAGEN,ECM-Receptor,Col1a2 - (Itga10+Itgb1),Col1a2,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a2 - Itga10,Col1a2,Itga10
+COLLAGEN,ECM-Receptor,Col2a1 - (Itga10+Itgb1),Col2a1,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col2a1 - Itga10,Col2a1,Itga10
+COLLAGEN,ECM-Receptor,Col4a1 - (Itga10+Itgb1),Col4a1,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a1 - Itga10,Col4a1,Itga10
+COLLAGEN,ECM-Receptor,Col4a2 - (Itga10+Itgb1),Col4a2,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a2 - Itga10,Col4a2,Itga10
+COLLAGEN,ECM-Receptor,Col4a3 - (Itga10+Itgb1),Col4a3,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a3 - Itga10,Col4a3,Itga10
+COLLAGEN,ECM-Receptor,Col4a4 - (Itga10+Itgb1),Col4a4,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a4 - Itga10,Col4a4,Itga10
+COLLAGEN,ECM-Receptor,Col4a5 - (Itga10+Itgb1),Col4a5,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a5 - Itga10,Col4a5,Itga10
+COLLAGEN,ECM-Receptor,Col4a6 - (Itga10+Itgb1),Col4a6,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a6 - Itga10,Col4a6,Itga10
+COLLAGEN,ECM-Receptor,Col6a1 - (Itga10+Itgb1),Col6a1,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a1 - Itga10,Col6a1,Itga10
+COLLAGEN,ECM-Receptor,Col6a2 - (Itga10+Itgb1),Col6a2,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a2 - Itga10,Col6a2,Itga10
+COLLAGEN,ECM-Receptor,Col6a3 - (Itga10+Itgb1),Col6a3,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a3 - Itga10,Col6a3,Itga10
+COLLAGEN,ECM-Receptor,Col6a4 - (Itga10+Itgb1),Col6a4,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a4 - Itga10,Col6a4,Itga10
+COLLAGEN,ECM-Receptor,Col6a5 - (Itga10+Itgb1),Col6a5,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a5 - Itga10,Col6a5,Itga10
+COLLAGEN,ECM-Receptor,Col6a6 - (Itga10+Itgb1),Col6a6,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a6 - Itga10,Col6a6,Itga10
+COLLAGEN,ECM-Receptor,Col9a1 - (Itga10+Itgb1),Col9a1,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a1 - Itga10,Col9a1,Itga10
+COLLAGEN,ECM-Receptor,Col9a2 - (Itga10+Itgb1),Col9a2,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a2 - Itga10,Col9a2,Itga10
+COLLAGEN,ECM-Receptor,Col9a3 - (Itga10+Itgb1),Col9a3,"Itga10,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a3 - Itga10,Col9a3,Itga10
+COLLAGEN,ECM-Receptor,Col1a1 - (Itga11+Itgb1),Col1a1,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a1 - Itga11,Col1a1,Itga11
+COLLAGEN,ECM-Receptor,Col1a2 - (Itga11+Itgb1),Col1a2,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col1a2 - Itga11,Col1a2,Itga11
+COLLAGEN,ECM-Receptor,Col2a1 - (Itga11+Itgb1),Col2a1,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col2a1 - Itga11,Col2a1,Itga11
+COLLAGEN,ECM-Receptor,Col4a1 - (Itga11+Itgb1),Col4a1,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a1 - Itga11,Col4a1,Itga11
+COLLAGEN,ECM-Receptor,Col4a2 - (Itga11+Itgb1),Col4a2,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a2 - Itga11,Col4a2,Itga11
+COLLAGEN,ECM-Receptor,Col4a3 - (Itga11+Itgb1),Col4a3,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a3 - Itga11,Col4a3,Itga11
+COLLAGEN,ECM-Receptor,Col4a4 - (Itga11+Itgb1),Col4a4,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a4 - Itga11,Col4a4,Itga11
+COLLAGEN,ECM-Receptor,Col4a5 - (Itga11+Itgb1),Col4a5,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a5 - Itga11,Col4a5,Itga11
+COLLAGEN,ECM-Receptor,Col4a6 - (Itga11+Itgb1),Col4a6,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col4a6 - Itga11,Col4a6,Itga11
+COLLAGEN,ECM-Receptor,Col6a1 - (Itga11+Itgb1),Col6a1,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a1 - Itga11,Col6a1,Itga11
+COLLAGEN,ECM-Receptor,Col6a2 - (Itga11+Itgb1),Col6a2,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a2 - Itga11,Col6a2,Itga11
+COLLAGEN,ECM-Receptor,Col6a3 - (Itga11+Itgb1),Col6a3,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a3 - Itga11,Col6a3,Itga11
+COLLAGEN,ECM-Receptor,Col6a4 - (Itga11+Itgb1),Col6a4,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a4 - Itga11,Col6a4,Itga11
+COLLAGEN,ECM-Receptor,Col6a5 - (Itga11+Itgb1),Col6a5,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a5 - Itga11,Col6a5,Itga11
+COLLAGEN,ECM-Receptor,Col6a6 - (Itga11+Itgb1),Col6a6,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col6a6 - Itga11,Col6a6,Itga11
+COLLAGEN,ECM-Receptor,Col9a1 - (Itga11+Itgb1),Col9a1,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a1 - Itga11,Col9a1,Itga11
+COLLAGEN,ECM-Receptor,Col9a2 - (Itga11+Itgb1),Col9a2,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a2 - Itga11,Col9a2,Itga11
+COLLAGEN,ECM-Receptor,Col9a3 - (Itga11+Itgb1),Col9a3,"Itga11,Itgb1"
+COLLAGEN,ECM-Receptor,Col9a3 - Itga11,Col9a3,Itga11
+FN1,ECM-Receptor,Fn1 - (Itgav+Itgb1),Fn1,"Itgav,Itgb1"
+FN1,ECM-Receptor,Fn1 - Itgav,Fn1,Itgav
+VTN,ECM-Receptor,Vtn - (Itgav+Itgb1),Vtn,"Itgav,Itgb1"
+VTN,ECM-Receptor,Vtn - Itgav,Vtn,Itgav
+DSPP,ECM-Receptor,Dspp - (Itgav+Itgb1),Dspp,"Itgav,Itgb1"
+DSPP,ECM-Receptor,Dspp - Itgav,Dspp,Itgav
+DSPP,ECM-Receptor,Dspp - Itgb1,Dspp,Itgb1
+FN1,ECM-Receptor,Fn1 - (Itga4+Itgb7),Fn1,"Itga4,Itgb7"
+FN1,ECM-Receptor,Fn1 - Itgb7,Fn1,Itgb7
+FN1,ECM-Receptor,Fn1 - (Itgav+Itgb3),Fn1,"Itgav,Itgb3"
+FN1,ECM-Receptor,Fn1 - Itgb3,Fn1,Itgb3
+VTN,ECM-Receptor,Vtn - (Itgav+Itgb3),Vtn,"Itgav,Itgb3"
+VTN,ECM-Receptor,Vtn - Itgb3,Vtn,Itgb3
+VWF,ECM-Receptor,Vwf - (Itgav+Itgb3),Vwf,"Itgav,Itgb3"
+VWF,ECM-Receptor,Vwf - Itgav,Vwf,Itgav
+VWF,ECM-Receptor,Vwf - Itgb3,Vwf,Itgb3
+TENASCIN,ECM-Receptor,Tnc - (Itgav+Itgb3),Tnc,"Itgav,Itgb3"
+TENASCIN,ECM-Receptor,Tnc - Itgav,Tnc,Itgav
+TENASCIN,ECM-Receptor,Tnc - Itgb3,Tnc,Itgb3
+TENASCIN,ECM-Receptor,Tnr - (Itgav+Itgb3),Tnr,"Itgav,Itgb3"
+TENASCIN,ECM-Receptor,Tnr - Itgav,Tnr,Itgav
+TENASCIN,ECM-Receptor,Tnr - Itgb3,Tnr,Itgb3
+TENASCIN,ECM-Receptor,Tnn - (Itgav+Itgb3),Tnn,"Itgav,Itgb3"
+TENASCIN,ECM-Receptor,Tnn - Itgav,Tnn,Itgav
+TENASCIN,ECM-Receptor,Tnn - Itgb3,Tnn,Itgb3
+TENASCIN,ECM-Receptor,Tnxb - (Itgav+Itgb3),Tnxb,"Itgav,Itgb3"
+TENASCIN,ECM-Receptor,Tnxb - Itgav,Tnxb,Itgav
+TENASCIN,ECM-Receptor,Tnxb - Itgb3,Tnxb,Itgb3
+BSP,ECM-Receptor,Ibsp - (Itgav+Itgb3),Ibsp,"Itgav,Itgb3"
+BSP,ECM-Receptor,Ibsp - Itgav,Ibsp,Itgav
+BSP,ECM-Receptor,Ibsp - Itgb3,Ibsp,Itgb3
+THBS,ECM-Receptor,Thbs1 - (Itgav+Itgb3),Thbs1,"Itgav,Itgb3"
+THBS,ECM-Receptor,Thbs1 - Itgav,Thbs1,Itgav
+THBS,ECM-Receptor,Thbs1 - Itgb3,Thbs1,Itgb3
+THBS,ECM-Receptor,Thbs2 - (Itgav+Itgb3),Thbs2,"Itgav,Itgb3"
+THBS,ECM-Receptor,Thbs2 - Itgav,Thbs2,Itgav
+THBS,ECM-Receptor,Thbs2 - Itgb3,Thbs2,Itgb3
+THBS,ECM-Receptor,Thbs3 - (Itgav+Itgb3),Thbs3,"Itgav,Itgb3"
+THBS,ECM-Receptor,Thbs3 - Itgav,Thbs3,Itgav
+THBS,ECM-Receptor,Thbs3 - Itgb3,Thbs3,Itgb3
+THBS,ECM-Receptor,Thbs4 - (Itgav+Itgb3),Thbs4,"Itgav,Itgb3"
+THBS,ECM-Receptor,Thbs4 - Itgav,Thbs4,Itgav
+THBS,ECM-Receptor,Thbs4 - Itgb3,Thbs4,Itgb3
+THBS,ECM-Receptor,Comp - (Itgav+Itgb3),Comp,"Itgav,Itgb3"
+THBS,ECM-Receptor,Comp - Itgav,Comp,Itgav
+THBS,ECM-Receptor,Comp - Itgb3,Comp,Itgb3
+DMP1,ECM-Receptor,Dmp1 - (Itgav+Itgb3),Dmp1,"Itgav,Itgb3"
+DMP1,ECM-Receptor,Dmp1 - Itgav,Dmp1,Itgav
+DMP1,ECM-Receptor,Dmp1 - Itgb3,Dmp1,Itgb3
+FN1,ECM-Receptor,Fn1 - (Itga2b+Itgb3),Fn1,"Itga2b,Itgb3"
+FN1,ECM-Receptor,Fn1 - Itga2b,Fn1,Itga2b
+VTN,ECM-Receptor,Vtn - (Itga2b+Itgb3),Vtn,"Itga2b,Itgb3"
+VTN,ECM-Receptor,Vtn - Itga2b,Vtn,Itga2b
+VWF,ECM-Receptor,Vwf - (Itga2b+Itgb3),Vwf,"Itga2b,Itgb3"
+VWF,ECM-Receptor,Vwf - Itga2b,Vwf,Itga2b
+TENASCIN,ECM-Receptor,Tnc - (Itga2b+Itgb3),Tnc,"Itga2b,Itgb3"
+TENASCIN,ECM-Receptor,Tnc - Itga2b,Tnc,Itga2b
+TENASCIN,ECM-Receptor,Tnr - (Itga2b+Itgb3),Tnr,"Itga2b,Itgb3"
+TENASCIN,ECM-Receptor,Tnr - Itga2b,Tnr,Itga2b
+TENASCIN,ECM-Receptor,Tnn - (Itga2b+Itgb3),Tnn,"Itga2b,Itgb3"
+TENASCIN,ECM-Receptor,Tnn - Itga2b,Tnn,Itga2b
+TENASCIN,ECM-Receptor,Tnxb - (Itga2b+Itgb3),Tnxb,"Itga2b,Itgb3"
+TENASCIN,ECM-Receptor,Tnxb - Itga2b,Tnxb,Itga2b
+VTN,ECM-Receptor,Vtn - (Itgav+Itgb5),Vtn,"Itgav,Itgb5"
+VTN,ECM-Receptor,Vtn - Itgb5,Vtn,Itgb5
+BSP,ECM-Receptor,Ibsp - (Itgav+Itgb5),Ibsp,"Itgav,Itgb5"
+BSP,ECM-Receptor,Ibsp - Itgb5,Ibsp,Itgb5
+TENASCIN,ECM-Receptor,Tnc - (Itgav+Itgb6),Tnc,"Itgav,Itgb6"
+TENASCIN,ECM-Receptor,Tnc - Itgb6,Tnc,Itgb6
+TENASCIN,ECM-Receptor,Tnr - (Itgav+Itgb6),Tnr,"Itgav,Itgb6"
+TENASCIN,ECM-Receptor,Tnr - Itgb6,Tnr,Itgb6
+TENASCIN,ECM-Receptor,Tnn - (Itgav+Itgb6),Tnn,"Itgav,Itgb6"
+TENASCIN,ECM-Receptor,Tnn - Itgb6,Tnn,Itgb6
+TENASCIN,ECM-Receptor,Tnxb - (Itgav+Itgb6),Tnxb,"Itgav,Itgb6"
+TENASCIN,ECM-Receptor,Tnxb - Itgb6,Tnxb,Itgb6
+FN1,ECM-Receptor,Fn1 - (Itgav+Itgb6),Fn1,"Itgav,Itgb6"
+FN1,ECM-Receptor,Fn1 - Itgb6,Fn1,Itgb6
+DSPP,ECM-Receptor,Dspp - (Itgav+Itgb6),Dspp,"Itgav,Itgb6"
+DSPP,ECM-Receptor,Dspp - Itgb6,Dspp,Itgb6
+VTN,ECM-Receptor,Vtn - (Itgav+Itgb8),Vtn,"Itgav,Itgb8"
+VTN,ECM-Receptor,Vtn - Itgb8,Vtn,Itgb8
+FN1,ECM-Receptor,Fn1 - (Itgav+Itgb8),Fn1,"Itgav,Itgb8"
+FN1,ECM-Receptor,Fn1 - Itgb8,Fn1,Itgb8
+LAMININ,ECM-Receptor,Lama1 - (Itgav+Itgb8),Lama1,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lama1 - Itgav,Lama1,Itgav
+LAMININ,ECM-Receptor,Lama1 - Itgb8,Lama1,Itgb8
+LAMININ,ECM-Receptor,Lama2 - (Itgav+Itgb8),Lama2,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lama2 - Itgav,Lama2,Itgav
+LAMININ,ECM-Receptor,Lama2 - Itgb8,Lama2,Itgb8
+LAMININ,ECM-Receptor,Lama3 - (Itgav+Itgb8),Lama3,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lama3 - Itgav,Lama3,Itgav
+LAMININ,ECM-Receptor,Lama3 - Itgb8,Lama3,Itgb8
+LAMININ,ECM-Receptor,Lama4 - (Itgav+Itgb8),Lama4,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lama4 - Itgav,Lama4,Itgav
+LAMININ,ECM-Receptor,Lama4 - Itgb8,Lama4,Itgb8
+LAMININ,ECM-Receptor,Lama5 - (Itgav+Itgb8),Lama5,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lama5 - Itgav,Lama5,Itgav
+LAMININ,ECM-Receptor,Lama5 - Itgb8,Lama5,Itgb8
+LAMININ,ECM-Receptor,Lamb1 - (Itgav+Itgb8),Lamb1,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lamb1 - Itgav,Lamb1,Itgav
+LAMININ,ECM-Receptor,Lamb1 - Itgb8,Lamb1,Itgb8
+LAMININ,ECM-Receptor,Lamb2 - (Itgav+Itgb8),Lamb2,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lamb2 - Itgav,Lamb2,Itgav
+LAMININ,ECM-Receptor,Lamb2 - Itgb8,Lamb2,Itgb8
+LAMININ,ECM-Receptor,Lamb3 - (Itgav+Itgb8),Lamb3,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lamb3 - Itgav,Lamb3,Itgav
+LAMININ,ECM-Receptor,Lamb3 - Itgb8,Lamb3,Itgb8
+LAMININ,ECM-Receptor,Lamc1 - (Itgav+Itgb8),Lamc1,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lamc1 - Itgav,Lamc1,Itgav
+LAMININ,ECM-Receptor,Lamc1 - Itgb8,Lamc1,Itgb8
+LAMININ,ECM-Receptor,Lamc2 - (Itgav+Itgb8),Lamc2,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lamc2 - Itgav,Lamc2,Itgav
+LAMININ,ECM-Receptor,Lamc2 - Itgb8,Lamc2,Itgb8
+LAMININ,ECM-Receptor,Lamc3 - (Itgav+Itgb8),Lamc3,"Itgav,Itgb8"
+LAMININ,ECM-Receptor,Lamc3 - Itgav,Lamc3,Itgav
+LAMININ,ECM-Receptor,Lamc3 - Itgb8,Lamc3,Itgb8
+COLLAGEN,ECM-Receptor,Col1a1 - (Itgav+Itgb8),Col1a1,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col1a1 - Itgav,Col1a1,Itgav
+COLLAGEN,ECM-Receptor,Col1a1 - Itgb8,Col1a1,Itgb8
+COLLAGEN,ECM-Receptor,Col1a2 - (Itgav+Itgb8),Col1a2,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col1a2 - Itgav,Col1a2,Itgav
+COLLAGEN,ECM-Receptor,Col1a2 - Itgb8,Col1a2,Itgb8
+COLLAGEN,ECM-Receptor,Col2a1 - (Itgav+Itgb8),Col2a1,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col2a1 - Itgav,Col2a1,Itgav
+COLLAGEN,ECM-Receptor,Col2a1 - Itgb8,Col2a1,Itgb8
+COLLAGEN,ECM-Receptor,Col4a1 - (Itgav+Itgb8),Col4a1,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col4a1 - Itgav,Col4a1,Itgav
+COLLAGEN,ECM-Receptor,Col4a1 - Itgb8,Col4a1,Itgb8
+COLLAGEN,ECM-Receptor,Col4a2 - (Itgav+Itgb8),Col4a2,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col4a2 - Itgav,Col4a2,Itgav
+COLLAGEN,ECM-Receptor,Col4a2 - Itgb8,Col4a2,Itgb8
+COLLAGEN,ECM-Receptor,Col4a3 - (Itgav+Itgb8),Col4a3,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col4a3 - Itgav,Col4a3,Itgav
+COLLAGEN,ECM-Receptor,Col4a3 - Itgb8,Col4a3,Itgb8
+COLLAGEN,ECM-Receptor,Col4a4 - (Itgav+Itgb8),Col4a4,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col4a4 - Itgav,Col4a4,Itgav
+COLLAGEN,ECM-Receptor,Col4a4 - Itgb8,Col4a4,Itgb8
+COLLAGEN,ECM-Receptor,Col4a5 - (Itgav+Itgb8),Col4a5,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col4a5 - Itgav,Col4a5,Itgav
+COLLAGEN,ECM-Receptor,Col4a5 - Itgb8,Col4a5,Itgb8
+COLLAGEN,ECM-Receptor,Col4a6 - (Itgav+Itgb8),Col4a6,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col4a6 - Itgav,Col4a6,Itgav
+COLLAGEN,ECM-Receptor,Col4a6 - Itgb8,Col4a6,Itgb8
+COLLAGEN,ECM-Receptor,Col6a1 - (Itgav+Itgb8),Col6a1,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col6a1 - Itgav,Col6a1,Itgav
+COLLAGEN,ECM-Receptor,Col6a1 - Itgb8,Col6a1,Itgb8
+COLLAGEN,ECM-Receptor,Col6a2 - (Itgav+Itgb8),Col6a2,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col6a2 - Itgav,Col6a2,Itgav
+COLLAGEN,ECM-Receptor,Col6a2 - Itgb8,Col6a2,Itgb8
+COLLAGEN,ECM-Receptor,Col6a3 - (Itgav+Itgb8),Col6a3,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col6a3 - Itgav,Col6a3,Itgav
+COLLAGEN,ECM-Receptor,Col6a3 - Itgb8,Col6a3,Itgb8
+COLLAGEN,ECM-Receptor,Col6a4 - (Itgav+Itgb8),Col6a4,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col6a4 - Itgav,Col6a4,Itgav
+COLLAGEN,ECM-Receptor,Col6a4 - Itgb8,Col6a4,Itgb8
+COLLAGEN,ECM-Receptor,Col6a5 - (Itgav+Itgb8),Col6a5,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col6a5 - Itgav,Col6a5,Itgav
+COLLAGEN,ECM-Receptor,Col6a5 - Itgb8,Col6a5,Itgb8
+COLLAGEN,ECM-Receptor,Col6a6 - (Itgav+Itgb8),Col6a6,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col6a6 - Itgav,Col6a6,Itgav
+COLLAGEN,ECM-Receptor,Col6a6 - Itgb8,Col6a6,Itgb8
+COLLAGEN,ECM-Receptor,Col9a1 - (Itgav+Itgb8),Col9a1,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col9a1 - Itgav,Col9a1,Itgav
+COLLAGEN,ECM-Receptor,Col9a1 - Itgb8,Col9a1,Itgb8
+COLLAGEN,ECM-Receptor,Col9a2 - (Itgav+Itgb8),Col9a2,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col9a2 - Itgav,Col9a2,Itgav
+COLLAGEN,ECM-Receptor,Col9a2 - Itgb8,Col9a2,Itgb8
+COLLAGEN,ECM-Receptor,Col9a3 - (Itgav+Itgb8),Col9a3,"Itgav,Itgb8"
+COLLAGEN,ECM-Receptor,Col9a3 - Itgav,Col9a3,Itgav
+COLLAGEN,ECM-Receptor,Col9a3 - Itgb8,Col9a3,Itgb8
+LAMININ,ECM-Receptor,Lama1 - (Itga6+Itgb4),Lama1,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lama1 - Itgb4,Lama1,Itgb4
+LAMININ,ECM-Receptor,Lama2 - (Itga6+Itgb4),Lama2,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lama2 - Itgb4,Lama2,Itgb4
+LAMININ,ECM-Receptor,Lama3 - (Itga6+Itgb4),Lama3,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lama3 - Itgb4,Lama3,Itgb4
+LAMININ,ECM-Receptor,Lama4 - (Itga6+Itgb4),Lama4,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lama4 - Itgb4,Lama4,Itgb4
+LAMININ,ECM-Receptor,Lama5 - (Itga6+Itgb4),Lama5,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lama5 - Itgb4,Lama5,Itgb4
+LAMININ,ECM-Receptor,Lamb1 - (Itga6+Itgb4),Lamb1,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lamb1 - Itgb4,Lamb1,Itgb4
+LAMININ,ECM-Receptor,Lamb2 - (Itga6+Itgb4),Lamb2,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lamb2 - Itgb4,Lamb2,Itgb4
+LAMININ,ECM-Receptor,Lamb3 - (Itga6+Itgb4),Lamb3,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lamb3 - Itgb4,Lamb3,Itgb4
+LAMININ,ECM-Receptor,Lamc1 - (Itga6+Itgb4),Lamc1,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lamc1 - Itgb4,Lamc1,Itgb4
+LAMININ,ECM-Receptor,Lamc2 - (Itga6+Itgb4),Lamc2,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lamc2 - Itgb4,Lamc2,Itgb4
+LAMININ,ECM-Receptor,Lamc3 - (Itga6+Itgb4),Lamc3,"Itga6,Itgb4"
+LAMININ,ECM-Receptor,Lamc3 - Itgb4,Lamc3,Itgb4
+FN1,ECM-Receptor,Fn1 - Cd44,Fn1,Cd44
+COLLAGEN,ECM-Receptor,Col1a1 - Cd44,Col1a1,Cd44
+COLLAGEN,ECM-Receptor,Col1a2 - Cd44,Col1a2,Cd44
+COLLAGEN,ECM-Receptor,Col2a1 - Cd44,Col2a1,Cd44
+COLLAGEN,ECM-Receptor,Col4a1 - Cd44,Col4a1,Cd44
+COLLAGEN,ECM-Receptor,Col4a2 - Cd44,Col4a2,Cd44
+COLLAGEN,ECM-Receptor,Col4a3 - Cd44,Col4a3,Cd44
+COLLAGEN,ECM-Receptor,Col4a4 - Cd44,Col4a4,Cd44
+COLLAGEN,ECM-Receptor,Col4a5 - Cd44,Col4a5,Cd44
+COLLAGEN,ECM-Receptor,Col4a6 - Cd44,Col4a6,Cd44
+COLLAGEN,ECM-Receptor,Col6a1 - Cd44,Col6a1,Cd44
+COLLAGEN,ECM-Receptor,Col6a2 - Cd44,Col6a2,Cd44
+COLLAGEN,ECM-Receptor,Col6a3 - Cd44,Col6a3,Cd44
+COLLAGEN,ECM-Receptor,Col6a4 - Cd44,Col6a4,Cd44
+COLLAGEN,ECM-Receptor,Col6a5 - Cd44,Col6a5,Cd44
+COLLAGEN,ECM-Receptor,Col6a6 - Cd44,Col6a6,Cd44
+COLLAGEN,ECM-Receptor,Col9a1 - Cd44,Col9a1,Cd44
+COLLAGEN,ECM-Receptor,Col9a2 - Cd44,Col9a2,Cd44
+COLLAGEN,ECM-Receptor,Col9a3 - Cd44,Col9a3,Cd44
+LAMININ,ECM-Receptor,Lama1 - Cd44,Lama1,Cd44
+LAMININ,ECM-Receptor,Lama2 - Cd44,Lama2,Cd44
+LAMININ,ECM-Receptor,Lama3 - Cd44,Lama3,Cd44
+LAMININ,ECM-Receptor,Lama4 - Cd44,Lama4,Cd44
+LAMININ,ECM-Receptor,Lama5 - Cd44,Lama5,Cd44
+LAMININ,ECM-Receptor,Lamb1 - Cd44,Lamb1,Cd44
+LAMININ,ECM-Receptor,Lamb2 - Cd44,Lamb2,Cd44
+LAMININ,ECM-Receptor,Lamb3 - Cd44,Lamb3,Cd44
+LAMININ,ECM-Receptor,Lamc1 - Cd44,Lamc1,Cd44
+LAMININ,ECM-Receptor,Lamc2 - Cd44,Lamc2,Cd44
+LAMININ,ECM-Receptor,Lamc3 - Cd44,Lamc3,Cd44
+COLLAGEN,ECM-Receptor,Col1a1 - Sdc1,Col1a1,Sdc1
+COLLAGEN,ECM-Receptor,Col1a2 - Sdc1,Col1a2,Sdc1
+COLLAGEN,ECM-Receptor,Col2a1 - Sdc1,Col2a1,Sdc1
+COLLAGEN,ECM-Receptor,Col4a1 - Sdc1,Col4a1,Sdc1
+COLLAGEN,ECM-Receptor,Col4a2 - Sdc1,Col4a2,Sdc1
+COLLAGEN,ECM-Receptor,Col4a3 - Sdc1,Col4a3,Sdc1
+COLLAGEN,ECM-Receptor,Col4a4 - Sdc1,Col4a4,Sdc1
+COLLAGEN,ECM-Receptor,Col4a5 - Sdc1,Col4a5,Sdc1
+COLLAGEN,ECM-Receptor,Col4a6 - Sdc1,Col4a6,Sdc1
+COLLAGEN,ECM-Receptor,Col6a1 - Sdc1,Col6a1,Sdc1
+COLLAGEN,ECM-Receptor,Col6a2 - Sdc1,Col6a2,Sdc1
+COLLAGEN,ECM-Receptor,Col6a3 - Sdc1,Col6a3,Sdc1
+COLLAGEN,ECM-Receptor,Col6a4 - Sdc1,Col6a4,Sdc1
+COLLAGEN,ECM-Receptor,Col6a5 - Sdc1,Col6a5,Sdc1
+COLLAGEN,ECM-Receptor,Col6a6 - Sdc1,Col6a6,Sdc1
+COLLAGEN,ECM-Receptor,Col9a1 - Sdc1,Col9a1,Sdc1
+COLLAGEN,ECM-Receptor,Col9a2 - Sdc1,Col9a2,Sdc1
+COLLAGEN,ECM-Receptor,Col9a3 - Sdc1,Col9a3,Sdc1
+FN1,ECM-Receptor,Fn1 - Sdc1,Fn1,Sdc1
+TENASCIN,ECM-Receptor,Tnc - Sdc1,Tnc,Sdc1
+TENASCIN,ECM-Receptor,Tnr - Sdc1,Tnr,Sdc1
+TENASCIN,ECM-Receptor,Tnn - Sdc1,Tnn,Sdc1
+TENASCIN,ECM-Receptor,Tnxb - Sdc1,Tnxb,Sdc1
+THBS,ECM-Receptor,Thbs1 - Sdc1,Thbs1,Sdc1
+THBS,ECM-Receptor,Thbs2 - Sdc1,Thbs2,Sdc1
+THBS,ECM-Receptor,Thbs3 - Sdc1,Thbs3,Sdc1
+THBS,ECM-Receptor,Thbs4 - Sdc1,Thbs4,Sdc1
+THBS,ECM-Receptor,Comp - Sdc1,Comp,Sdc1
+COLLAGEN,ECM-Receptor,Col1a1 - Sdc4,Col1a1,Sdc4
+COLLAGEN,ECM-Receptor,Col1a2 - Sdc4,Col1a2,Sdc4
+COLLAGEN,ECM-Receptor,Col2a1 - Sdc4,Col2a1,Sdc4
+COLLAGEN,ECM-Receptor,Col4a1 - Sdc4,Col4a1,Sdc4
+COLLAGEN,ECM-Receptor,Col4a2 - Sdc4,Col4a2,Sdc4
+COLLAGEN,ECM-Receptor,Col4a3 - Sdc4,Col4a3,Sdc4
+COLLAGEN,ECM-Receptor,Col4a4 - Sdc4,Col4a4,Sdc4
+COLLAGEN,ECM-Receptor,Col4a5 - Sdc4,Col4a5,Sdc4
+COLLAGEN,ECM-Receptor,Col4a6 - Sdc4,Col4a6,Sdc4
+COLLAGEN,ECM-Receptor,Col6a1 - Sdc4,Col6a1,Sdc4
+COLLAGEN,ECM-Receptor,Col6a2 - Sdc4,Col6a2,Sdc4
+COLLAGEN,ECM-Receptor,Col6a3 - Sdc4,Col6a3,Sdc4
+COLLAGEN,ECM-Receptor,Col6a4 - Sdc4,Col6a4,Sdc4
+COLLAGEN,ECM-Receptor,Col6a5 - Sdc4,Col6a5,Sdc4
+COLLAGEN,ECM-Receptor,Col6a6 - Sdc4,Col6a6,Sdc4
+COLLAGEN,ECM-Receptor,Col9a1 - Sdc4,Col9a1,Sdc4
+COLLAGEN,ECM-Receptor,Col9a2 - Sdc4,Col9a2,Sdc4
+COLLAGEN,ECM-Receptor,Col9a3 - Sdc4,Col9a3,Sdc4
+FN1,ECM-Receptor,Fn1 - Sdc4,Fn1,Sdc4
+TENASCIN,ECM-Receptor,Tnc - Sdc4,Tnc,Sdc4
+TENASCIN,ECM-Receptor,Tnr - Sdc4,Tnr,Sdc4
+TENASCIN,ECM-Receptor,Tnn - Sdc4,Tnn,Sdc4
+TENASCIN,ECM-Receptor,Tnxb - Sdc4,Tnxb,Sdc4
+THBS,ECM-Receptor,Thbs1 - Sdc4,Thbs1,Sdc4
+THBS,ECM-Receptor,Thbs2 - Sdc4,Thbs2,Sdc4
+THBS,ECM-Receptor,Thbs3 - Sdc4,Thbs3,Sdc4
+THBS,ECM-Receptor,Thbs4 - Sdc4,Thbs4,Sdc4
+THBS,ECM-Receptor,Comp - Sdc4,Comp,Sdc4
+LAMININ,ECM-Receptor,Lama1 - Sv2a,Lama1,Sv2a
+LAMININ,ECM-Receptor,Lama2 - Sv2a,Lama2,Sv2a
+LAMININ,ECM-Receptor,Lama3 - Sv2a,Lama3,Sv2a
+LAMININ,ECM-Receptor,Lama4 - Sv2a,Lama4,Sv2a
+LAMININ,ECM-Receptor,Lama5 - Sv2a,Lama5,Sv2a
+LAMININ,ECM-Receptor,Lamb1 - Sv2a,Lamb1,Sv2a
+LAMININ,ECM-Receptor,Lamb2 - Sv2a,Lamb2,Sv2a
+LAMININ,ECM-Receptor,Lamb3 - Sv2a,Lamb3,Sv2a
+LAMININ,ECM-Receptor,Lamc1 - Sv2a,Lamc1,Sv2a
+LAMININ,ECM-Receptor,Lamc2 - Sv2a,Lamc2,Sv2a
+LAMININ,ECM-Receptor,Lamc3 - Sv2a,Lamc3,Sv2a
+LAMININ,ECM-Receptor,Lama1 - Sv2b,Lama1,Sv2b
+LAMININ,ECM-Receptor,Lama2 - Sv2b,Lama2,Sv2b
+LAMININ,ECM-Receptor,Lama3 - Sv2b,Lama3,Sv2b
+LAMININ,ECM-Receptor,Lama4 - Sv2b,Lama4,Sv2b
+LAMININ,ECM-Receptor,Lama5 - Sv2b,Lama5,Sv2b
+LAMININ,ECM-Receptor,Lamb1 - Sv2b,Lamb1,Sv2b
+LAMININ,ECM-Receptor,Lamb2 - Sv2b,Lamb2,Sv2b
+LAMININ,ECM-Receptor,Lamb3 - Sv2b,Lamb3,Sv2b
+LAMININ,ECM-Receptor,Lamc1 - Sv2b,Lamc1,Sv2b
+LAMININ,ECM-Receptor,Lamc2 - Sv2b,Lamc2,Sv2b
+LAMININ,ECM-Receptor,Lamc3 - Sv2b,Lamc3,Sv2b
+LAMININ,ECM-Receptor,Lama1 - Sv2c,Lama1,Sv2c
+LAMININ,ECM-Receptor,Lama2 - Sv2c,Lama2,Sv2c
+LAMININ,ECM-Receptor,Lama3 - Sv2c,Lama3,Sv2c
+LAMININ,ECM-Receptor,Lama4 - Sv2c,Lama4,Sv2c
+LAMININ,ECM-Receptor,Lama5 - Sv2c,Lama5,Sv2c
+LAMININ,ECM-Receptor,Lamb1 - Sv2c,Lamb1,Sv2c
+LAMININ,ECM-Receptor,Lamb2 - Sv2c,Lamb2,Sv2c
+LAMININ,ECM-Receptor,Lamb3 - Sv2c,Lamb3,Sv2c
+LAMININ,ECM-Receptor,Lamc1 - Sv2c,Lamc1,Sv2c
+LAMININ,ECM-Receptor,Lamc2 - Sv2c,Lamc2,Sv2c
+LAMININ,ECM-Receptor,Lamc3 - Sv2c,Lamc3,Sv2c
+THBS,ECM-Receptor,Thbs1 - Cd36,Thbs1,Cd36
+THBS,ECM-Receptor,Thbs2 - Cd36,Thbs2,Cd36
+THBS,ECM-Receptor,Thbs3 - Cd36,Thbs3,Cd36
+THBS,ECM-Receptor,Thbs4 - Cd36,Thbs4,Cd36
+THBS,ECM-Receptor,Comp - Cd36,Comp,Cd36
+VWF,ECM-Receptor,Vwf - (Gp1ba+Gp1bb+Gp5+Gp9),Vwf,"Gp1ba,Gp1bb,Gp5,Gp9"
+VWF,ECM-Receptor,Vwf - Gp1ba,Vwf,Gp1ba
+VWF,ECM-Receptor,Vwf - Gp1bb,Vwf,Gp1bb
+VWF,ECM-Receptor,Vwf - Gp5,Vwf,Gp5
+VWF,ECM-Receptor,Vwf - Gp9,Vwf,Gp9
+COLLAGEN,ECM-Receptor,Col1a1 - Gp6,Col1a1,Gp6
+COLLAGEN,ECM-Receptor,Col1a2 - Gp6,Col1a2,Gp6
+COLLAGEN,ECM-Receptor,Col2a1 - Gp6,Col2a1,Gp6
+COLLAGEN,ECM-Receptor,Col4a1 - Gp6,Col4a1,Gp6
+COLLAGEN,ECM-Receptor,Col4a2 - Gp6,Col4a2,Gp6
+COLLAGEN,ECM-Receptor,Col4a3 - Gp6,Col4a3,Gp6
+COLLAGEN,ECM-Receptor,Col4a4 - Gp6,Col4a4,Gp6
+COLLAGEN,ECM-Receptor,Col4a5 - Gp6,Col4a5,Gp6
+COLLAGEN,ECM-Receptor,Col4a6 - Gp6,Col4a6,Gp6
+COLLAGEN,ECM-Receptor,Col6a1 - Gp6,Col6a1,Gp6
+COLLAGEN,ECM-Receptor,Col6a2 - Gp6,Col6a2,Gp6
+COLLAGEN,ECM-Receptor,Col6a3 - Gp6,Col6a3,Gp6
+COLLAGEN,ECM-Receptor,Col6a4 - Gp6,Col6a4,Gp6
+COLLAGEN,ECM-Receptor,Col6a5 - Gp6,Col6a5,Gp6
+COLLAGEN,ECM-Receptor,Col6a6 - Gp6,Col6a6,Gp6
+COLLAGEN,ECM-Receptor,Col9a1 - Gp6,Col9a1,Gp6
+COLLAGEN,ECM-Receptor,Col9a2 - Gp6,Col9a2,Gp6
+COLLAGEN,ECM-Receptor,Col9a3 - Gp6,Col9a3,Gp6
+THBS,ECM-Receptor,Thbs1 - Cd47,Thbs1,Cd47
+THBS,ECM-Receptor,Thbs2 - Cd47,Thbs2,Cd47
+THBS,ECM-Receptor,Thbs3 - Cd47,Thbs3,Cd47
+THBS,ECM-Receptor,Thbs4 - Cd47,Thbs4,Cd47
+THBS,ECM-Receptor,Comp - Cd47,Comp,Cd47
+AGRN,ECM-Receptor,Agrn - Dag1,Agrn,Dag1
+HSPG,ECM-Receptor,Hspg2 - Dag1,Hspg2,Dag1
+LAMININ,ECM-Receptor,Lama1 - Dag1,Lama1,Dag1
+LAMININ,ECM-Receptor,Lama2 - Dag1,Lama2,Dag1
+LAMININ,ECM-Receptor,Lama3 - Dag1,Lama3,Dag1
+LAMININ,ECM-Receptor,Lama4 - Dag1,Lama4,Dag1
+LAMININ,ECM-Receptor,Lama5 - Dag1,Lama5,Dag1
+LAMININ,ECM-Receptor,Lamb1 - Dag1,Lamb1,Dag1
+LAMININ,ECM-Receptor,Lamb2 - Dag1,Lamb2,Dag1
+LAMININ,ECM-Receptor,Lamb3 - Dag1,Lamb3,Dag1
+LAMININ,ECM-Receptor,Lamc1 - Dag1,Lamc1,Dag1
+LAMININ,ECM-Receptor,Lamc2 - Dag1,Lamc2,Dag1
+LAMININ,ECM-Receptor,Lamc3 - Dag1,Lamc3,Dag1
+ANNEXIN,Secreted Signaling,Anxa1 - (Fpr2+Fpr3),Anxa1,"Fpr2,Fpr3"
+ANNEXIN,Secreted Signaling,Anxa1 - Fpr3,Anxa1,Fpr3
+APP,Cell-Cell Contact,App - Cd74,App,Cd74
+BST2,Cell-Cell Contact,Bst2 - Pira2,Bst2,Pira2
+CADM,Cell-Cell Contact,Cadm1 - Cadm1,Cadm1,Cadm1
+CADM,Cell-Cell Contact,Cadm3 - Cadm3,Cadm3,Cadm3
+CD1D2,Cell-Cell Contact,Cd1d2 - Pira2,Cd1d2,Pira2
+CD200,Cell-Cell Contact,Cd200 - Cd200r1,Cd200,Cd200r1
+CD200,Cell-Cell Contact,Cd200 - Cd200r2,Cd200,Cd200r2
+CD200,Cell-Cell Contact,Cd200 - Cd200r3,Cd200,Cd200r3
+CD200,Cell-Cell Contact,Cd200 - Cd200r4,Cd200,Cd200r4
+CD23,Cell-Cell Contact,Fcer2a - (Itgam+Itgb2),Fcer2a,"Itgam,Itgb2"
+CD23,Cell-Cell Contact,Fcer2a - Itgam,Fcer2a,Itgam
+CD23,Cell-Cell Contact,Fcer2a - Itgb2,Fcer2a,Itgb2
+CD23,Cell-Cell Contact,Fcer2a - (Itgax+Itgb2),Fcer2a,"Itgax,Itgb2"
+CD23,Cell-Cell Contact,Fcer2a - Itgax,Fcer2a,Itgax
+CD23,Cell-Cell Contact,Fcer2a - (Itgav+Itgb3),Fcer2a,"Itgav,Itgb3"
+CD23,Cell-Cell Contact,Fcer2a - Itgav,Fcer2a,Itgav
+CD23,Cell-Cell Contact,Fcer2a - Itgb3,Fcer2a,Itgb3
+CD23,Cell-Cell Contact,Fcer2a - Cr2,Fcer2a,Cr2
+CD34,Cell-Cell Contact,Cd34 - Selp,Cd34,Selp
+CD39,Cell-Cell Contact,Entpd1 - Adora1,Entpd1,Adora1
+CD39,Cell-Cell Contact,Entpd1 - Adora2a,Entpd1,Adora2a
+CD39,Cell-Cell Contact,Entpd1 - Adora2b,Entpd1,Adora2b
+CD39,Cell-Cell Contact,Entpd1 - Tmigd3,Entpd1,Tmigd3
+CD40,Cell-Cell Contact,Cd40lg - Cd40,Cd40lg,Cd40
+CD45,Cell-Cell Contact,Ptprc - Cd22,Ptprc,Cd22
+CD45,Cell-Cell Contact,Ptprc - Mrc1,Ptprc,Mrc1
+CD46,Cell-Cell Contact,Cd46 - Jag1,Cd46,Jag1
+CD48,Cell-Cell Contact,Cd48 - Cd244a,Cd48,Cd244a
+CD52,Cell-Cell Contact,Cd52 - Siglecg,Cd52,Siglecg
+CD6,Cell-Cell Contact,Cd6 - Alcam,Cd6,Alcam
+CD80,Cell-Cell Contact,Cd80 - Cd274,Cd80,Cd274
+CD80,Cell-Cell Contact,Cd80 - Cd28,Cd80,Cd28
+CD80,Cell-Cell Contact,Cd80 - Ctla4,Cd80,Ctla4
+CD86,Cell-Cell Contact,Cd86 - Cd28,Cd86,Cd28
+CD86,Cell-Cell Contact,Cd86 - Ctla4,Cd86,Ctla4
+CD96,Cell-Cell Contact,Cd96 - Pvr,Cd96,Pvr
+CD99,Cell-Cell Contact,Cd99 - Pilra,Cd99,Pilra
+CD99,Cell-Cell Contact,Cd99 - Cd99,Cd99,Cd99
+CDH,Cell-Cell Contact,Cdh15 - Cdh15,Cdh15,Cdh15
+CDH,Cell-Cell Contact,Cdh4 - Cdh4,Cdh4,Cdh4
+CDH,Cell-Cell Contact,Cdh2 - Cdh2,Cdh2,Cdh2
+CDH,Cell-Cell Contact,Cdh1 - Cdh1,Cdh1,Cdh1
+CDH1,Cell-Cell Contact,Cdh1 - (Itga2+Itgb1),Cdh1,"Itga2,Itgb1"
+CDH1,Cell-Cell Contact,Cdh1 - Itga2,Cdh1,Itga2
+CDH1,Cell-Cell Contact,Cdh1 - Itgb1,Cdh1,Itgb1
+CDH1,Cell-Cell Contact,Cdh1 - (Itgae+Itgb7),Cdh1,"Itgae,Itgb7"
+CDH1,Cell-Cell Contact,Cdh1 - Itgae,Cdh1,Itgae
+CDH1,Cell-Cell Contact,Cdh1 - Itgb7,Cdh1,Itgb7
+CDH1,Cell-Cell Contact,Cdh1 - Klrg1,Cdh1,Klrg1
+CDH5,Cell-Cell Contact,Cdh5 - Cdh5,Cdh5,Cdh5
+CEACAM,Cell-Cell Contact,Cd1d1 - Ceacam5,Cd1d1,Ceacam5
+CEACAM,Cell-Cell Contact,Cd209a - Ceacam1,Cd209a,Ceacam1
+CEACAM,Cell-Cell Contact,Cd8a - Ceacam5,Cd8a,Ceacam5
+CEACAM,Cell-Cell Contact,Ceacam1 - Ceacam5,Ceacam1,Ceacam5
+CEACAM,Cell-Cell Contact,Sele - Ceacam1,Sele,Ceacam1
+CLDN,Cell-Cell Contact,Cldn11 - Cldn11,Cldn11,Cldn11
+CLEC,Cell-Cell Contact,Clec2d - Klrb1b,Clec2d,Klrb1b
+CLEC,Cell-Cell Contact,Clec2g - Klrb1,Clec2g,Klrb1
+CLEC,Cell-Cell Contact,Clec2h - Klrb1,Clec2h,Klrb1
+CLEC,Cell-Cell Contact,Clec2i - Klrb1,Clec2i,Klrb1
+CLEC,Cell-Cell Contact,Clec2f - Klrb1f,Clec2f,Klrb1f
+CLEC,Cell-Cell Contact,Clec2g - Klrb1f,Clec2g,Klrb1f
+CLEC,Cell-Cell Contact,Clec2i - Klrb1f,Clec2i,Klrb1f
+CNTN,Cell-Cell Contact,Nfasc - (Cntn1+Cntnap1),Nfasc,"Cntn1,Cntnap1"
+CNTN,Cell-Cell Contact,Nfasc - Cntn1,Nfasc,Cntn1
+CNTN,Cell-Cell Contact,Nfasc - Cntnap1,Nfasc,Cntnap1
+CNTN,Cell-Cell Contact,Cntn2 - (Cntn2+Cntnap2),Cntn2,"Cntn2,Cntnap2"
+CNTN,Cell-Cell Contact,Cntn2 - Cntn2,Cntn2,Cntn2
+CNTN,Cell-Cell Contact,Cntn2 - Cntnap2,Cntn2,Cntnap2
+CNTN,Cell-Cell Contact,Cntn2 - L1cam,Cntn2,L1cam
+CNTN,Cell-Cell Contact,Cntn1 - Nrcam,Cntn1,Nrcam
+CSPG4,Cell-Cell Contact,Cspg4 - (Itga3+Itgb1),Cspg4,"Itga3,Itgb1"
+CSPG4,Cell-Cell Contact,Cspg4 - Itga3,Cspg4,Itga3
+CSPG4,Cell-Cell Contact,Cspg4 - Itgb1,Cspg4,Itgb1
+DESMOSOME,Cell-Cell Contact,Dsc1 - Dsg1c,Dsc1,Dsg1c
+DESMOSOME,Cell-Cell Contact,Dsc1 - Dsg2,Dsc1,Dsg2
+DESMOSOME,Cell-Cell Contact,Dsc2 - Dsg1c,Dsc2,Dsg1c
+DESMOSOME,Cell-Cell Contact,Dsc2 - Dsg2,Dsc2,Dsg2
+DESMOSOME,Cell-Cell Contact,Dsg1c - Dsc3,Dsg1c,Dsc3
+DESMOSOME,Cell-Cell Contact,Dsg2 - Dsc3,Dsg2,Dsc3
+EPGN,Cell-Cell Contact,Epgn - Egfr,Epgn,Egfr
+EPHA,Cell-Cell Contact,Efna1 - Epha1,Efna1,Epha1
+EPHA,Cell-Cell Contact,Efna1 - Epha2,Efna1,Epha2
+EPHA,Cell-Cell Contact,Efna1 - Epha3,Efna1,Epha3
+EPHA,Cell-Cell Contact,Efna1 - Epha4,Efna1,Epha4
+EPHA,Cell-Cell Contact,Efna1 - Epha5,Efna1,Epha5
+EPHA,Cell-Cell Contact,Efna1 - Epha7,Efna1,Epha7
+EPHA,Cell-Cell Contact,Efna1 - Epha8,Efna1,Epha8
+EPHA,Cell-Cell Contact,Efna2 - Epha1,Efna2,Epha1
+EPHA,Cell-Cell Contact,Efna2 - Epha2,Efna2,Epha2
+EPHA,Cell-Cell Contact,Efna2 - Epha3,Efna2,Epha3
+EPHA,Cell-Cell Contact,Efna2 - Epha4,Efna2,Epha4
+EPHA,Cell-Cell Contact,Efna2 - Epha5,Efna2,Epha5
+EPHA,Cell-Cell Contact,Efna2 - Epha7,Efna2,Epha7
+EPHA,Cell-Cell Contact,Efna2 - Epha8,Efna2,Epha8
+EPHA,Cell-Cell Contact,Efna3 - Epha1,Efna3,Epha1
+EPHA,Cell-Cell Contact,Efna3 - Epha2,Efna3,Epha2
+EPHA,Cell-Cell Contact,Efna3 - Epha3,Efna3,Epha3
+EPHA,Cell-Cell Contact,Efna3 - Epha4,Efna3,Epha4
+EPHA,Cell-Cell Contact,Efna3 - Epha5,Efna3,Epha5
+EPHA,Cell-Cell Contact,Efna3 - Epha7,Efna3,Epha7
+EPHA,Cell-Cell Contact,Efna3 - Epha8,Efna3,Epha8
+EPHA,Cell-Cell Contact,Efna4 - Epha1,Efna4,Epha1
+EPHA,Cell-Cell Contact,Efna4 - Epha2,Efna4,Epha2
+EPHA,Cell-Cell Contact,Efna4 - Epha3,Efna4,Epha3
+EPHA,Cell-Cell Contact,Efna4 - Epha4,Efna4,Epha4
+EPHA,Cell-Cell Contact,Efna4 - Epha5,Efna4,Epha5
+EPHA,Cell-Cell Contact,Efna4 - Epha7,Efna4,Epha7
+EPHA,Cell-Cell Contact,Efna4 - Epha8,Efna4,Epha8
+EPHA,Cell-Cell Contact,Efna5 - Epha1,Efna5,Epha1
+EPHA,Cell-Cell Contact,Efna5 - Epha2,Efna5,Epha2
+EPHA,Cell-Cell Contact,Efna5 - Epha3,Efna5,Epha3
+EPHA,Cell-Cell Contact,Efna5 - Epha4,Efna5,Epha4
+EPHA,Cell-Cell Contact,Efna5 - Epha5,Efna5,Epha5
+EPHA,Cell-Cell Contact,Efna5 - Epha7,Efna5,Epha7
+EPHA,Cell-Cell Contact,Efna5 - Epha8,Efna5,Epha8
+EPHA,Cell-Cell Contact,Efna5 - Ephb2,Efna5,Ephb2
+EPHB,Cell-Cell Contact,Efnb1 - Epha4,Efnb1,Epha4
+EPHB,Cell-Cell Contact,Efnb1 - Ephb1,Efnb1,Ephb1
+EPHB,Cell-Cell Contact,Efnb1 - Ephb2,Efnb1,Ephb2
+EPHB,Cell-Cell Contact,Efnb1 - Ephb3,Efnb1,Ephb3
+EPHB,Cell-Cell Contact,Efnb1 - Ephb4,Efnb1,Ephb4
+EPHB,Cell-Cell Contact,Efnb2 - Epha4,Efnb2,Epha4
+EPHB,Cell-Cell Contact,Efnb2 - Ephb1,Efnb2,Ephb1
+EPHB,Cell-Cell Contact,Efnb2 - Ephb2,Efnb2,Ephb2
+EPHB,Cell-Cell Contact,Efnb2 - Ephb3,Efnb2,Ephb3
+EPHB,Cell-Cell Contact,Efnb2 - Ephb4,Efnb2,Ephb4
+EPHB,Cell-Cell Contact,Efnb3 - Epha4,Efnb3,Epha4
+EPHB,Cell-Cell Contact,Efnb3 - Ephb1,Efnb3,Ephb1
+EPHB,Cell-Cell Contact,Efnb3 - Ephb2,Efnb3,Ephb2
+EPHB,Cell-Cell Contact,Efnb3 - Ephb3,Efnb3,Ephb3
+EPHB,Cell-Cell Contact,Efnb3 - Ephb4,Efnb3,Ephb4
+EPHB,Cell-Cell Contact,Efnb3 - Ephb6,Efnb3,Ephb6
+ESAM,Cell-Cell Contact,Esam - Esam,Esam,Esam
+GP1BA,Cell-Cell Contact,Gp1ba - (Itgam+Itgb2),Gp1ba,"Itgam,Itgb2"
+GP1BA,Cell-Cell Contact,Gp1ba - Itgam,Gp1ba,Itgam
+GP1BA,Cell-Cell Contact,Gp1ba - Itgb2,Gp1ba,Itgb2
+ICAM,Cell-Cell Contact,Icam1 - (Itgax+Itgb2),Icam1,"Itgax,Itgb2"
+ICAM,Cell-Cell Contact,Icam1 - Itgax,Icam1,Itgax
+ICAM,Cell-Cell Contact,Icam1 - Itgb2,Icam1,Itgb2
+ICAM,Cell-Cell Contact,Icam1 - (Itgal+Itgb2),Icam1,"Itgal,Itgb2"
+ICAM,Cell-Cell Contact,Icam1 - Itgal,Icam1,Itgal
+ICAM,Cell-Cell Contact,Icam2 - (Itgal+Itgb2),Icam2,"Itgal,Itgb2"
+ICAM,Cell-Cell Contact,Icam2 - Itgal,Icam2,Itgal
+ICAM,Cell-Cell Contact,Icam2 - Itgb2,Icam2,Itgb2
+ICAM,Cell-Cell Contact,Icam1 - (Itgam+Itgb2),Icam1,"Itgam,Itgb2"
+ICAM,Cell-Cell Contact,Icam1 - Itgam,Icam1,Itgam
+ICAM,Cell-Cell Contact,Icam2 - (Itgam+Itgb2),Icam2,"Itgam,Itgb2"
+ICAM,Cell-Cell Contact,Icam2 - Itgam,Icam2,Itgam
+ICAM,Cell-Cell Contact,Icam1 - (Itgal+Itgb2l),Icam1,"Itgal,Itgb2l"
+ICAM,Cell-Cell Contact,Icam1 - Itgb2l,Icam1,Itgb2l
+ICAM,Cell-Cell Contact,Icam2 - (Itgal+Itgb2l),Icam2,"Itgal,Itgb2l"
+ICAM,Cell-Cell Contact,Icam2 - Itgb2l,Icam2,Itgb2l
+ICAM,Cell-Cell Contact,Icam1 - (Itgam+Itgb2l),Icam1,"Itgam,Itgb2l"
+ICAM,Cell-Cell Contact,Icam2 - (Itgam+Itgb2l),Icam2,"Itgam,Itgb2l"
+ICAM,Cell-Cell Contact,Icam1 - Spn,Icam1,Spn
+ICAM,Cell-Cell Contact,Icam5 - Cd209a,Icam5,Cd209a
+ICAM,Cell-Cell Contact,Icam5 - Cd209f,Icam5,Cd209f
+ICOS,Cell-Cell Contact,Icosl - Icos,Icosl,Icos
+ICOS,Cell-Cell Contact,Icosl - Cd28,Icosl,Cd28
+ICOS,Cell-Cell Contact,Icosl - Ctla4,Icosl,Ctla4
+JAM,Cell-Cell Contact,Jam2 - (Itga3+Itgb1),Jam2,"Itga3,Itgb1"
+JAM,Cell-Cell Contact,Jam2 - Itga3,Jam2,Itga3
+JAM,Cell-Cell Contact,Jam2 - Itgb1,Jam2,Itgb1
+JAM,Cell-Cell Contact,Jam2 - (Itgav+Itgb1),Jam2,"Itgav,Itgb1"
+JAM,Cell-Cell Contact,Jam2 - Itgav,Jam2,Itgav
+JAM,Cell-Cell Contact,Jam3 - (Itgam+Itgb2),Jam3,"Itgam,Itgb2"
+JAM,Cell-Cell Contact,Jam3 - Itgam,Jam3,Itgam
+JAM,Cell-Cell Contact,Jam3 - Itgb2,Jam3,Itgb2
+JAM,Cell-Cell Contact,F11r - (Itgal+Itgb2),F11r,"Itgal,Itgb2"
+JAM,Cell-Cell Contact,F11r - Itgal,F11r,Itgal
+JAM,Cell-Cell Contact,F11r - Itgb2,F11r,Itgb2
+JAM,Cell-Cell Contact,Jam3 - (Itgam+Itgb2l),Jam3,"Itgam,Itgb2l"
+JAM,Cell-Cell Contact,Jam3 - Itgb2l,Jam3,Itgb2l
+JAM,Cell-Cell Contact,Jam2 - Jam3,Jam2,Jam3
+JAM,Cell-Cell Contact,F11r - F11r,F11r,F11r
+JAM,Cell-Cell Contact,Jam2 - F11r,Jam2,F11r
+JAM,Cell-Cell Contact,Jam2 - Jam2,Jam2,Jam2
+JAM,Cell-Cell Contact,Jam3 - F11r,Jam3,F11r
+JAM,Cell-Cell Contact,Jam3 - Jam3,Jam3,Jam3
+L1CAM,Cell-Cell Contact,L1cam - (Itgav+Itgb3),L1cam,"Itgav,Itgb3"
+L1CAM,Cell-Cell Contact,L1cam - Itgav,L1cam,Itgav
+L1CAM,Cell-Cell Contact,L1cam - Itgb3,L1cam,Itgb3
+L1CAM,Cell-Cell Contact,L1cam - (Itga4+Itgb7),L1cam,"Itga4,Itgb7"
+L1CAM,Cell-Cell Contact,L1cam - Itga4,L1cam,Itga4
+L1CAM,Cell-Cell Contact,L1cam - Itgb7,L1cam,Itgb7
+L1CAM,Cell-Cell Contact,L1cam - L1cam,L1cam,L1cam
+LAIR1,Cell-Cell Contact,Lair1 - Pira2,Lair1,Pira2
+LCK,Cell-Cell Contact,Lck - (Cd8a+Cd8b1),Lck,"Cd8a,Cd8b1"
+LCK,Cell-Cell Contact,Lck - Cd8a,Lck,Cd8a
+LCK,Cell-Cell Contact,Lck - Cd8b1,Lck,Cd8b1
+MADCAM,Cell-Cell Contact,Madcam1 - (Itga4+Itgb7),Madcam1,"Itga4,Itgb7"
+MADCAM,Cell-Cell Contact,Madcam1 - Itga4,Madcam1,Itga4
+MADCAM,Cell-Cell Contact,Madcam1 - Itgb7,Madcam1,Itgb7
+MAG,Cell-Cell Contact,Mag - Mag,Mag,Mag
+MHC-I,Cell-Cell Contact,H2-T23 - (Klrd1+Klrc1),H2-T23,"Klrd1,Klrc1"
+MHC-I,Cell-Cell Contact,H2-T23 - Klrd1,H2-T23,Klrd1
+MHC-I,Cell-Cell Contact,H2-T23 - Klrc1,H2-T23,Klrc1
+MHC-I,Cell-Cell Contact,H2-T23 - (Klrd1+Klrc2),H2-T23,"Klrd1,Klrc2"
+MHC-I,Cell-Cell Contact,H2-T23 - Klrc2,H2-T23,Klrc2
+MHC-I,Cell-Cell Contact,H2-M2 - Cd8a,H2-M2,Cd8a
+MHC-I,Cell-Cell Contact,H2-M3 - Cd8a,H2-M3,Cd8a
+MHC-I,Cell-Cell Contact,H2-M9 - Cd8a,H2-M9,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q1 - Cd8a,H2-Q1,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q10 - Cd8a,H2-Q10,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q2 - Cd8a,H2-Q2,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q7 - Cd8a,H2-Q7,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q8 - Cd8a,H2-Q8,Cd8a
+MHC-I,Cell-Cell Contact,H2-T22 - Cd8a,H2-T22,Cd8a
+MHC-I,Cell-Cell Contact,H2-T23 - Cd8a,H2-T23,Cd8a
+MHC-I,Cell-Cell Contact,H2-T24 - Cd8a,H2-T24,Cd8a
+MHC-I,Cell-Cell Contact,H2-T3 - Cd8a,H2-T3,Cd8a
+MHC-I,Cell-Cell Contact,H2-T9 - Cd8a,H2-T9,Cd8a
+MHC-I,Cell-Cell Contact,H2-M10.4 - Cd8a,H2-M10.4,Cd8a
+MHC-I,Cell-Cell Contact,H2-M11 - Cd8a,H2-M11,Cd8a
+MHC-I,Cell-Cell Contact,H2-M1 - Cd8a,H2-M1,Cd8a
+MHC-I,Cell-Cell Contact,H2-M10.5 - Cd8a,H2-M10.5,Cd8a
+MHC-I,Cell-Cell Contact,H2-M10.2 - Cd8a,H2-M10.2,Cd8a
+MHC-I,Cell-Cell Contact,H2-M10.6 - Cd8a,H2-M10.6,Cd8a
+MHC-I,Cell-Cell Contact,H2-T10 - Cd8a,H2-T10,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q6 - Cd8a,H2-Q6,Cd8a
+MHC-I,Cell-Cell Contact,H2-M10.3 - Cd8a,H2-M10.3,Cd8a
+MHC-I,Cell-Cell Contact,H2-Bl - Cd8a,H2-Bl,Cd8a
+MHC-I,Cell-Cell Contact,H2-D1 - Cd8a,H2-D1,Cd8a
+MHC-I,Cell-Cell Contact,H2-K1 - Cd8a,H2-K1,Cd8a
+MHC-I,Cell-Cell Contact,H2-M10.1 - Cd8a,H2-M10.1,Cd8a
+MHC-I,Cell-Cell Contact,H2-T18 - Cd8a,H2-T18,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q9 - Cd8a,H2-Q9,Cd8a
+MHC-I,Cell-Cell Contact,H2-T26 - Cd8a,H2-T26,Cd8a
+MHC-I,Cell-Cell Contact,H2-L - Cd8a,H2-L,Cd8a
+MHC-I,Cell-Cell Contact,Gm10499 - Cd8a,Gm10499,Cd8a
+MHC-I,Cell-Cell Contact,H2-Q4 - Cd8a,H2-Q4,Cd8a
+MHC-I,Cell-Cell Contact,H2-T-ps - Cd8a,H2-T-ps,Cd8a
+MHC-I,Cell-Cell Contact,H2-T27 - Cd8a,H2-T27,Cd8a
+MHC-I,Cell-Cell Contact,H2-M5 - Cd8a,H2-M5,Cd8a
+MHC-I,Cell-Cell Contact,H2-T25 - Cd8a,H2-T25,Cd8a
+MHC-I,Cell-Cell Contact,H2-M2 - Cd8b1,H2-M2,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M3 - Cd8b1,H2-M3,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M9 - Cd8b1,H2-M9,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q1 - Cd8b1,H2-Q1,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q10 - Cd8b1,H2-Q10,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q2 - Cd8b1,H2-Q2,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q7 - Cd8b1,H2-Q7,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q8 - Cd8b1,H2-Q8,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T22 - Cd8b1,H2-T22,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T23 - Cd8b1,H2-T23,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T24 - Cd8b1,H2-T24,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T3 - Cd8b1,H2-T3,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T9 - Cd8b1,H2-T9,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M10.4 - Cd8b1,H2-M10.4,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M11 - Cd8b1,H2-M11,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M1 - Cd8b1,H2-M1,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M10.5 - Cd8b1,H2-M10.5,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M10.2 - Cd8b1,H2-M10.2,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M10.6 - Cd8b1,H2-M10.6,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T10 - Cd8b1,H2-T10,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q6 - Cd8b1,H2-Q6,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M10.3 - Cd8b1,H2-M10.3,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Bl - Cd8b1,H2-Bl,Cd8b1
+MHC-I,Cell-Cell Contact,H2-D1 - Cd8b1,H2-D1,Cd8b1
+MHC-I,Cell-Cell Contact,H2-K1 - Cd8b1,H2-K1,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M10.1 - Cd8b1,H2-M10.1,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T18 - Cd8b1,H2-T18,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q9 - Cd8b1,H2-Q9,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T26 - Cd8b1,H2-T26,Cd8b1
+MHC-I,Cell-Cell Contact,H2-L - Cd8b1,H2-L,Cd8b1
+MHC-I,Cell-Cell Contact,Gm10499 - Cd8b1,Gm10499,Cd8b1
+MHC-I,Cell-Cell Contact,H2-Q4 - Cd8b1,H2-Q4,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T-ps - Cd8b1,H2-T-ps,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T27 - Cd8b1,H2-T27,Cd8b1
+MHC-I,Cell-Cell Contact,H2-M5 - Cd8b1,H2-M5,Cd8b1
+MHC-I,Cell-Cell Contact,H2-T25 - Cd8b1,H2-T25,Cd8b1
+MHC-I,Cell-Cell Contact,H2-D1 - Kir3dl1,H2-D1,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-K1 - Kir3dl1,H2-K1,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-Q1 - Kir3dl1,H2-Q1,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-Q10 - Kir3dl1,H2-Q10,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-Q2 - Kir3dl1,H2-Q2,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-Q4 - Kir3dl1,H2-Q4,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-Q6 - Kir3dl1,H2-Q6,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-Q7 - Kir3dl1,H2-Q7,Kir3dl1
+MHC-I,Cell-Cell Contact,H2-D - Klra,H2-D,Klra
+MHC-I,Cell-Cell Contact,H2-K1 - Klra,H2-K1,Klra
+MHC-I,Cell-Cell Contact,Ulbp1 - Klrk1,Ulbp1,Klrk1
+MHC-I,Cell-Cell Contact,Raet1a - Klrk1,Raet1a,Klrk1
+MHC-I,Cell-Cell Contact,H60a - Klrk1,H60a,Klrk1
+MHC-II,Cell-Cell Contact,H2-Ea - Cd4,H2-Ea,Cd4
+MHC-II,Cell-Cell Contact,H2-Aa - Cd4,H2-Aa,Cd4
+MHC-II,Cell-Cell Contact,H2-Ab1 - Cd4,H2-Ab1,Cd4
+MHC-II,Cell-Cell Contact,H2-Eb1 - Cd4,H2-Eb1,Cd4
+MHC-II,Cell-Cell Contact,H2-DMa - Cd4,H2-DMa,Cd4
+MHC-II,Cell-Cell Contact,H2-DMb1 - Cd4,H2-DMb1,Cd4
+MHC-II,Cell-Cell Contact,H2-DMb2 - Cd4,H2-DMb2,Cd4
+MHC-II,Cell-Cell Contact,H2-Oa - Cd4,H2-Oa,Cd4
+MHC-II,Cell-Cell Contact,H2-Ob - Cd4,H2-Ob,Cd4
+MPZ,Cell-Cell Contact,Mpz - Mpzl1,Mpz,Mpzl1
+MPZ,Cell-Cell Contact,Mpz - Mpz,Mpz,Mpz
+MPZ,Cell-Cell Contact,Mpzl1 - Mpzl1,Mpzl1,Mpzl1
+NCAM,Cell-Cell Contact,Ncam1 - Fgfr1,Ncam1,Fgfr1
+NCAM,Cell-Cell Contact,Ncam1 - Ncam1,Ncam1,Ncam1
+NCAM,Cell-Cell Contact,Ncam1 - Ncam2,Ncam1,Ncam2
+NCAM,Cell-Cell Contact,Ncam1 - L1cam,Ncam1,L1cam
+NCAM,Cell-Cell Contact,Ncam2 - L1cam,Ncam2,L1cam
+NECTIN,Cell-Cell Contact,Nectin1 - Cadm3,Nectin1,Cadm3
+NECTIN,Cell-Cell Contact,Nectin1 - Cd96,Nectin1,Cd96
+NECTIN,Cell-Cell Contact,Nectin1 - Nectin4,Nectin1,Nectin4
+NECTIN,Cell-Cell Contact,Nectin3 - Nectin2,Nectin3,Nectin2
+NECTIN,Cell-Cell Contact,Nectin3 - Pvr,Nectin3,Pvr
+NECTIN,Cell-Cell Contact,Nectin3 - Tigit,Nectin3,Tigit
+NECTIN,Cell-Cell Contact,Nectin2 - Cd226,Nectin2,Cd226
+NECTIN,Cell-Cell Contact,Nectin2 - Tigit,Nectin2,Tigit
+NECTIN,Cell-Cell Contact,Nectin1 - Nectin3,Nectin1,Nectin3
+NEGR,Cell-Cell Contact,Negr1 - Negr1,Negr1,Negr1
+NGL,Cell-Cell Contact,Lrrc4c - Ntng1,Lrrc4c,Ntng1
+NGL,Cell-Cell Contact,Lrrc4 - Ntng2,Lrrc4,Ntng2
+NGL,Cell-Cell Contact,Lrrc4b - Ptprf,Lrrc4b,Ptprf
+NKG2D,Cell-Cell Contact,Ulbp1 - (Klrk1+Hcst),Ulbp1,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,Ulbp1 - Klrk1,Ulbp1,Klrk1
+NKG2D,Cell-Cell Contact,Ulbp1 - Hcst,Ulbp1,Hcst
+NOTCH,Cell-Cell Contact,Dlk1 - Notch1,Dlk1,Notch1
+NOTCH,Cell-Cell Contact,Dlk1 - Notch2,Dlk1,Notch2
+NOTCH,Cell-Cell Contact,Dlk1 - Notch3,Dlk1,Notch3
+NOTCH,Cell-Cell Contact,Dlk1 - Notch4,Dlk1,Notch4
+NOTCH,Cell-Cell Contact,Dll1 - Notch1,Dll1,Notch1
+NOTCH,Cell-Cell Contact,Dll1 - Notch3,Dll1,Notch3
+NOTCH,Cell-Cell Contact,Dll1 - Notch4,Dll1,Notch4
+NOTCH,Cell-Cell Contact,Dll3 - Notch1,Dll3,Notch1
+NOTCH,Cell-Cell Contact,Dll3 - Notch2,Dll3,Notch2
+NOTCH,Cell-Cell Contact,Dll3 - Notch3,Dll3,Notch3
+NOTCH,Cell-Cell Contact,Dll3 - Notch4,Dll3,Notch4
+NOTCH,Cell-Cell Contact,Dll4 - Notch1,Dll4,Notch1
+NOTCH,Cell-Cell Contact,Dll4 - Notch2,Dll4,Notch2
+NOTCH,Cell-Cell Contact,Dll4 - Notch3,Dll4,Notch3
+NOTCH,Cell-Cell Contact,Dll4 - Notch4,Dll4,Notch4
+NOTCH,Cell-Cell Contact,Jag1 - Notch1,Jag1,Notch1
+NOTCH,Cell-Cell Contact,Jag1 - Notch2,Jag1,Notch2
+NOTCH,Cell-Cell Contact,Jag1 - Notch3,Jag1,Notch3
+NOTCH,Cell-Cell Contact,Jag1 - Notch4,Jag1,Notch4
+NOTCH,Cell-Cell Contact,Jag2 - Notch1,Jag2,Notch1
+NOTCH,Cell-Cell Contact,Jag2 - Notch2,Jag2,Notch2
+NOTCH,Cell-Cell Contact,Jag2 - Notch3,Jag2,Notch3
+NOTCH,Cell-Cell Contact,Jag2 - Notch4,Jag2,Notch4
+NOTCH,Cell-Cell Contact,Dll1 - Notch2,Dll1,Notch2
+NRXN,Cell-Cell Contact,Nrxn1 - Nlgn1,Nrxn1,Nlgn1
+NRXN,Cell-Cell Contact,Nrxn1 - Nlgn2,Nrxn1,Nlgn2
+NRXN,Cell-Cell Contact,Nrxn1 - Nlgn3,Nrxn1,Nlgn3
+NRXN,Cell-Cell Contact,Nrxn2 - Nlgn1,Nrxn2,Nlgn1
+NRXN,Cell-Cell Contact,Nrxn2 - Nlgn2,Nrxn2,Nlgn2
+NRXN,Cell-Cell Contact,Nrxn2 - Nlgn3,Nrxn2,Nlgn3
+NRXN,Cell-Cell Contact,Nrxn3 - Nlgn1,Nrxn3,Nlgn1
+NRXN,Cell-Cell Contact,Nrxn3 - Nlgn2,Nrxn3,Nlgn2
+NRXN,Cell-Cell Contact,Nrxn3 - Nlgn3,Nrxn3,Nlgn3
+OCLN,Cell-Cell Contact,Ocln - Ocln,Ocln,Ocln
+PD-L1,Cell-Cell Contact,Cd274 - Pdcd1,Cd274,Pdcd1
+PDL2,Cell-Cell Contact,Pdcd1lg2 - Pdcd1,Pdcd1lg2,Pdcd1
+PECAM1,Cell-Cell Contact,Pecam1 - Pecam1,Pecam1,Pecam1
+PTPRM,Cell-Cell Contact,Ptprm - Ptprm,Ptprm,Ptprm
+PVR,Cell-Cell Contact,Pvr - Cd226,Pvr,Cd226
+PVR,Cell-Cell Contact,Pvr - Tigit,Pvr,Tigit
+SELE,Cell-Cell Contact,Sele - Cd44,Sele,Cd44
+SELE,Cell-Cell Contact,Sele - Glg1,Sele,Glg1
+SELL,Cell-Cell Contact,Sell - Cd34,Sell,Cd34
+SELL,Cell-Cell Contact,Sell - Podxl,Sell,Podxl
+SELL,Cell-Cell Contact,Sell - Glycam1,Sell,Glycam1
+SELL,Cell-Cell Contact,Sell - Madcam1,Sell,Madcam1
+SELPLG,Cell-Cell Contact,Selplg - Sele,Selplg,Sele
+SELPLG,Cell-Cell Contact,Selplg - Sell,Selplg,Sell
+SELPLG,Cell-Cell Contact,Selplg - Selp,Selplg,Selp
+SEMA4,Cell-Cell Contact,Sema4a - (Nrp1+Plxna1),Sema4a,"Nrp1,Plxna1"
+SEMA4,Cell-Cell Contact,Sema4a - Nrp1,Sema4a,Nrp1
+SEMA4,Cell-Cell Contact,Sema4a - Plxna1,Sema4a,Plxna1
+SEMA4,Cell-Cell Contact,Sema4a - (Nrp1+Plxna2),Sema4a,"Nrp1,Plxna2"
+SEMA4,Cell-Cell Contact,Sema4a - Plxna2,Sema4a,Plxna2
+SEMA4,Cell-Cell Contact,Sema4a - (Nrp1+Plxna3),Sema4a,"Nrp1,Plxna3"
+SEMA4,Cell-Cell Contact,Sema4a - Plxna3,Sema4a,Plxna3
+SEMA4,Cell-Cell Contact,Sema4a - (Nrp1+Plxna4),Sema4a,"Nrp1,Plxna4"
+SEMA4,Cell-Cell Contact,Sema4a - Plxna4,Sema4a,Plxna4
+SEMA4,Cell-Cell Contact,Sema4a - Plxnb1,Sema4a,Plxnb1
+SEMA4,Cell-Cell Contact,Sema4a - Plxnb2,Sema4a,Plxnb2
+SEMA4,Cell-Cell Contact,Sema4a - Plxnb3,Sema4a,Plxnb3
+SEMA4,Cell-Cell Contact,Sema4d - Plxnb1,Sema4d,Plxnb1
+SEMA4,Cell-Cell Contact,Sema4d - Plxnb2,Sema4d,Plxnb2
+SEMA4,Cell-Cell Contact,Sema4d - Plxnb3,Sema4d,Plxnb3
+SEMA4,Cell-Cell Contact,Sema4c - Plxnb2,Sema4c,Plxnb2
+SEMA4,Cell-Cell Contact,Sema4g - Plxnb2,Sema4g,Plxnb2
+SEMA4,Cell-Cell Contact,Sema4a - Timd2,Sema4a,Timd2
+SEMA4,Cell-Cell Contact,Sema4d - Cd72,Sema4d,Cd72
+SEMA5,Cell-Cell Contact,Sema5a - Plxna1,Sema5a,Plxna1
+SEMA5,Cell-Cell Contact,Sema5b - Plxna1,Sema5b,Plxna1
+SEMA5,Cell-Cell Contact,Sema5a - Plxna3,Sema5a,Plxna3
+SEMA5,Cell-Cell Contact,Sema5b - Plxna3,Sema5b,Plxna3
+SEMA5,Cell-Cell Contact,Sema5a - Plxnb3,Sema5a,Plxnb3
+SEMA6,Cell-Cell Contact,Sema6d - (Plxna1+Kdr),Sema6d,"Plxna1,Kdr"
+SEMA6,Cell-Cell Contact,Sema6d - Plxna1,Sema6d,Plxna1
+SEMA6,Cell-Cell Contact,Sema6d - Kdr,Sema6d,Kdr
+SEMA6,Cell-Cell Contact,Sema6d - (Plxna1+Trem2+Tyrobp),Sema6d,"Plxna1,Trem2,Tyrobp"
+SEMA6,Cell-Cell Contact,Sema6d - Trem2,Sema6d,Trem2
+SEMA6,Cell-Cell Contact,Sema6d - Tyrobp,Sema6d,Tyrobp
+SEMA6,Cell-Cell Contact,Sema6a - Plxna2,Sema6a,Plxna2
+SEMA6,Cell-Cell Contact,Sema6b - Plxna2,Sema6b,Plxna2
+SEMA6,Cell-Cell Contact,Sema6a - Plxna4,Sema6a,Plxna4
+SEMA6,Cell-Cell Contact,Sema6b - Plxna4,Sema6b,Plxna4
+SEMA7,Cell-Cell Contact,Sema7a - (Itgb1+Itga1),Sema7a,"Itgb1,Itga1"
+SEMA7,Cell-Cell Contact,Sema7a - Itgb1,Sema7a,Itgb1
+SEMA7,Cell-Cell Contact,Sema7a - Itga1,Sema7a,Itga1
+SEMA7,Cell-Cell Contact,Sema7a - Plxnc1,Sema7a,Plxnc1
+SN,Cell-Cell Contact,Siglec1 - Spn,Siglec1,Spn
+THY1,Cell-Cell Contact,Thy1 - (Itgam+Itgb2),Thy1,"Itgam,Itgb2"
+THY1,Cell-Cell Contact,Thy1 - Itgam,Thy1,Itgam
+THY1,Cell-Cell Contact,Thy1 - Itgb2,Thy1,Itgb2
+THY1,Cell-Cell Contact,Thy1 - (Itgax+Itgb2),Thy1,"Itgax,Itgb2"
+THY1,Cell-Cell Contact,Thy1 - Itgax,Thy1,Itgax
+THY1,Cell-Cell Contact,Thy1 - (Itgav+Itgb3),Thy1,"Itgav,Itgb3"
+THY1,Cell-Cell Contact,Thy1 - Itgav,Thy1,Itgav
+THY1,Cell-Cell Contact,Thy1 - Itgb3,Thy1,Itgb3
+VCAM,Cell-Cell Contact,"Itga4, Itgb1 - Vcam1","Itga4, Itgb1",Vcam1
+VCAM,Cell-Cell Contact,"Itga9, Itgb1 - Vcam1","Itga9, Itgb1",Vcam1
+VCAM,Cell-Cell Contact,"Itga4, Itgb7 - Vcam1","Itga4, Itgb7",Vcam1
+VISTA,Cell-Cell Contact,Vsir - Igsf11,Vsir,Igsf11
+CDH,Cell-Cell Contact,Cdh3 - Cdh3,Cdh3,Cdh3
+CDH,Cell-Cell Contact,Cdh12 - (Itga1+Itgb1),Cdh12,"Itga1,Itgb1"
+CDH,Cell-Cell Contact,Cdh12 - Itga1,Cdh12,Itga1
+CDH,Cell-Cell Contact,Cdh12 - Itgb1,Cdh12,Itgb1
+DESMOSOME,Cell-Cell Contact,Dsc1 - Dsg3,Dsc1,Dsg3
+DESMOSOME,Cell-Cell Contact,Dsc1 - Dsg4,Dsc1,Dsg4
+DESMOSOME,Cell-Cell Contact,Dsc2 - Dsg3,Dsc2,Dsg3
+DESMOSOME,Cell-Cell Contact,Dsc2 - Dsg4,Dsc2,Dsg4
+DESMOSOME,Cell-Cell Contact,Dsc3 - Dsg3,Dsc3,Dsg3
+DESMOSOME,Cell-Cell Contact,Dsc3 - Dsg4,Dsc3,Dsg4
+GAP,Cell-Cell Contact,Gja5 - Gja5,Gja5,Gja5
+GAP,Cell-Cell Contact,Gja1 - Gja5,Gja1,Gja5
+GAP,Cell-Cell Contact,Gja6 - Gja5,Gja6,Gja5
+GAP,Cell-Cell Contact,Gjc1 - Gja5,Gjc1,Gja5
+GAP,Cell-Cell Contact,Gja3 - Gja5,Gja3,Gja5
+GAP,Cell-Cell Contact,Gja1 - Gja1,Gja1,Gja1
+GAP,Cell-Cell Contact,Gja1 - Gja6,Gja1,Gja6
+GAP,Cell-Cell Contact,Gja6 - Gja6,Gja6,Gja6
+GAP,Cell-Cell Contact,Gjc1 - Gja1,Gjc1,Gja1
+GAP,Cell-Cell Contact,Gjc1 - Gja6,Gjc1,Gja6
+GAP,Cell-Cell Contact,Gja3 - Gja1,Gja3,Gja1
+GAP,Cell-Cell Contact,Gja3 - Gja6,Gja3,Gja6
+GAP,Cell-Cell Contact,Gjc1 - Gjc1,Gjc1,Gjc1
+GAP,Cell-Cell Contact,Gja3 - Gjc1,Gja3,Gjc1
+GAP,Cell-Cell Contact,Gja3 - Gja3,Gja3,Gja3
+CLDN,Cell-Cell Contact,Cldn1 - Cldn1,Cldn1,Cldn1
+CLDN,Cell-Cell Contact,Cldn2 - Cldn2,Cldn2,Cldn2
+CLDN,Cell-Cell Contact,Cldn3 - Cldn3,Cldn3,Cldn3
+PCDH,Cell-Cell Contact,Pcdha9 - Pcdha9,Pcdha9,Pcdha9
+PCDH,Cell-Cell Contact,Pcdha11 - Pcdha11,Pcdha11,Pcdha11
+PCDH,Cell-Cell Contact,Pcdha10 - Pcdha10,Pcdha10,Pcdha10
+PCDH,Cell-Cell Contact,Pcdha12 - Pcdha12,Pcdha12,Pcdha12
+PCDH,Cell-Cell Contact,Pcdha1 - Pcdha1,Pcdha1,Pcdha1
+PCDH,Cell-Cell Contact,Pcdha2 - Pcdha2,Pcdha2,Pcdha2
+PCDH,Cell-Cell Contact,Pcdha3 - Pcdha3,Pcdha3,Pcdha3
+PCDH,Cell-Cell Contact,Pcdha4b - Pcdha4b,Pcdha4b,Pcdha4b
+PCDH,Cell-Cell Contact,Pcdha4b - Pcdha4,Pcdha4b,Pcdha4
+PCDH,Cell-Cell Contact,Pcdha4 - Pcdha4,Pcdha4,Pcdha4
+PCDH,Cell-Cell Contact,Pcdha5 - Pcdha5,Pcdha5,Pcdha5
+PCDH,Cell-Cell Contact,Pcdha6 - Pcdha6,Pcdha6,Pcdha6
+PCDH,Cell-Cell Contact,Pcdha7 - Pcdha7,Pcdha7,Pcdha7
+PCDH,Cell-Cell Contact,Pcdha8 - Pcdha8,Pcdha8,Pcdha8
+PCDH,Cell-Cell Contact,Pcdhac1 - Pcdhac1,Pcdhac1,Pcdhac1
+PCDH,Cell-Cell Contact,Pcdhac2 - Pcdhac2,Pcdhac2,Pcdhac2
+PCDH,Cell-Cell Contact,Pcdhb1 - Pcdhb1,Pcdhb1,Pcdhb1
+PCDH,Cell-Cell Contact,Pcdhb18 - Pcdhb18,Pcdhb18,Pcdhb18
+PCDH,Cell-Cell Contact,Pcdhb19 - Pcdhb19,Pcdhb19,Pcdhb19
+PCDH,Cell-Cell Contact,Pcdhb19 - Pcdhb21,Pcdhb19,Pcdhb21
+PCDH,Cell-Cell Contact,Pcdhb21 - Pcdhb21,Pcdhb21,Pcdhb21
+PCDH,Cell-Cell Contact,Pcdhb16 - Pcdhb16,Pcdhb16,Pcdhb16
+PCDH,Cell-Cell Contact,Pcdhb20 - Pcdhb20,Pcdhb20,Pcdhb20
+PCDH,Cell-Cell Contact,Pcdhb22 - Pcdhb22,Pcdhb22,Pcdhb22
+PCDH,Cell-Cell Contact,Pcdhb17 - Pcdhb17,Pcdhb17,Pcdhb17
+PCDH,Cell-Cell Contact,Pcdhb2 - Pcdhb2,Pcdhb2,Pcdhb2
+PCDH,Cell-Cell Contact,Pcdhb3 - Pcdhb3,Pcdhb3,Pcdhb3
+PCDH,Cell-Cell Contact,Pcdhb7 - Pcdhb7,Pcdhb7,Pcdhb7
+PCDH,Cell-Cell Contact,Pcdhb7 - Pcdhb5,Pcdhb7,Pcdhb5
+PCDH,Cell-Cell Contact,Pcdhb7 - Pcdhb9,Pcdhb7,Pcdhb9
+PCDH,Cell-Cell Contact,Pcdhb5 - Pcdhb5,Pcdhb5,Pcdhb5
+PCDH,Cell-Cell Contact,Pcdhb5 - Pcdhb9,Pcdhb5,Pcdhb9
+PCDH,Cell-Cell Contact,Pcdhb9 - Pcdhb9,Pcdhb9,Pcdhb9
+PCDH,Cell-Cell Contact,Pcdhb4 - Pcdhb4,Pcdhb4,Pcdhb4
+PCDH,Cell-Cell Contact,Pcdhb4 - Pcdhb12,Pcdhb4,Pcdhb12
+PCDH,Cell-Cell Contact,Pcdhb4 - Pcdhb10,Pcdhb4,Pcdhb10
+PCDH,Cell-Cell Contact,Pcdhb4 - Pcdhb11,Pcdhb4,Pcdhb11
+PCDH,Cell-Cell Contact,Pcdhb4 - Pcdhb8,Pcdhb4,Pcdhb8
+PCDH,Cell-Cell Contact,Pcdhb4 - Pcdhb6,Pcdhb4,Pcdhb6
+PCDH,Cell-Cell Contact,Pcdhb12 - Pcdhb12,Pcdhb12,Pcdhb12
+PCDH,Cell-Cell Contact,Pcdhb12 - Pcdhb10,Pcdhb12,Pcdhb10
+PCDH,Cell-Cell Contact,Pcdhb12 - Pcdhb11,Pcdhb12,Pcdhb11
+PCDH,Cell-Cell Contact,Pcdhb12 - Pcdhb8,Pcdhb12,Pcdhb8
+PCDH,Cell-Cell Contact,Pcdhb12 - Pcdhb6,Pcdhb12,Pcdhb6
+PCDH,Cell-Cell Contact,Pcdhb10 - Pcdhb10,Pcdhb10,Pcdhb10
+PCDH,Cell-Cell Contact,Pcdhb10 - Pcdhb11,Pcdhb10,Pcdhb11
+PCDH,Cell-Cell Contact,Pcdhb10 - Pcdhb8,Pcdhb10,Pcdhb8
+PCDH,Cell-Cell Contact,Pcdhb10 - Pcdhb6,Pcdhb10,Pcdhb6
+PCDH,Cell-Cell Contact,Pcdhb11 - Pcdhb11,Pcdhb11,Pcdhb11
+PCDH,Cell-Cell Contact,Pcdhb11 - Pcdhb8,Pcdhb11,Pcdhb8
+PCDH,Cell-Cell Contact,Pcdhb11 - Pcdhb6,Pcdhb11,Pcdhb6
+PCDH,Cell-Cell Contact,Pcdhb8 - Pcdhb8,Pcdhb8,Pcdhb8
+PCDH,Cell-Cell Contact,Pcdhb8 - Pcdhb6,Pcdhb8,Pcdhb6
+PCDH,Cell-Cell Contact,Pcdhb6 - Pcdhb6,Pcdhb6,Pcdhb6
+PCDH,Cell-Cell Contact,Pcdhb13 - Pcdhb13,Pcdhb13,Pcdhb13
+PCDH,Cell-Cell Contact,Pcdhb15 - Pcdhb15,Pcdhb15,Pcdhb15
+PCDH,Cell-Cell Contact,Pcdhga1 - Pcdhga1,Pcdhga1,Pcdhga1
+PCDH,Cell-Cell Contact,Pcdhga10 - Pcdhga10,Pcdhga10,Pcdhga10
+PCDH,Cell-Cell Contact,Pcdhga11 - Pcdhga11,Pcdhga11,Pcdhga11
+PCDH,Cell-Cell Contact,Pcdhga12 - Pcdhga12,Pcdhga12,Pcdhga12
+PCDH,Cell-Cell Contact,Pcdhga2 - Pcdhga2,Pcdhga2,Pcdhga2
+PCDH,Cell-Cell Contact,Pcdhga3 - Pcdhga3,Pcdhga3,Pcdhga3
+PCDH,Cell-Cell Contact,Pcdhga4 - Pcdhga4,Pcdhga4,Pcdhga4
+PCDH,Cell-Cell Contact,Pcdhga5 - Pcdhga5,Pcdhga5,Pcdhga5
+PCDH,Cell-Cell Contact,Pcdhga6 - Pcdhga6,Pcdhga6,Pcdhga6
+PCDH,Cell-Cell Contact,Pcdhga7 - Pcdhga7,Pcdhga7,Pcdhga7
+PCDH,Cell-Cell Contact,Pcdhga8 - Pcdhga8,Pcdhga8,Pcdhga8
+PCDH,Cell-Cell Contact,Pcdhga9 - Pcdhga9,Pcdhga9,Pcdhga9
+PCDH,Cell-Cell Contact,Pcdhgb1 - Pcdhgb1,Pcdhgb1,Pcdhgb1
+PCDH,Cell-Cell Contact,Pcdhgb2 - Pcdhgb2,Pcdhgb2,Pcdhgb2
+PCDH,Cell-Cell Contact,Pcdhgb8 - Pcdhgb8,Pcdhgb8,Pcdhgb8
+PCDH,Cell-Cell Contact,Pcdhgb4 - Pcdhgb4,Pcdhgb4,Pcdhgb4
+PCDH,Cell-Cell Contact,Pcdhgb5 - Pcdhgb5,Pcdhgb5,Pcdhgb5
+PCDH,Cell-Cell Contact,Pcdhgb6 - Pcdhgb6,Pcdhgb6,Pcdhgb6
+PCDH,Cell-Cell Contact,Pcdhgb7 - Pcdhgb7,Pcdhgb7,Pcdhgb7
+PCDH,Cell-Cell Contact,Pcdhgc3 - Pcdhgc3,Pcdhgc3,Pcdhgc3
+PCDH,Cell-Cell Contact,Pcdhgc4 - Pcdhgc4,Pcdhgc4,Pcdhgc4
+PCDH,Cell-Cell Contact,Pcdhgc5 - Pcdhgc5,Pcdhgc5,Pcdhgc5
+KLK,Secreted Signaling,Klk6 - F2r,Klk6,F2r
+KLK,Secreted Signaling,Klk6 - F2rl1,Klk6,F2rl1
+KLK,Secreted Signaling,Klk5 - F2rl1,Klk5,F2rl1
+KLK,Secreted Signaling,Klk4 - F2r,Klk4,F2r
+KLK,Secreted Signaling,Klk1 - F2r,Klk1,F2r
+KLK,Secreted Signaling,Klk14 - F2r,Klk14,F2r
+KLK,Secreted Signaling,Klk4 - F2rl1,Klk4,F2rl1
+KLK,Secreted Signaling,Klk14 - F2rl1,Klk14,F2rl1
+KLK,Secreted Signaling,Klk7 - F2rl1,Klk7,F2rl1
+KLK,Secreted Signaling,Klk8 - F2r,Klk8,F2r
+ADM,Secreted Signaling,Adm - (Calcr+Ramp1),Adm,"Calcr,Ramp1"
+ADM,Secreted Signaling,Adm - Calcr,Adm,Calcr
+ADM,Secreted Signaling,Adm - Ramp1,Adm,Ramp1
+ADM,Secreted Signaling,Adm - (Calcr+Ramp2),Adm,"Calcr,Ramp2"
+ADM,Secreted Signaling,Adm - Ramp2,Adm,Ramp2
+ADM,Secreted Signaling,Adm - (Calcr+Ramp3),Adm,"Calcr,Ramp3"
+ADM,Secreted Signaling,Adm - Ramp3,Adm,Ramp3
+CALC,Secreted Signaling,Calca - (Calcr+Ramp1),Calca,"Calcr,Ramp1"
+CALC,Secreted Signaling,Calca - Calcr,Calca,Calcr
+CALC,Secreted Signaling,Calca - Ramp1,Calca,Ramp1
+CALC,Secreted Signaling,Calca - (Calcr+Ramp2),Calca,"Calcr,Ramp2"
+CALC,Secreted Signaling,Calca - Ramp2,Calca,Ramp2
+CALC,Secreted Signaling,Calca - (Calcr+Ramp3),Calca,"Calcr,Ramp3"
+CALC,Secreted Signaling,Calca - Ramp3,Calca,Ramp3
+CALC,Secreted Signaling,Calcb - (Calcr+Ramp1),Calcb,"Calcr,Ramp1"
+CALC,Secreted Signaling,Calcb - Calcr,Calcb,Calcr
+CALC,Secreted Signaling,Calcb - Ramp1,Calcb,Ramp1
+CALC,Secreted Signaling,Calcb - (Calcr+Ramp2),Calcb,"Calcr,Ramp2"
+CALC,Secreted Signaling,Calcb - Ramp2,Calcb,Ramp2
+CALC,Secreted Signaling,Calcb - (Calcr+Ramp3),Calcb,"Calcr,Ramp3"
+CALC,Secreted Signaling,Calcb - Ramp3,Calcb,Ramp3
+IAPP,Secreted Signaling,Iapp - (Calcr+Ramp1),Iapp,"Calcr,Ramp1"
+IAPP,Secreted Signaling,Iapp - Calcr,Iapp,Calcr
+IAPP,Secreted Signaling,Iapp - Ramp1,Iapp,Ramp1
+IAPP,Secreted Signaling,Iapp - (Calcr+Ramp2),Iapp,"Calcr,Ramp2"
+IAPP,Secreted Signaling,Iapp - Ramp2,Iapp,Ramp2
+IAPP,Secreted Signaling,Iapp - (Calcr+Ramp3),Iapp,"Calcr,Ramp3"
+IAPP,Secreted Signaling,Iapp - Ramp3,Iapp,Ramp3
+PROCR,Secreted Signaling,Proc - (Procr+Hsp90aa1),Proc,"Procr,Hsp90aa1"
+PROCR,Secreted Signaling,Proc - Procr,Proc,Procr
+PROCR,Secreted Signaling,Proc - Hsp90aa1,Proc,Hsp90aa1
+PROCR,Secreted Signaling,Proc - (Procr+F2r),Proc,"Procr,F2r"
+PROCR,Secreted Signaling,Proc - F2r,Proc,F2r
+VTN,ECM-Receptor,Vtn - Plaur,Vtn,Plaur
+ADGRA,Cell-Cell Contact,Sdc1 - Adgra2,Sdc1,Adgra2
+ADGRA,Cell-Cell Contact,Sdc2 - Adgra2,Sdc2,Adgra2
+ADGRA,Cell-Cell Contact,"Itgav, Itgb3 - Adgra2","Itgav, Itgb3",Adgra2
+ADGRB,Cell-Cell Contact,Tax1bp3 - Adgrb1,Tax1bp3,Adgrb1
+ADGRB,Cell-Cell Contact,Rtn4r - Adgrb1,Rtn4r,Adgrb1
+ADGRB,Cell-Cell Contact,"Itgav, Itgb5 - Adgrb1","Itgav, Itgb5",Adgrb1
+ADGRB,Cell-Cell Contact,Tax1bp3 - Adgrb2,Tax1bp3,Adgrb2
+ADGRB,Cell-Cell Contact,C1ql1 - Adgrb3,C1ql1,Adgrb3
+ADGRB,Cell-Cell Contact,C1ql2 - Adgrb3,C1ql2,Adgrb3
+ADGRB,Cell-Cell Contact,C1ql3 - Adgrb3,C1ql3,Adgrb3
+ADGRB,Cell-Cell Contact,C1ql4 - Adgrb3,C1ql4,Adgrb3
+ADGRE,Cell-Cell Contact,Thy1 - Adgre5,Thy1,Adgre5
+ADGRE,Cell-Cell Contact,"Itgav, Itgb1 - Adgre5","Itgav, Itgb1",Adgre5
+ADGRE,Cell-Cell Contact,"Itgav, Itgb3 - Adgre5","Itgav, Itgb3",Adgre5
+ADGRE,Cell-Cell Contact,Cd55 - Adgre5,Cd55,Adgre5
+ADGRE,Cell-Cell Contact,Cd55b - Adgre5,Cd55b,Adgre5
+ADGRE,Cell-Cell Contact,Lpar1 - Adgre5,Lpar1,Adgre5
+ADGRE,Cell-Cell Contact,Lpar2 - Adgre5,Lpar2,Adgre5
+ADGRE,Cell-Cell Contact,Lpar3 - Adgre5,Lpar3,Adgre5
+ADGRE,Cell-Cell Contact,Sftpd - Adgre5,Sftpd,Adgre5
+ADGRG,Cell-Cell Contact,Col3a1 - Adgrg1,Col3a1,Adgrg1
+ADGRG,Cell-Cell Contact,Gast - Adgrg1,Gast,Adgrg1
+ADGRG,Cell-Cell Contact,Tgm2 - Adgrg1,Tgm2,Adgrg1
+ADGRG,Cell-Cell Contact,Col4a1 - Adgrg6,Col4a1,Adgrg6
+ADGRG,Cell-Cell Contact,Col4a2 - Adgrg6,Col4a2,Adgrg6
+ADGRG,Cell-Cell Contact,Col4a3 - Adgrg6,Col4a3,Adgrg6
+ADGRG,Cell-Cell Contact,Col4a4 - Adgrg6,Col4a4,Adgrg6
+ADGRG,Cell-Cell Contact,Col4a5 - Adgrg6,Col4a5,Adgrg6
+ADGRG,Cell-Cell Contact,Col4a6 - Adgrg6,Col4a6,Adgrg6
+ADGRG,Cell-Cell Contact,Lama2 - Adgrg6,Lama2,Adgrg6
+ADGRG,Cell-Cell Contact,Prnp - Adgrg6,Prnp,Adgrg6
+ADGRL,Cell-Cell Contact,Flrt1 - Adgrl1,Flrt1,Adgrl1
+ADGRL,Cell-Cell Contact,Flrt2 - Adgrl1,Flrt2,Adgrl1
+ADGRL,Cell-Cell Contact,Flrt3 - Adgrl1,Flrt3,Adgrl1
+ADGRL,Cell-Cell Contact,Nrxn1 - Adgrl1,Nrxn1,Adgrl1
+ADGRL,Cell-Cell Contact,Nrxn2 - Adgrl1,Nrxn2,Adgrl1
+ADGRL,Cell-Cell Contact,Nrxn3 - Adgrl1,Nrxn3,Adgrl1
+ADGRL,Cell-Cell Contact,Tenm1 - Adgrl1,Tenm1,Adgrl1
+ADGRL,Cell-Cell Contact,Tenm2 - Adgrl1,Tenm2,Adgrl1
+ADGRL,Cell-Cell Contact,Tenm3 - Adgrl1,Tenm3,Adgrl1
+ADGRL,Cell-Cell Contact,Tenm4 - Adgrl1,Tenm4,Adgrl1
+ADGRL,Cell-Cell Contact,"Tenm2, Flrt1 - Adgrl1","Tenm2, Flrt1",Adgrl1
+ADGRL,Cell-Cell Contact,"Tenm2, Flrt3 - Adgrl1","Tenm2, Flrt3",Adgrl1
+ADGRL,Cell-Cell Contact,"Tenm4, Flrt1 - Adgrl1","Tenm4, Flrt1",Adgrl1
+ADGRL,Cell-Cell Contact,"Tenm4, Flrt3 - Adgrl1","Tenm4, Flrt3",Adgrl1
+ADGRL,Cell-Cell Contact,Flrt1 - Adgrl2,Flrt1,Adgrl2
+ADGRL,Cell-Cell Contact,Flrt2 - Adgrl2,Flrt2,Adgrl2
+ADGRL,Cell-Cell Contact,Flrt3 - Adgrl2,Flrt3,Adgrl2
+ADGRL,Cell-Cell Contact,Tenm1 - Adgrl2,Tenm1,Adgrl2
+ADGRL,Cell-Cell Contact,Tenm2 - Adgrl2,Tenm2,Adgrl2
+ADGRL,Cell-Cell Contact,Tenm3 - Adgrl2,Tenm3,Adgrl2
+ADGRL,Cell-Cell Contact,Tenm4 - Adgrl2,Tenm4,Adgrl2
+ADGRL,Cell-Cell Contact,"Tenm2, Flrt3 - Adgrl2","Tenm2, Flrt3",Adgrl2
+ADGRL,Cell-Cell Contact,Flrt1 - Adgrl3,Flrt1,Adgrl3
+ADGRL,Cell-Cell Contact,Flrt2 - Adgrl3,Flrt2,Adgrl3
+ADGRL,Cell-Cell Contact,Flrt3 - Adgrl3,Flrt3,Adgrl3
+ADGRL,Cell-Cell Contact,Tenm1 - Adgrl3,Tenm1,Adgrl3
+ADGRL,Cell-Cell Contact,Tenm2 - Adgrl3,Tenm2,Adgrl3
+ADGRL,Cell-Cell Contact,Tenm3 - Adgrl3,Tenm3,Adgrl3
+ADGRL,Cell-Cell Contact,Tenm4 - Adgrl3,Tenm4,Adgrl3
+ADGRL,Cell-Cell Contact,Unc5a - Adgrl3,Unc5a,Adgrl3
+ADGRL,Cell-Cell Contact,"Tenm3, Flrt1 - Adgrl3","Tenm3, Flrt1",Adgrl3
+ADGRL,Cell-Cell Contact,"Tenm3, Flrt3 - Adgrl3","Tenm3, Flrt3",Adgrl3
+FLRT,Cell-Cell Contact,Flrt1 - Flrt1,Flrt1,Flrt1
+FLRT,Cell-Cell Contact,Flrt2 - Flrt2,Flrt2,Flrt2
+FLRT,Cell-Cell Contact,Flrt3 - Flrt3,Flrt3,Flrt3
+UNC5,Cell-Cell Contact,Flrt1 - Unc5a,Flrt1,Unc5a
+UNC5,Cell-Cell Contact,Flrt2 - Unc5a,Flrt2,Unc5a
+UNC5,Cell-Cell Contact,Flrt3 - Unc5a,Flrt3,Unc5a
+UNC5,Cell-Cell Contact,Flrt1 - Unc5b,Flrt1,Unc5b
+UNC5,Cell-Cell Contact,Flrt2 - Unc5b,Flrt2,Unc5b
+UNC5,Cell-Cell Contact,Flrt3 - Unc5b,Flrt3,Unc5b
+UNC5,Cell-Cell Contact,Flrt1 - Unc5c,Flrt1,Unc5c
+UNC5,Cell-Cell Contact,Flrt2 - Unc5c,Flrt2,Unc5c
+UNC5,Cell-Cell Contact,Flrt3 - Unc5c,Flrt3,Unc5c
+UNC5,Cell-Cell Contact,Flrt1 - Unc5d,Flrt1,Unc5d
+UNC5,Cell-Cell Contact,Flrt2 - Unc5d,Flrt2,Unc5d
+UNC5,Cell-Cell Contact,Flrt3 - Unc5d,Flrt3,Unc5d
+AGT,Secreted Signaling,Agt - Agtr2,Agt,Agtr2
+NRXN,Cell-Cell Contact,Nrxn1 - Clstn1,Nrxn1,Clstn1
+NRXN,Cell-Cell Contact,Nrxn2 - Clstn1,Nrxn2,Clstn1
+NRXN,Cell-Cell Contact,Nrxn1 - Clstn2,Nrxn1,Clstn2
+NRXN,Cell-Cell Contact,Nrxn2 - Clstn2,Nrxn2,Clstn2
+NRXN,Cell-Cell Contact,Nrxn1 - Clstn3,Nrxn1,Clstn3
+NRXN,Cell-Cell Contact,Nrxn2 - Clstn3,Nrxn2,Clstn3
+NRXN,Cell-Cell Contact,Nrxn1 - Dag1,Nrxn1,Dag1
+NRXN,Cell-Cell Contact,Nrxn2 - Dag1,Nrxn2,Dag1
+TAFA,Secreted Signaling,Tafa4 - Fpr1,Tafa4,Fpr1
+CTSG,Secreted Signaling,Ctsg - Fpr1,Ctsg,Fpr1
+ANNEXIN,Secreted Signaling,Anxa1 - Fpr-rs7,Anxa1,Fpr-rs7
+ANNEXIN,Secreted Signaling,Anxa1 - Fpr-rs6,Anxa1,Fpr-rs6
+ANNEXIN,Secreted Signaling,Anxa1 - Fpr-rs4,Anxa1,Fpr-rs4
+ANNEXIN,Secreted Signaling,Anxa1 - Fpr-rs3,Anxa1,Fpr-rs3
+GALANIN,Secreted Signaling,Galp - Galr3,Galp,Galr3
+PTPR,Cell-Cell Contact,Lrfn4 - Ptprd,Lrfn4,Ptprd
+PTPR,Cell-Cell Contact,Lrfn4 - Ptprf,Lrfn4,Ptprf
+PTPR,Cell-Cell Contact,Lrfn4 - Ptprs,Lrfn4,Ptprs
+PTPR,Cell-Cell Contact,Lrfn5 - Ptprd,Lrfn5,Ptprd
+PTPR,Cell-Cell Contact,Lrfn5 - Ptprf,Lrfn5,Ptprf
+PTPR,Cell-Cell Contact,Lrfn5 - Ptprs,Lrfn5,Ptprs
+PTPR,Cell-Cell Contact,Lrrc4b - Ptprd,Lrrc4b,Ptprd
+PTPR,Cell-Cell Contact,Lrrc4b - Ptprs,Lrrc4b,Ptprs
+PTPR,Cell-Cell Contact,Lrrc4c - Ptprf,Lrrc4c,Ptprf
+NRXN,Cell-Cell Contact,Nrxn1 - Lrrtm1,Nrxn1,Lrrtm1
+NRXN,Cell-Cell Contact,Nrxn2 - Lrrtm1,Nrxn2,Lrrtm1
+NRXN,Cell-Cell Contact,Nrxn3 - Lrrtm1,Nrxn3,Lrrtm1
+NRXN,Cell-Cell Contact,Nrxn1 - Lrrtm2,Nrxn1,Lrrtm2
+NRXN,Cell-Cell Contact,Nrxn2 - Lrrtm2,Nrxn2,Lrrtm2
+NRXN,Cell-Cell Contact,Nrxn3 - Lrrtm2,Nrxn3,Lrrtm2
+NRXN,Cell-Cell Contact,Nrxn1 - Lrrtm3,Nrxn1,Lrrtm3
+NRXN,Cell-Cell Contact,Nrxn2 - Lrrtm3,Nrxn2,Lrrtm3
+NRXN,Cell-Cell Contact,Nrxn3 - Lrrtm3,Nrxn3,Lrrtm3
+NRXN,Cell-Cell Contact,Nrxn1 - Lrrtm4,Nrxn1,Lrrtm4
+NRXN,Cell-Cell Contact,Nrxn2 - Lrrtm4,Nrxn2,Lrrtm4
+NRXN,Cell-Cell Contact,Nrxn3 - Lrrtm4,Nrxn3,Lrrtm4
+PTPR,Cell-Cell Contact,Lrrtm4 - Ptprs,Lrrtm4,Ptprs
+GRP,Secreted Signaling,Grp - Nmbr,Grp,Nmbr
+PTPR,Secreted Signaling,Ptprs - Ntrk3,Ptprs,Ntrk3
+VIP,Secreted Signaling,Vip - Sctr,Vip,Sctr
+SLITRK,Secreted Signaling,Slitrk1 - Ptprd,Slitrk1,Ptprd
+SLITRK,Secreted Signaling,Slitrk1 - Ptprs,Slitrk1,Ptprs
+SLITRK,Secreted Signaling,Slitrk2 - Ptprd,Slitrk2,Ptprd
+SLITRK,Secreted Signaling,Slitrk2 - Ptprs,Slitrk2,Ptprs
+SLITRK,Secreted Signaling,Slitrk3 - Ptprd,Slitrk3,Ptprd
+SLITRK,Secreted Signaling,Slitrk4 - Ptprs,Slitrk4,Ptprs
+SLITRK,Secreted Signaling,Slitrk5 - Ptprs,Slitrk5,Ptprs
+SLITRK,Secreted Signaling,Slitrk6 - Ptprs,Slitrk6,Ptprs
+APP,Cell-Cell Contact,App - Sorl1,App,Sorl1
+APP,Cell-Cell Contact,App - Tnfrsf21,App,Tnfrsf21
+APP,Cell-Cell Contact,App - (Trem2+Tyrobp),App,"Trem2,Tyrobp"
+APP,Cell-Cell Contact,App - Trem2,App,Trem2
+APP,Cell-Cell Contact,App - Tyrobp,App,Tyrobp
+CD39,Cell-Cell Contact,Entpd1 - Adora3,Entpd1,Adora3
+ApoA,Cell-Cell Contact,Apoa1 - Abca1,Apoa1,Abca1
+ApoA,Cell-Cell Contact,Apoa1 - (Amn+Cubn),Apoa1,"Amn,Cubn"
+ApoA,Cell-Cell Contact,Apoa1 - Amn,Apoa1,Amn
+ApoA,Cell-Cell Contact,Apoa1 - Cubn,Apoa1,Cubn
+ApoA,Cell-Cell Contact,Apoa1 - (Trem2+Tyrobp),Apoa1,"Trem2,Tyrobp"
+ApoA,Cell-Cell Contact,Apoa1 - Trem2,Apoa1,Trem2
+ApoA,Cell-Cell Contact,Apoa1 - Tyrobp,Apoa1,Tyrobp
+ApoA,Cell-Cell Contact,Apoa2 - (Trem2+Tyrobp),Apoa2,"Trem2,Tyrobp"
+ApoA,Cell-Cell Contact,Apoa2 - Trem2,Apoa2,Trem2
+ApoA,Cell-Cell Contact,Apoa2 - Tyrobp,Apoa2,Tyrobp
+ApoB,Cell-Cell Contact,Apob - Apobr,Apob,Apobr
+ApoB,Cell-Cell Contact,Apob - (Trem2+Tyrobp),Apob,"Trem2,Tyrobp"
+ApoB,Cell-Cell Contact,Apob - Trem2,Apob,Trem2
+ApoB,Cell-Cell Contact,Apob - Tyrobp,Apob,Tyrobp
+ApoE,Cell-Cell Contact,Apoe - (Trem2+Tyrobp),Apoe,"Trem2,Tyrobp"
+ApoE,Cell-Cell Contact,Apoe - Trem2,Apoe,Trem2
+ApoE,Cell-Cell Contact,Apoe - Tyrobp,Apoe,Tyrobp
+NT,Secreted Signaling,Bdnf - Sort1,Bdnf,Sort1
+NT,Secreted Signaling,Bdnf - Ngfr,Bdnf,Ngfr
+CD160,Cell-Cell Contact,Cd160 - Tnfrsf14,Cd160,Tnfrsf14
+CADM,Cell-Cell Contact,Cadm1 - Nectin3,Cadm1,Nectin3
+CADM,Cell-Cell Contact,Cadm3 - Cadm1,Cadm3,Cadm1
+CADM,Cell-Cell Contact,Cadm3 - Cadm4,Cadm3,Cadm4
+CADM,Cell-Cell Contact,Cadm3 - Epb41l1,Cadm3,Epb41l1
+CADM,Cell-Cell Contact,Cadm3 - Nectin3,Cadm3,Nectin3
+CD276,Cell-Cell Contact,Cd276 - Treml2,Cd276,Treml2
+CD99,Cell-Cell Contact,Cd99 - Pilrb1,Cd99,Pilrb1
+CD99,Cell-Cell Contact,Cd99 - Pilrb2,Cd99,Pilrb2
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd209c,Ceacam2,Cd209c
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd209a,Ceacam2,Cd209a
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd209d,Ceacam2,Cd209d
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd209b,Ceacam2,Cd209b
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd209e,Ceacam2,Cd209e
+CEACAM,Cell-Cell Contact,Ceacam1 - Cd209c,Ceacam1,Cd209c
+CEACAM,Cell-Cell Contact,Ceacam1 - Cd209d,Ceacam1,Cd209d
+CEACAM,Cell-Cell Contact,Ceacam1 - Cd209b,Ceacam1,Cd209b
+CEACAM,Cell-Cell Contact,Ceacam1 - Cd209e,Ceacam1,Cd209e
+CEACAM,Cell-Cell Contact,Ceacam2 - Ceacam2,Ceacam2,Ceacam2
+CEACAM,Cell-Cell Contact,Ceacam1 - Ceacam2,Ceacam1,Ceacam2
+CEACAM,Cell-Cell Contact,Ceacam1 - Ceacam1,Ceacam1,Ceacam1
+CEACAM,Cell-Cell Contact,Ceacam2 - Psg20,Ceacam2,Psg20
+CEACAM,Cell-Cell Contact,Ceacam1 - Psg20,Ceacam1,Psg20
+CEACAM,Cell-Cell Contact,Ceacam2 - Sele,Ceacam2,Sele
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd8a,Ceacam2,Cd8a
+CEACAM,Cell-Cell Contact,Ceacam1 - Cd8a,Ceacam1,Cd8a
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd1d2,Ceacam2,Cd1d2
+CEACAM,Cell-Cell Contact,Ceacam2 - Cd1d1,Ceacam2,Cd1d1
+CEACAM,Cell-Cell Contact,Ceacam1 - Cd1d2,Ceacam1,Cd1d2
+CEACAM,Cell-Cell Contact,Ceacam1 - Cd1d1,Ceacam1,Cd1d1
+CNTN,Cell-Cell Contact,Cntn1 - Notch1,Cntn1,Notch1
+CNTN,Cell-Cell Contact,Cntn1 - Notch2,Cntn1,Notch2
+CADM,Cell-Cell Contact,Crtam - Cadm1,Crtam,Cadm1
+IGFBP,Secreted Signaling,Igfbp3 - Tmem219,Igfbp3,Tmem219
+CLEC,Cell-Cell Contact,Clec2f - Klrb1b,Clec2f,Klrb1b
+CLEC,Cell-Cell Contact,Clec2g - Klrb1b,Clec2g,Klrb1b
+CLEC,Cell-Cell Contact,Clec2h - Klrb1b,Clec2h,Klrb1b
+CLEC,Cell-Cell Contact,Clec2i - Klrb1b,Clec2i,Klrb1b
+CLEC,Cell-Cell Contact,Clec2e - Klrb1b,Clec2e,Klrb1b
+CLEC,Cell-Cell Contact,Clec2f - Klrb1,Clec2f,Klrb1
+CLEC,Cell-Cell Contact,Clec2d - Klrb1,Clec2d,Klrb1
+CLEC,Cell-Cell Contact,Clec2e - Klrb1,Clec2e,Klrb1
+CLEC,Cell-Cell Contact,Clec2h - Klrb1f,Clec2h,Klrb1f
+CLEC,Cell-Cell Contact,Clec2d - Klrb1f,Clec2d,Klrb1f
+CLEC,Cell-Cell Contact,Clec2e - Klrb1f,Clec2e,Klrb1f
+CLEC,Cell-Cell Contact,Clec2f - Klrb1a,Clec2f,Klrb1a
+CLEC,Cell-Cell Contact,Clec2g - Klrb1a,Clec2g,Klrb1a
+CLEC,Cell-Cell Contact,Clec2h - Klrb1a,Clec2h,Klrb1a
+CLEC,Cell-Cell Contact,Clec2d - Klrb1a,Clec2d,Klrb1a
+CLEC,Cell-Cell Contact,Clec2i - Klrb1a,Clec2i,Klrb1a
+CLEC,Cell-Cell Contact,Clec2e - Klrb1a,Clec2e,Klrb1a
+CLEC,Cell-Cell Contact,Clec2f - Klrb1c,Clec2f,Klrb1c
+CLEC,Cell-Cell Contact,Clec2g - Klrb1c,Clec2g,Klrb1c
+CLEC,Cell-Cell Contact,Clec2h - Klrb1c,Clec2h,Klrb1c
+CLEC,Cell-Cell Contact,Clec2d - Klrb1c,Clec2d,Klrb1c
+CLEC,Cell-Cell Contact,Clec2i - Klrb1c,Clec2i,Klrb1c
+CLEC,Cell-Cell Contact,Clec2e - Klrb1c,Clec2e,Klrb1c
+LAIR1,Cell-Cell Contact,Lair1 - Lilrb4a,Lair1,Lilrb4a
+GALECTIN,Secreted Signaling,Lgals9 - (Bcr+Ptprc+Cd22),Lgals9,"Bcr,Ptprc,Cd22"
+GALECTIN,Secreted Signaling,Lgals9 - Bcr,Lgals9,Bcr
+GALECTIN,Secreted Signaling,Lgals9 - Cd22,Lgals9,Cd22
+GALECTIN,Secreted Signaling,Lgals9 - P4hb,Lgals9,P4hb
+AMH,Secreted Signaling,Amh - (Amhr2+Bmpr1b),Amh,"Amhr2,Bmpr1b"
+AMH,Secreted Signaling,Amh - Bmpr1b,Amh,Bmpr1b
+MMP,Cell-Cell Contact,Mmp2 - (Mmp14+Itgav+Itgb3),Mmp2,"Mmp14,Itgav,Itgb3"
+MMP,Cell-Cell Contact,Mmp2 - Mmp14,Mmp2,Mmp14
+MMP,Cell-Cell Contact,Mmp2 - Itgav,Mmp2,Itgav
+MMP,Cell-Cell Contact,Mmp2 - Itgb3,Mmp2,Itgb3
+Netrin,Cell-Cell Contact,Ntn1 - Dcc,Ntn1,Dcc
+Netrin,Cell-Cell Contact,Ntn1 - Dscam,Ntn1,Dscam
+Netrin,Cell-Cell Contact,Ntn1 - Unc5a,Ntn1,Unc5a
+Netrin,Cell-Cell Contact,Ntn1 - Unc5b,Ntn1,Unc5b
+Netrin,Cell-Cell Contact,Ntn1 - Unc5c,Ntn1,Unc5c
+Netrin,Cell-Cell Contact,Ntn4 - Ntrk2,Ntn4,Ntrk2
+Netrin,Cell-Cell Contact,Ntn4 - Unc5b,Ntn4,Unc5b
+Netrin,Cell-Cell Contact,Ntn4 - Unc5d,Ntn4,Unc5d
+NTS,Secreted Signaling,Nts - Sort1,Nts,Sort1
+NRG,Secreted Signaling,Nrg1 - (Itga6+Itgb4),Nrg1,"Itga6,Itgb4"
+NRG,Secreted Signaling,Nrg1 - Itga6,Nrg1,Itga6
+NRG,Secreted Signaling,Nrg1 - Itgb4,Nrg1,Itgb4
+NT,Secreted Signaling,Ntf3 - Ngfr,Ntf3,Ngfr
+NT,Secreted Signaling,Ntf5 - Ngfr,Ntf5,Ngfr
+CD200,Cell-Cell Contact,Cd200 - Cd200r1l,Cd200,Cd200r1l
+PECAM1,Cell-Cell Contact,Pecam1 - Cd177,Pecam1,Cd177
+PECAM2,Cell-Cell Contact,Pecam1 - Cd38,Pecam1,Cd38
+RELN,ECM-Receptor,Reln - Lrp8,Reln,Lrp8
+RELN,ECM-Receptor,Reln - Vldlr,Reln,Vldlr
+NKG2D,Cell-Cell Contact,Raet1e - (Klrk1+Hcst),Raet1e,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,Raet1e - Klrk1,Raet1e,Klrk1
+NKG2D,Cell-Cell Contact,Raet1e - Hcst,Raet1e,Hcst
+NKG2D,Cell-Cell Contact,Raet1c - (Klrk1+Hcst),Raet1c,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,Raet1c - Klrk1,Raet1c,Klrk1
+NKG2D,Cell-Cell Contact,Raet1c - Hcst,Raet1c,Hcst
+NKG2D,Cell-Cell Contact,Raet1b - (Klrk1+Hcst),Raet1b,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,Raet1b - Klrk1,Raet1b,Klrk1
+NKG2D,Cell-Cell Contact,Raet1b - Hcst,Raet1b,Hcst
+NKG2D,Cell-Cell Contact,Raet1a - (Klrk1+Hcst),Raet1a,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,Raet1a - Klrk1,Raet1a,Klrk1
+NKG2D,Cell-Cell Contact,Raet1a - Hcst,Raet1a,Hcst
+NKG2D,Cell-Cell Contact,Raet1d - (Klrk1+Hcst),Raet1d,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,Raet1d - Klrk1,Raet1d,Klrk1
+NKG2D,Cell-Cell Contact,Raet1d - Hcst,Raet1d,Hcst
+NKG2D,Cell-Cell Contact,H60a - (Klrk1+Hcst),H60a,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,H60a - Klrk1,H60a,Klrk1
+NKG2D,Cell-Cell Contact,H60a - Hcst,H60a,Hcst
+NKG2D,Cell-Cell Contact,H60b - (Klrk1+Hcst),H60b,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,H60b - Klrk1,H60b,Klrk1
+NKG2D,Cell-Cell Contact,H60b - Hcst,H60b,Hcst
+NKG2D,Cell-Cell Contact,H60c - (Klrk1+Hcst),H60c,"Klrk1,Hcst"
+NKG2D,Cell-Cell Contact,H60c - Klrk1,H60c,Klrk1
+NKG2D,Cell-Cell Contact,H60c - Hcst,H60c,Hcst
+RBP4,Secreted Signaling,Rbp4 - Stra6,Rbp4,Stra6
+SIRP,Cell-Cell Contact,Sirpb1a - Cd47,Sirpb1a,Cd47
+SIRP,Cell-Cell Contact,Sirpb1b - Cd47,Sirpb1b,Cd47
+SIRP,Cell-Cell Contact,Sirpb1c - Cd47,Sirpb1c,Cd47
+SLIT,Secreted Signaling,Slit1 - Robo1,Slit1,Robo1
+SLIT,Secreted Signaling,Slit2 - Robo1,Slit2,Robo1
+SLIT,Secreted Signaling,Slit2 - Robo2,Slit2,Robo2
+TULP,Secreted Signaling,Tulp1 - Tyro3,Tulp1,Tyro3
+TULP,Secreted Signaling,Tulp2 - Tyro3,Tulp2,Tyro3
+TULP,Secreted Signaling,Tulp1 - Axl,Tulp1,Axl
+TULP,Secreted Signaling,Tulp1 - Mertk,Tulp1,Mertk
+TULP,Secreted Signaling,Tub - Mertk,Tub,Mertk
+PROS,Secreted Signaling,Pros1 - Mertk,Pros1,Mertk
+PLAU,Secreted Signaling,Plau - Plaur,Plau,Plaur
+VCAM,Cell-Cell Contact,Vcam1 - (Itgad+Itgb2),Vcam1,"Itgad,Itgb2"
+VCAM,Cell-Cell Contact,Vcam1 - Itgad,Vcam1,Itgad
+VCAM,Cell-Cell Contact,Vcam1 - Itgb2,Vcam1,Itgb2

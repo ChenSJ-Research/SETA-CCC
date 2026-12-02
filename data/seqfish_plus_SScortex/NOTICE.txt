@@ -1,0 +1,18 @@
+seqFISH+ mouse somatosensory cortex example data
+
+Bundled file:
+  cortex_svz_seqfish_plus.h5ad
+
+Upstream processed-data repository:
+  https://github.com/drieslab/spatial-datasets/tree/master/data/2019_seqfish_plus_SScortex
+
+Original study and source data:
+  Eng et al. Transcriptome-scale super-resolved imaging in tissues by RNA
+  seqFISH+. Nature 568, 235-239 (2019).
+  https://doi.org/10.1038/s41586-019-1049-y
+  https://github.com/CaiGroup/seqFISH-PLUS
+
+The H5AD is a converted container for the public count matrix, spatial
+coordinates, and cell-type annotations. It does not contain raw microscopy
+images. The drieslab/spatial-datasets repository is distributed under the MIT
+License; a copy is provided at ../LICENSE-spatial-datasets-MIT.txt.

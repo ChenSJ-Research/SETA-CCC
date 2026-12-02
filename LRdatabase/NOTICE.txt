@@ -1,0 +1,22 @@
+CellChatDB mouse v2 ligand-receptor table
+
+Bundled file:
+  cellchat_mouse_v2.csv
+
+Upstream project and database object:
+  https://github.com/jinworks/CellChat
+  https://github.com/jinworks/CellChat/blob/main/data/CellChatDB.mouse.rda
+
+License:
+  GPL-3.0. A copy is provided in LICENSE-CellChat-GPL-3.0.txt.
+
+Modification notice:
+  This CSV is a modified export of CellChatDB.mouse$interaction. It retains
+  Secreted Signaling, ECM-Receptor, and Cell-Cell Contact records; prefers the
+  ligand.symbol and receptor.symbol fields; retains a combined receptor row;
+  adds one row per receptor subunit; and removes exact duplicate rows.
+
+Citation:
+  Jin et al. CellChat for systematic analysis of cell-cell communication from
+  single-cell transcriptomics. Nature Protocols (2024).
+  https://doi.org/10.1038/s41596-024-01045-4

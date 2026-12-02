@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "release_date": "2026-11-30",
+  "scope": "seqFISH+ example input, the CellChatDB mouse v2 LR table used by SETA-CCC, and subgraph reproducibility metadata",
+  "seqfish_plus": {
+    "file": "data/seqfish_plus_SScortex/cortex_svz_seqfish_plus.h5ad",
+    "bytes": 28532008,
+    "sha256": "e9ee79959dbf0bda185d65e706e0aa861a92ac6db869788bad96b99bbc6aa53a",
+    "matches_formal_input_manifest": true,
+    "format": "AnnData H5AD",
+    "shape": [523, 10000],
+    "matrix": "X is a CSR float32 nonnegative integer-count matrix",
+    "counts_layer": "counts",
+    "x_equals_counts_layer": true,
+    "spatial_coordinates": "obsm['spatial'] with shape 523 x 2",
+    "spatial_coordinates_match_obs_x_y": true,
+    "cell_type_annotation": "obs['cell_type'] with 9 non-missing categories",
+    "field_of_view_values": [0, 1, 2, 3, 4],
+    "upstream_repository": "https://github.com/drieslab/spatial-datasets",
+    "upstream_dataset": "https://github.com/drieslab/spatial-datasets/tree/master/data/2019_seqfish_plus_SScortex",
+    "original_study": "https://doi.org/10.1038/s41586-019-1049-y",
+    "original_source_data": "https://github.com/CaiGroup/seqFISH-PLUS",
+    "license": "MIT repository license",
+    "license_file": "data/LICENSE-spatial-datasets-MIT.txt",
+    "license_note": "The bundled H5AD contains processed counts, coordinates, and annotations derived from the public spatial-datasets files; it does not contain the restricted raw microscopy images. Preserve attribution and verify institutional redistribution policy when republishing."
+  },
+  "cellchat_mouse_v2": {
+    "file": "LRdatabase/cellchat_mouse_v2.csv",
+    "bytes": 182530,
+    "sha256": "e5106adea62547fed0322a4cada7ea8cedb28bce927726ce0cb34045e608b9ad",
+    "matches_formal_preprocessing_input": true,
+    "format": "CSV",
+    "rows": 3406,
+    "duplicate_ligand_receptor_identities": 4,
+    "rows_after_preprocessor_ligand_receptor_deduplication": 3402,
+    "columns": [
+      "pathway_name",
+      "annotation",
+      "interaction_name_2",
+      "ligand",
+      "receptor"
+    ],
+    "upstream_repository": "https://github.com/jinworks/CellChat",
+    "upstream_database": "https://github.com/jinworks/CellChat/blob/main/data/CellChatDB.mouse.rda",
+    "upstream_release": "CellChat v2; local source package version 2.2.0",
+    "license": "GPL-3.0",
+    "license_file": "LRdatabase/LICENSE-CellChat-GPL-3.0.txt",
+    "notice_file": "LRdatabase/NOTICE.txt",
+    "citation": "Jin et al. CellChat for systematic analysis of cell-cell communication from single-cell transcriptomics. Nature Protocols (2024). https://doi.org/10.1038/s41596-024-01045-4",
+    "derivation": {
+      "source_export": "CellChatDB.mouse$interaction",
+      "source_export_sha256": "3f5aaecf7f1712c42cd658a797b1b606074a97bf5d11bb5a892df463ca713574",
+      "source_export_rows": 3379,
+      "modified_export": true,
+      "rules": [
+        "retain Secreted Signaling, ECM-Receptor, and Cell-Cell Contact annotations",
+        "prefer ligand.symbol and receptor.symbol",
+        "retain each combined receptor row and add one row per receptor subunit",
+        "remove exact duplicate rows"
+      ],
+      "reconstruction_matches_released_csv_exactly": true
+    }
+  },
+  "formal_preprocessing_reproduction": {
+    "temporary_run_only": true,
+    "model_training_executed": false,
+    "token_arrays_exact": true,
+    "node_features_exact": true,
+    "coordinates_exact": true,
+    "cell_type_codes_exact": true,
+    "lr_vocabulary_exact": true,
+    "generated_preprocess_config_contains_absolute_paths": false
+  },
+  "subgraph_partition": {
+    "public_default": "automatic",
+    "num_subgraphs_cli": "--num-subgraphs",
+    "formal_num_subgraphs": 2,
+    "frozen_partition_cli": "--frozen-subgraphs",
+    "frozen_partition_required": false,
+    "formal_fixed_partition_distributed": false,
+    "formal_fixed_partition_sha256": "a175cd7467aac99c5897ed6b317d439adabf0ea1c8a784dca7b7bf073b0f800f",
+    "validation": {
+      "automatic_partition_count": 2,
+      "automatic_partition_sizes": [3703, 3703],
+      "exact_array_order_match_to_formal_fixed_partition": true,
+      "complete_event_coverage": true,
+      "overlapping_event_indices": 0,
+      "random_seed_independent": true
+    }
+  }
+}
